@@ -19,7 +19,16 @@ Pyria is primarily for **kids around 10 years old**. All player-facing text—in
 - **Plain, direct English**: Short sentences, everyday words, warm RPG tone—never CS-textbook phrasing or overcaffeinated chatbot hype.
 - **No Claude-style mannered prose**: No em-dashes (`—`) in player-facing text, no purple prose (*sabotaged*, *diorama*, *isometric*, *Gouraud-shaded*, *shimmering*, *woven from*), no cheesy sound-effect openers or all-caps hype (*"Splash-sparkle!"*, *"RUMBLE-CRUNCH!"*, *"WOOHOO!"*, *"IMPOSSIBLE!!"*), and no canned template openers.
 - **No unexplained coding jargon**: Avoid *syntax*, *snippet*, *parameter*, *argument*, *attribute*, *method*, *override*, *subclass*, *superclass*, *iterate*, *concatenate*, *invoke*, *negate*, *immutable*, *deduplicate*, *invariant*, *runtime exception*, *zero-based index*, *expression*, *comprehension*, *data structures*. Always introduce real Python concepts in concrete, everyday words.
+- **What the rule allows**: capitals inside a program's own output (`print("GATE OPEN!")`) are the program speaking, not hype, and are often the point of the trial. A banned word inside backticks is fine when it is a literal Python name or a message CPython itself prints. The ban is on jargon and hype in prose.
+- **Pip's hints and error translations are asserted by tests** (`web/js/pyRunner.test.mjs`), so grep `web/js/*.test.mjs` before rewording them.
 - Follow all detailed authoring and verification rules in `.agents/rules/lesson-authoring.md` whenever editing lesson or curriculum content.
+- `npm run test:text` enforces the rules above over `content/eras/*.json`, `content/game.json`, `content/maps/*.json`, `web/js/*.js` and `web/index.html`. Map entity labels are player-visible, so when you retitle a trial, update its map marker too (`content/maps/<realm>.json`).
+
+### Curriculum Integrity
+
+- A trial's `concepts` tags are player-visible (trial modal pills, weekly parent digest), so each one must be **demonstrated by that trial's own code**. `npm run test:content` enforces this; do not derive tags from `requiredConstructs`.
+- A realm's boss is `realm.cutscenes.bossTrialId`. Never infer it from a trial id's suffix.
+- Shard rewards rise across a realm, the boss tops its realm, boss rewards never fall as realms advance, and lettered drill trials (`-04b`) stay near the era's floor.
 
 ## Keep the Main Website (`site/`) Accurate
 
@@ -47,6 +56,8 @@ Run the relevant test suites before completing changes:
 
 ```bash
 npm run test:content   # Validate content JSON schemas, AST constructs & curriculum rules
+npm run test:parse     # Parse-check every browser JS module (test:web only loads some)
+npm run test:text      # Check player-facing text against rule 0 (plain English for ~10yo)
 npm run test:web       # Web client & build script unit tests
 npm run typecheck      # TypeScript check for worker/
 npm test               # Cloudflare Worker + D1 Vitest suite
