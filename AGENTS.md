@@ -26,12 +26,13 @@ Pyria is primarily for **kids around 10 years old**. All player-facing text—in
 
 ### Curriculum Integrity
 
+- **Pyria teaches programming, not just Python.** Every realm should advance a transferable programming idea (iteration, accumulation, abstraction, mapping, objects, failure handling, testing) or deliberately consolidate one. A realm whose only new content is Python API surface is a smell, and a Python idiom belongs near the idea it serves. See rule 1 of `.agents/rules/lesson-authoring.md`.
 - A trial's `concepts` tags are player-visible (trial modal pills, weekly parent digest), so each one must be **demonstrated by that trial's own code**. `npm run test:content` enforces this; do not derive tags from `requiredConstructs`.
 - A realm's boss is `realm.cutscenes.bossTrialId`. Never infer it from a trial id's suffix.
 - Shard rewards rise across a realm, the boss tops its realm, boss rewards never fall as realms advance, and lettered drill trials (`-04b`) stay near the era's floor.
 - Every realm has 6 **Skill Runes** (trials with `skillRuneFor`), and its boss stays locked until `skillRunesRequired` of them are solved. A rune repeats one earlier lesson in the same realm, teaches nothing new, and its map marker sits near that lesson. `npm run test:content` enforces the structure and realm fit; see section 11 of `.agents/rules/lesson-authoring.md`.
 - A realm's `bitsRestored` lists the Bits it restores, and the game shows them from that. **Never derive a Bit number from `realm.number`**, which is only the realm's position in its era. Bits 1-64 must each be claimed exactly once.
-- **Adding, splitting, or reordering realms is mostly unenforced, and one mistake ships a realm that cannot be finished**: a map's trial markers are a gate chain whose last slot opens the dragon's vault, so slots go to trials by position with the boss last. Moved trials keep their ids and their now-wrong dragon names. Follow section 12 of `.agents/rules/lesson-authoring.md`.
+- **Adding, splitting, or reordering realms is how a realm that cannot be finished gets shipped**: a map's trial markers are a gate chain whose last slot opens the dragon's vault, so slots go to trials by position with the boss last, and **a slot you drop must hand its `dynamicTiles` to the marker in front of it** or the bridge it owned is gone for good. `npm run test:content` now walks each realm from spawn and checks everything gated is reachable, but it cannot tell you which slot you dropped. Moved trials keep their ids and their now-wrong dragon names, and a mirrored map needs its own chest ids. Follow section 12 of `.agents/rules/lesson-authoring.md`.
 
 ## Keep `README.md`, the Main Website (`site/`), and Screenshots Accurate
 

@@ -37,6 +37,21 @@ All of it **must** read like plain, natural English written for a 10-year-old:
 Pip's hints and error translations live in `web/js/pyRunner.js`, and `web/js/pyRunner.test.mjs` asserts on their wording. Before rewording any of them, grep `web/js/*.test.mjs` for the phrase. Keep the concrete code shape a hint demonstrates (`def roar(self, ...)`, not an abstract description of it): the shape is the teaching, and a test pins it.
 
 ## 1. One Concept at a Time + Repetition Before Combining
+
+### Pyria teaches programming, not just Python
+Every realm advances on two axes, and the first one is the point of the game:
+
+- a **programming idea** a child could carry to any language: iteration, branching, accumulating a total, filtering, abstraction into a named helper, key-value mapping, objects bundling data with behaviour, inheritance, failure handling, testing, sorting by a rule;
+- a **Python idiom** that happens to be how Python spells it: `range()`, f-strings, comprehensions, `.get()`, `enumerate`, `__init__`, `__str__`, `lambda`.
+
+**A realm whose only new content is Python API surface is a smell.** `__str__` is the worked example: it asks a child to understand that Python looks for a specially-named action and calls it for them, which is Python trivia rather than a programming idea, and it sat in the middle of the class introduction until it moved to Poly-Forge Arena, the realm about different classes sharing one action name, where it has an idea to attach to. A realm of `.upper()`, `.lower()` and `.strip()` would be the same mistake; build it around cleaning and checking text you cannot trust, and the methods become the tools instead of the subject.
+
+A realm that adds **no** new programming idea is fine when it is deliberately consolidating one (rule 1's "repeat before combining"), and suspicious otherwise. Era finales and review realms are the good case.
+
+Watch the ordering too: a Python idiom should land near the idea it serves, not in whichever era had room. `.upper()` used to debut in a 32-bit data-structures realm because the 8-bit era dropped it, which taught a string method in an era about nested dictionaries and sets.
+
+The `concepts` vocabulary in `content/game.json` is named for Python features, so it cannot express several ideas the game does teach: accumulating a running total, filtering or searching, composition (one object holding another), polymorphism apart from inheritance, and state mutation versus rebinding (the `self.x =` bug). Do not read a realm's tags as proof it teaches no programming idea; read the lessons.
+
 - **Never introduce two brand-new concepts in the same trial** (e.g., never introduce `*` multiplication and `True`/`False` Booleans together, or variable addition and `str()` together). Teach each new concept in its own focused trial first.
 - **Repeat before combining**: Give players multiple low-stakes repetitions of core fundamentals (strings vs. variables, 4-space indentation, plain `if`, `==`, `<=`/`>=`, `for` loops) before combining them into multi-step or capstone trials. Aim for **8–10 main trials per Realm** in early eras.
 - Whenever a lesson introduces a **new Python concept, operator, method, data type, or syntax**, teach it via a multiple-choice question **before** asking the player to write code for it:
@@ -126,8 +141,9 @@ Everything marked **(enforced)** below fails `npm run test:content`. `scripts/va
 | `trialType` | At least **4 `code`** and at most **2 `fix_bug`** per realm. No `multiple_choice`. **(enforced)** |
 | `introChoice` | Never. A rune teaches nothing new. **(enforced)** |
 | `unlockId` | `null`. **(enforced)** |
-| `variants` | `code` runes need at least one, so a hard-coded answer fails. **(enforced)** |
+| `variants` | `code` runes need at least one, so a hard-coded answer fails. **(enforced)** An `overrides: {}` reruns the same code against the same answer and stops nothing, so a variant has to change one of the values the solution starts from. Hoist the input into a named value at the top, the way `trial-64-01-r1` uses `start_z = 4`, put it in `starterCode.standard`, and name it in the objective. **(enforced:** a rune whose solution binds any name at the top level must have a variant that overrides one of them. A one-line rune with nothing to vary, like Verdant Meadow's `say("...")`, is exempt.**)** |
 | `bugSummary` | Required on `fix_bug` runes. **(enforced)** |
+| `isBonus` | Not a rune field, but note it for the realm's secret bonus trial: the game reads **only** `isBonus`, never the `-bonus` id (`getCoreTrials` in `web/js/skillRunes.js`, `getBonusTrialLockState` in `web/js/main.js`). Leave it off and the bonus counts as an unsolved core lesson, so it locks itself for ever and Elder Ada reads `6/7`. **(enforced)** |
 | `shardReward` | Exactly the era's drill floor: 35, 45, 60, 70 for eras 1-4, and below the realm boss. **(enforced)** |
 | `realm.skillRunesRequired` | A whole number from 1 to the realm's rune count. **(enforced)** |
 
@@ -162,13 +178,16 @@ One `skill_rune` entity per rune in `content/maps/<realm>.json`:
 ### The lesson markers are a gate chain, and the last one opens the vault
 Each map's `trial` markers were hand-placed as a route: the first is reachable from spawn, each one's `dynamicTiles` open the ground the next one stands on, and **the last one opens the way to the dragon's vault**. The gate lives in the marker slot, not in the trial.
 
-- **Hand out slots by position, never by trial identity.** Trial *i* takes slot *i*, and the realm's boss takes the **final** slot. A spare slot in the middle is simply dropped.
-- Reassigning slots so that a trial keeps "its own" old position looks tidier and is wrong: while #172 was being built it left three realms whose boss sat on a plain marker with no gate tiles, while the slot that opens the route to the vault belonged to an earlier trial. Nothing in `npm run test:content` catches that shape, because the rune reachability walk added in #173 covers `skill_rune` markers only, and for lesson markers the validator checks that they exist, not that a player can reach them. Work it out by hand or it ships.
+- **Hand out slots by position, never by trial identity.** Trial *i* takes slot *i*, and the realm's boss takes the **final** slot.
+- **A spare slot in the middle cannot simply be dropped: hand its `dynamicTiles` to the surviving marker in front of it.** The gate tiles are the bridge to the *next* slot, so dropping a slot deletes a bridge and shuts the realm for good. This is the single mistake that has shipped most often here: #172 dropped `(20, 27)` from `realm-32-03-caverns` and sealed Lumina's vault on `main`, and four of the 64-Bit realms went the same way, including two bridges lost in one mirrored map.
+- Reassigning slots so that a trial keeps "its own" old position looks tidier and is wrong: while #172 was being built it left three realms whose boss sat on a plain marker with no gate tiles, while the slot that opens the route to the vault belonged to an earlier trial.
 - A realm with more trials than its map has slots gives the spare trials a plain `statue` marker beside the preceding marker, on ground that is already reachable. Spend those on lettered drills, never on a trial that has to open a gate.
-- After any such change, check per realm that the boss's marker still carries `dynamicTiles`, that `requiredTrialId` chains in trial order, and that no two entities share a tile.
+- **`npm run test:content` now walks the chain for you.** It solves the realm's lessons in order and checks from spawn that every trial marker, Skill Rune, bonus rune, chest, the dragon's vault and both portals can actually be stood next to by the time they unlock. It also refuses two usable entities on one tile, because `world.js` takes the nearest with a strict `<` and the one listed first wins every tie, so a forward portal parked on the arrival tile sends the hero backwards for ever. Read the failure as "a gate on the way to it lost its `dynamicTiles`" and find the dropped slot.
 
 ### A new realm's map
 Reuse a neighbour's terrain **mirrored left to right** (flip each layer row, and map every entity, `dynamicTiles` coordinate and region to `width - 1 - x`). That keeps a known-good gate chain and a reachable spawn while reading as a new place, which hand-laying 64x48 of tiles does not. Then repoint the markers, vault, portals, chests, bonus rune and easter eggs at the new realm's trials and dragon.
+
+**Give the copy its own chest and easter egg ids.** A save records opened chests and found eggs by id alone, with no realm beside it, so a mirrored map that keeps the original's ids shares its loot: open a chest in one realm and the other realm's chest counts as opened too. Eight 64-Bit realms and two 32-Bit ones shipped that way. `npm run test:content` now refuses a repeated id.
 
 ### Ids, order, and portals
 - **Realm order is the order of the era file's `realms` array**, and `realm.number` is that position. Trial id prefixes are already decoupled from it: era 3's eight realms run `32-01, 32-07, 32-02, 32-03, 32-05, 32-08, 32-06, 32-04`.

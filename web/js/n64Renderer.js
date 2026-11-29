@@ -28,6 +28,7 @@ import {
   buildPip3D,
   dirToYaw,
 } from './n64Characters.js?v=20261127v';
+import { biomeKeyForMap } from './n64Biomes.js?v=20261129a';
 
 function lerpAngle(current, target, t) {
   let diff = ((target - current + Math.PI) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2) - Math.PI;
@@ -110,6 +111,7 @@ function projectPoint(vp, x, y, z, width, height) {
 // ---- Biome Sky & Fog Themes ----
 const BIOME_THEMES = {
   valley: {
+    key: 'valley',
     skyTop: '#1d4ed8',
     skyMid: '#38bdf8',
     skyHorizon: '#bae6fd',
@@ -127,6 +129,7 @@ const BIOME_THEMES = {
     stars: false,
   },
   courtyard: {
+    key: 'courtyard',
     skyTop: '#1e40af',
     skyMid: '#60a5fa',
     skyHorizon: '#fde68a',
@@ -144,6 +147,7 @@ const BIOME_THEMES = {
     stars: false,
   },
   observatory: {
+    key: 'observatory',
     skyTop: '#0b1026',
     skyMid: '#1e1b4b',
     skyHorizon: '#4c3f91',
@@ -161,6 +165,7 @@ const BIOME_THEMES = {
     stars: true,
   },
   sanctum: {
+    key: 'sanctum',
     skyTop: '#14081f',
     skyMid: '#3b0764',
     skyHorizon: '#991b1b',
@@ -179,26 +184,8 @@ const BIOME_THEMES = {
   },
 };
 
-function pickBiomeTheme(map) {
-  const id = (map?.id || '').toLowerCase();
-  const name = (map?.name || '').toLowerCase();
-  if (
-    id.includes('sanctum') || id.includes('crypt') || id.includes('keep') ||
-    id.includes('citadel') || id.includes('throne') || id.includes('core') ||
-    name.includes('sanctum')
-  ) {
-    return BIOME_THEMES.sanctum;
-  }
-  if (
-    id.includes('observatory') || id.includes('star') || id.includes('cloud') ||
-    id.includes('cavern') || name.includes('observatory')
-  ) {
-    return BIOME_THEMES.observatory;
-  }
-  if (id.includes('courtyard') || id.includes('ruins') || id.includes('foundry') || name.includes('courtyard')) {
-    return BIOME_THEMES.courtyard;
-  }
-  return BIOME_THEMES.valley;
+export function pickBiomeTheme(map) {
+  return BIOME_THEMES[biomeKeyForMap(map)] || BIOME_THEMES.valley;
 }
 
 // ---- Shaders ----
