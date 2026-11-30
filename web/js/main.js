@@ -659,14 +659,14 @@ function updateInteractPrompt(entity) {
   if (!entity) {
     prompt.classList.add('hidden');
     touchBtn?.classList.remove('near-target');
-    if (touchLabel) touchLabel.textContent = 'Act';
+    if (touchLabel) touchLabel.textContent = t('interact.short.act');
     return;
   }
   const solved = getSolvedTrialsSet(state.activeSave);
   touchBtn?.classList.add('near-target');
   if ((entity.type === 'trial' || entity.type === 'bonus_trial' || entity.type === 'skill_rune') && solved.has(entity.refId)) {
-    label.textContent = `✓ ${entity.label} (Completed)`;
-    if (touchLabel) touchLabel.textContent = 'Done';
+    label.textContent = t('interact.completed', { label: entity.label });
+    if (touchLabel) touchLabel.textContent = t('interact.short.done');
     prompt.classList.remove('hidden');
     return;
   }
@@ -711,19 +711,20 @@ function updateInteractPrompt(entity) {
       return;
     }
   }
-  let verb = 'Inspect';
-  let shortLabel = 'Act';
-  if (entity.type === 'npc') { verb = 'Talk to'; shortLabel = 'Talk'; }
-  else if (entity.type === 'workshop') { verb = 'Open'; shortLabel = 'Shop'; }
-  else if (entity.type === 'chest') { verb = 'Open'; shortLabel = 'Open'; }
-  else if (entity.type === 'vault') { verb = 'Enter'; shortLabel = 'Vault'; }
-  else if (entity.type === 'portal') { verb = 'Step into'; shortLabel = 'Portal'; }
-  else if (entity.type === 'trial') { verb = 'Begin'; shortLabel = 'Code'; }
-  else if (entity.type === 'bonus_trial') { verb = 'Discover'; shortLabel = 'Bonus'; }
-  else if (entity.type === 'skill_rune') { verb = 'Solve'; shortLabel = 'Rune'; }
-  else if (entity.type === 'easter_egg') { verb = 'Inspect'; shortLabel = 'Secret'; }
-  label.textContent = `${verb} ${entity.label}`;
-  if (touchLabel) touchLabel.textContent = shortLabel;
+  const INTERACT_PROMPT_KEYS = {
+    npc: ['interact.prompt.npc', 'interact.short.talk'],
+    workshop: ['interact.prompt.workshop', 'interact.short.shop'],
+    chest: ['interact.prompt.chest', 'interact.short.open'],
+    vault: ['interact.prompt.vault', 'interact.short.vault'],
+    portal: ['interact.prompt.portal', 'interact.short.portal'],
+    trial: ['interact.prompt.trial', 'interact.short.code'],
+    bonus_trial: ['interact.prompt.bonus_trial', 'interact.short.bonus'],
+    skill_rune: ['interact.prompt.skill_rune', 'interact.short.rune'],
+    easter_egg: ['interact.prompt.default', 'interact.short.secret'],
+  };
+  const [promptKey, shortKey] = INTERACT_PROMPT_KEYS[entity.type] || ['interact.prompt.default', 'interact.short.act'];
+  label.textContent = t(promptKey, { label: entity.label });
+  if (touchLabel) touchLabel.textContent = t(shortKey);
   prompt.classList.remove('hidden');
 }
 
@@ -844,10 +845,16 @@ function updateHud() {
   const trialsEl = $('#hud-trials-progress');
   if (trialsEl) {
     const allDone = totalInRealm > 0 && solvedInRealm >= totalInRealm;
-    const runeText = runeStatus.required > 0
-      ? ` · ✦ Runes: ${Math.min(runeStatus.solvedCount, runeStatus.required)}/${runeStatus.required}`
-      : '';
-    trialsEl.textContent = `${allDone ? '✓' : '★'} Trials: ${solvedInRealm}/${totalInRealm}${runeText}`;
+    const icon = allDone ? '✓' : '★';
+    trialsEl.textContent = runeStatus.required > 0
+      ? t('hud.trialsPillWithRunes', {
+          icon,
+          solved: solvedInRealm,
+          total: totalInRealm,
+          runesSolved: Math.min(runeStatus.solvedCount, runeStatus.required),
+          runesRequired: runeStatus.required,
+        })
+      : t('hud.trialsPill', { icon, solved: solvedInRealm, total: totalInRealm });
     trialsEl.title = runeStatus.required > 0
       ? t('hud.runesSolved', {
           solved: runeStatus.solvedCount,
@@ -862,7 +869,7 @@ function updateHud() {
   const secrets = getSecretsStats(save);
   const secretsEl = $('#hud-secrets');
   if (secretsEl) {
-    secretsEl.textContent = `✦ Secrets: ${secrets.totalSecrets}`;
+    secretsEl.textContent = t('hud.secretsPill', { count: secrets.totalSecrets });
     secretsEl.title = t('hud.secretsFound', {
       bonus: secrets.solvedBonusCount,
       eggs: secrets.foundEggsCount,
@@ -881,7 +888,7 @@ function updateHud() {
   const rescuedInEra = eraRealms.filter((r) => r.dragon && rescued.has(r.dragon.id));
   const currentDragon = state.activeRealm?.dragon;
   const currentRescued = currentDragon && rescued.has(currentDragon.id);
-  const dragonSummaryHtml = `<span class="dragon-badge ${rescuedInEra.length > 0 ? 'rescued' : ''}" title="Rescued Dragons in ${escapeHtml(state.era?.name || '8-Bit Era')}">🐉 ${rescuedInEra.length}/${totalDragons}</span>`;
+  const dragonSummaryHtml = `<span class="dragon-badge ${rescuedInEra.length > 0 ? 'rescued' : ''}" title="${escapeHtml(t('hud.dragonsTitle', { era: state.era?.name || visualEraLabel('8bit') }))}">🐉 ${rescuedInEra.length}/${totalDragons}</span>`;
   const currentDragonHtml = currentDragon
     ? `<span class="dragon-badge ${currentRescued ? 'rescued' : ''}">${escapeHtml(currentDragon.name)}${currentRescued ? ' ✓' : ''}</span>`
     : '';
@@ -1859,6 +1866,7 @@ async function switchLocale(nextLocale, { persist = true } = {}) {
   renderLocalizedRichText();
   syncLocalePickers();
   syncMusicButtons();
+  pyRunner.emitStatus();
 
   await reloadLocalizedContent();
 

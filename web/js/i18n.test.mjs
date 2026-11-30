@@ -106,7 +106,7 @@ test('tPlural falls back to .other when a category is missing', () => {
 });
 
 test('initI18n keeps English when a locale catalog cannot be loaded', async () => {
-  const locale = await initI18n('es', async () => {
+  const locale = await initI18n('de', async () => {
     throw new Error('404');
   });
   // A missing catalog must not stop the game booting.
@@ -116,7 +116,7 @@ test('initI18n keeps English when a locale catalog cannot be loaded', async () =
 
 test('initI18n ignores a locale we do not ship', async () => {
   let fetched = false;
-  const locale = await initI18n('de', async () => {
+  const locale = await initI18n('xx', async () => {
     fetched = true;
     return {};
   });

@@ -319,9 +319,9 @@ export class PyRunner {
   }
 
   getStatus() {
-    if (this.initError) return { state: 'error', label: 'Python: Offline' };
-    if (this.ready) return { state: 'ready', label: 'Python: Ready' };
-    return { state: 'loading', label: 'Python: Warming up...' };
+    if (this.initError) return { state: 'error', label: t('py.status.offline') };
+    if (this.ready) return { state: 'ready', label: t('py.status.ready') };
+    return { state: 'loading', label: t('py.status.loading') };
   }
 
   emitStatus() {

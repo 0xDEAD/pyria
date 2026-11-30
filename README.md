@@ -117,6 +117,7 @@ Pyria's long-term visual ladder spans 7 eras of video game history (see [docs/ga
 - **Kid-Friendly Python Editor**: Line-number gutters, inline red highlighting on syntax/runtime error lines, automatic 4-space indentation after `:`, plain-English **Quick Symbol Buttons** (`⇥ Indent`, `( )`, `" "`, `:`, `==`), IDE autocomplete, `#` comment callouts in early realms, and automatic draft saving.
 - **Bram's Tinkerer Workshop & Secret Spells**: Earn **Byte Shards** from Trials and chests, then forge progressive Era 1–4 gear by writing Python (`wear_hat("explorer")`, `set_tunic_color("crimson")`, `equip_boots("swift")`, `equip_shield("aegis_64")`, `wear_hat("crown_64")`, `add_charisma(2)`), cast unlocked secret dragon spells (`fire_spark()`, `ice_shimmer()`, `echo_call()`, `tide_wave()`), and practice progressive concept recipes and spaced-review challenges—with a **live shard budget bar** and inline over-budget line highlighting.
 - **Pip's 3-Tier (+ Secret Tier 4) Help System**: Every Trial includes progressive hints plus warm, plain-English Python error translations.
+- **Multi-Language Support (English, Deutsch, Français)**: Switch languages anytime from the Title Screen, Hero Forge, Game Menu, Parent/Builder Console, or `pyria.dev` (or via `?lang=de` / `?lang=fr`). German and French localizations cover the entire UI, cutscenes, overworld maps, and all 44 realms in classic 90s RPG style while keeping Python code and identifiers intact.
 - **iPad & Touch Ready**: Installable Home Screen PWA with a 360° analog virtual thumbstick and touch-friendly action buttons.
 - **Instant Guest Play, Kid-Friendly Hero Codes & Dual-Mode Parent Console**: Players can start playing immediately in guest mode (`localStorage`) with zero sign-up. Kids can upgrade to cloud saves with a memorable **Hero Code** (e.g. `EMBER-DRAGON-4821`) or **Scan-to-Play QR code**—never needing a parent login on their device—while parents sign in with Google or a passwordless Email Magic Link at `/console` to monitor real-time progress, opt into weekly progress digest emails, tune per-hero difficulty/hints, override trials, and rotate codes. Locally, `/builder` retains full Story/Trial authoring, Trial Calibration analytics, and client-side Pyodide solution testing.
 
@@ -130,23 +131,24 @@ Pyria's long-term visual ladder spans 7 eras of video game history (see [docs/ga
 
 ```text
 pyria/
-├── docs/              # Game design blueprint & 7-Era architecture docs
+├── docs/              # Game design blueprint, 7-Era architecture & translation docs
 ├── content/           # Data-driven JSON curriculum, economy & tilemaps
 │   ├── game.json              # Metadata, NPCs, 4-era eraOrder & concept progression
 │   ├── catalog.json           # Python character creation & Byte Shard unlockables
 │   ├── schema.json            # JSON Schema + Python OUTPUT test harness convention
 │   ├── eras/                  # era-01-8bit (8R), era-02-16bit (16R), era-03-32bit (8R), era-04-64bit (12R)
-│   └── maps/                  # 44 playable 64x48 Realm tilemaps (with 3D elevation layers for 32/64-Bit)
+│   ├── maps/                  # 44 playable 64x48 Realm tilemaps (with 3D elevation layers for 32/64-Bit)
+│   └── i18n/                  # Localized curriculum & map overlays (de/, fr/) keyed by canonical ID + source hash
 ├── assets/            # Visual art, screenshots, pixel-art generators & previewers
 │   ├── screenshots/           # Live 8-Bit, 16-Bit, 32-Bit, 64-Bit & /builder screenshots
 │   ├── concept-art/           # 7-Era progression renders, 32-Bit biomes & sprite dimension specs
 │   ├── sprites/               # Modular 8-bit/16-bit Hero + Pip generator & preview.html
 │   ├── tilesets/              # 8-bit/16-bit tilesets + NPC/Dragon sheets
 │   └── world/                 # Interactive walkable world previewer & 8-bit/16-bit comparison
-├── scripts/           # Asset bundling, content/text/parse validators, screenshot capture & calibration reports
+├── scripts/           # Asset bundling, content/text/parse/i18n validators, layout audit, screenshot capture & calibration
 ├── server/            # Zero-dependency Python 3 + SQLite backend (local dev & authoring)
-├── site/              # Self-contained marketing & parent-info website (https://pyria.dev)
-├── web/               # Playable browser RPG (2D/2.5D/WebGL 3D Renderers + Pyodide) & /builder
+├── site/              # Self-contained marketing & parent-info website (https://pyria.dev) + site/i18n/
+├── web/               # Playable browser RPG (2D/2.5D/WebGL 3D Renderers + Pyodide), /builder & web/i18n/
 └── worker/            # Production Cloudflare Worker + D1 backend (auth, saves, Parent Console)
 ```
 
@@ -214,7 +216,7 @@ Pyria tracks privacy-safe per-trial telemetry (`difficultyMode`, `isPractice`, n
 
 ### 4. Run Tests
 ```bash
-npm run test:all        # Full verification pipeline (assets, typecheck, worker, web, content, parse, text, python)
+npm run test:all        # Full verification pipeline (assets, typecheck, worker, web, content, parse, text, i18n, python)
 ```
 
 Or run individual suites:
@@ -222,6 +224,7 @@ Or run individual suites:
 npm run test:content    # Validate content JSON schemas, AST constructs & curriculum rules
 npm run test:parse      # Parse-check every browser JS module
 npm run test:text       # Check player-facing text for kid-friendly plain English
+npm run test:i18n       # Validate UI & content translation catalogs, overlays, placeholders & hashes
 npm run test:web        # Web client & build script unit tests
 npm run typecheck       # TypeScript check for worker/
 npm test                # Cloudflare Worker + D1 Vitest suite
