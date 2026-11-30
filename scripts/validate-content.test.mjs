@@ -16,8 +16,9 @@ function copyContent() {
 }
 
 function runValidator(contentDir) {
+  const { NODE_TEST_CONTEXT: _testCtx, ...cleanEnv } = process.env;
   const res = spawnSync('node', [VALIDATOR], {
-    env: { ...process.env, PYRIA_CONTENT_DIR: contentDir },
+    env: { ...cleanEnv, PYRIA_CONTENT_DIR: contentDir },
     encoding: 'utf-8',
     maxBuffer: 20 * 1024 * 1024,
   });
@@ -157,6 +158,33 @@ test('a rune marker that the player cannot reach yet is rejected', () => {
     const { status, out } = runValidator(dir);
     assert.notEqual(status, 0);
     assert.match(out, /Skill Rune marker "rune-01-r1" cannot be reached once the lessons up to "trial-01-02" are solved/);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('starterCode.explorer passing testCode + requiredConstructs unmodified is rejected, while infinite-loop bug starters fail fast', () => {
+  const dir = copyContent();
+  try {
+    const era1 = path.join(dir, 'eras', 'era-01-8bit.json');
+    editJson(era1, (era) => {
+      // A regular coding trial whose Explorer starter already solves testCode + requiredConstructs must fail
+      const codeTrial = findTrial(era, 'trial-02-03').trial;
+      codeTrial.starterCode.explorer = codeTrial.referenceSolution;
+    });
+    const era2 = path.join(dir, 'eras', 'era-02-16bit.json');
+    editJson(era2, (era) => {
+      // A runaway infinite-loop fix_bug starter must terminate cleanly under step guard instead of hanging
+      const bugTrial = findTrial(era, 'trial-16-05-02').trial;
+      bugTrial.starterCode.explorer = 'turns = 0\nwhile turns < 3:\n    print(turns)\n';
+    });
+
+    const { status, out } = runValidator(dir);
+    assert.notEqual(status, 0, 'expected unmodified-passing starterCode.explorer to fail validation');
+    assert.match(
+      out,
+      /Trial era-01-8bit\/trial-02-03: starterCode\.explorer already passes testCode \+ requiredConstructs before the player edits it/
+    );
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }
