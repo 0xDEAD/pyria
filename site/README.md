@@ -21,3 +21,4 @@ npm run deploy:site
 - **Worker name:** `pyria-site` (configured in `../wrangler.site.jsonc`)
 - **Custom domains:** `pyria.dev` and `www.pyria.dev` (configured in `../wrangler.site.jsonc`)
 - **Security headers:** Configured via `_headers` (strict CSP, `nosniff`, `DENY` framing)
+- **Localization:** Self-contained JSON bundles in `site/i18n/` (`en`, `de`, `fr`) driven by `site/i18n.js` (`?lang=de` / `?lang=fr` or the header language selector)

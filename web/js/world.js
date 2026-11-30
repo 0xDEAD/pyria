@@ -2369,24 +2369,28 @@ export class WorldEngine {
             const rune = this.getNearestOpenSkillRune(completed);
             if (rune) {
               const done = Math.min(runeStatus.solvedCount, runeStatus.required);
-              return { entity: rune, kind: 'skill_rune', text: `Skill Rune ${done}/${runeStatus.required}` };
+              return {
+                entity: rune,
+                kind: 'skill_rune',
+                text: t('canvas.wayfinderSkillRune', { done, required: runeStatus.required }),
+              };
             }
           }
-          return { entity: ent, kind: 'trial', text: ent.label || 'Next Trial' };
+          return { entity: ent, kind: 'trial', text: ent.label || t('canvas.wayfinderNextTrial') };
         }
       }
     }
     // 2. Dragon Vault if not yet rescued
     const vault = ents.find((e) => e.type === 'vault' && !rescued.has(e.refId));
     if (vault) {
-      return { entity: vault, kind: 'vault', text: vault.label || 'Dragon Vault' };
+      return { entity: vault, kind: 'vault', text: vault.label || t('canvas.wayfinderDragonVault') };
     }
     // 3. Forward portal to the next Realm
     const portal = ents.find(
       (e) => e.type === 'portal' && !String(e.id || '').startsWith('portal-back-')
     );
     if (portal) {
-      return { entity: portal, kind: 'portal', text: portal.label || 'Next Realm Portal' };
+      return { entity: portal, kind: 'portal', text: portal.label || t('canvas.wayfinderNextPortal') };
     }
     return null;
   }
@@ -2425,10 +2429,11 @@ export class WorldEngine {
     const dirIdx = ((Math.round(angle / (Math.PI / 4)) % 8) + 8) % 8;
     const arrow = dirs[dirIdx];
     const steps = Math.round(dist);
-    const shortName = next.text.length > 24 ? `${next.text.slice(0, 22)}…` : next.text;
+    const maxNameLen = this.canvas.width < 520 ? 15 : 24;
+    const shortName = next.text.length > maxNameLen ? `${next.text.slice(0, maxNameLen - 2)}…` : next.text;
     const label = this.autoPath
-      ? `🧭 Walking to ${shortName} (${steps}m) · Click to stop`
-      : `${arrow} ${shortName} (${steps}m) · Click to walk`;
+      ? t('canvas.wayfinderWalking', { name: shortName, steps })
+      : t('canvas.wayfinderClick', { arrow, name: shortName, steps });
 
     if (this.eraKey === '8bit') {
       render8BitWayfinder(this, ctx, next, label);
@@ -2438,7 +2443,8 @@ export class WorldEngine {
     ctx.save();
     ctx.font = 'bold 12px system-ui, -apple-system, sans-serif';
     const textW = ctx.measureText(label).width;
-    const pillW = textW + 22;
+    const maxPillW = Math.max(120, this.canvas.width - 28);
+    const pillW = Math.min(textW + 22, maxPillW);
     const pillH = 26;
     const px = 14;
     const py = 14;
@@ -2489,7 +2495,7 @@ export class WorldEngine {
     ctx.fillStyle = next.kind === 'portal' ? '#bae6fd' : next.kind === 'vault' ? '#fecdd3' : '#fef08a';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText(label, px + 11, py + pillH / 2 + 0.5);
+    ctx.fillText(label, px + 11, py + pillH / 2 + 0.5, Math.max(40, pillW - 22));
     ctx.restore();
   }
 

@@ -1767,6 +1767,56 @@ textarea, input, pre, code {
   font-size: 12px;
 }
 
+.pip-tip > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .bottom-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+  }
+
+  .bottom-bar > div:last-child {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .pip-tip {
+    width: 100%;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.35;
+  }
+
+  .region-banner {
+    top: 48px;
+    font-size: 12px;
+    padding: 4px 12px;
+    max-width: calc(100% - 24px);
+    text-align: center;
+  }
+
+  .toast-container,
+  #app.era-8bit .toast-container {
+    top: 88px;
+    left: 12px;
+    right: 12px;
+  }
+
+  .interact-prompt {
+    bottom: 162px;
+    max-width: calc(100% - 24px);
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+}
+
 /* ==================== MODALS ==================== */
 .modal-backdrop {
   position: fixed;
