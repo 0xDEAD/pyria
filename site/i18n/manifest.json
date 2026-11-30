@@ -12,6 +12,12 @@
       "name": "German",
       "nativeName": "Deutsch",
       "shortLabel": "DE"
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "shortLabel": "FR"
     }
   ]
 }

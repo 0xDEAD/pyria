@@ -1,0 +1,409 @@
+{
+  "locale": "fr",
+  "entries": {
+    "characterCreation/description": {
+      "src": "bb4f285d15a8",
+      "text": "Les joueurs forgent leur héros Dompteur de Code en tapant de vrais appels de fonctions Python."
+    },
+    "characterCreation/functions/set_name/description": {
+      "src": "f966797a9d39",
+      "text": "Définit le nom affiché de ton héros (de 2 à 16 caractères)."
+    },
+    "characterCreation/functions/preview_skin/description": {
+      "src": "a6c66dce0b53",
+      "text": "Change la teinte de peau sur le sprite de ton héros."
+    },
+    "characterCreation/functions/preview_hair/description": {
+      "src": "7df0415cd42f",
+      "text": "Change la coupe de cheveux sur le sprite de ton héros."
+    },
+    "characterCreation/functions/preview_tunic/description": {
+      "src": "413bbef9c935",
+      "text": "Change la couleur de la tunique de départ de ton héros."
+    },
+    "characterCreation/functions/confirm_hero/description": {
+      "src": "5742559197c7",
+      "text": "Valide ton héros et lance l'aventure dans la Prairie Murmurante."
+    },
+    "unlockables/hat-explorer/name": {
+      "src": "7d050f8a8e27",
+      "text": "Chapeau d'Explorateur"
+    },
+    "unlockables/hat-explorer/description": {
+      "src": "7d9215736cc9",
+      "text": "Un solide chapeau de prairie à large bord, décoré d'une petite plume pixel lumineuse."
+    },
+    "unlockables/stat-charisma-1/name": {
+      "src": "087cfc415234",
+      "text": "Étincelle Charisme +1"
+    },
+    "unlockables/stat-charisma-1/description": {
+      "src": "1dd26ced9d24",
+      "text": "Renforce ton Lien Dragon et débloque des dialogues bonus trop sympas avec Pip et Bram."
+    },
+    "unlockables/boots-swift/name": {
+      "src": "d8a8db617600",
+      "text": "Bottes Pas-Vif"
+    },
+    "unlockables/boots-swift/description": {
+      "src": "47cf94e57129",
+      "text": "Augmente ta vitesse de marche sur les pierres moussues et les dalles de donjon."
+    },
+    "unlockables/shield-oak/name": {
+      "src": "359fbd8c4762",
+      "text": "Bouclier Runique Chêne"
+    },
+    "unlockables/shield-oak/description": {
+      "src": "96f3bfda8f2e",
+      "text": "Taillé dans le bois de la Prairie Murmurante et gravé de crochets protecteurs."
+    },
+    "unlockables/tunic-crimson/name": {
+      "src": "4ea816b20007",
+      "text": "Tunique Pourpre de Braise"
+    },
+    "unlockables/tunic-crimson/description": {
+      "src": "153dcefe516c",
+      "text": "Tunique d'aventurier anti-flammes teinte à la poussière de charbon de la Caverne de Braise."
+    },
+    "unlockables/hat-dragon-helm/name": {
+      "src": "5ee20288a1f1",
+      "text": "Heaume Dragon Emberwing"
+    },
+    "unlockables/hat-dragon-helm/description": {
+      "src": "08fe0e4d59a8",
+      "text": "Un heaume à cornes forgé en l'honneur d'Emberwing, luisant de chaudes braises pixel."
+    },
+    "unlockables/tunic-navy/name": {
+      "src": "7e6de6b02e5e",
+      "text": "Tunique Marine Garde-Givre"
+    },
+    "unlockables/tunic-navy/description": {
+      "src": "898396eb024b",
+      "text": "Tunique bleu nuit bordée de fourrure, taillée pour les vents de la Combe Givrée."
+    },
+    "unlockables/hat-wizard-cap/name": {
+      "src": "33e690f32b21",
+      "text": "Chapeau Mage Boucle-Étoile"
+    },
+    "unlockables/hat-wizard-cap/description": {
+      "src": "8b0d61b00972",
+      "text": "Un chapeau pointu brodé de runes argentées aux astuces de texte."
+    },
+    "unlockables/cloak-tide/name": {
+      "src": "bf501d3041f1",
+      "text": "Cape Tisse-Marée"
+    },
+    "unlockables/cloak-tide/description": {
+      "src": "370435af44c7",
+      "text": "Une cape vert d'eau éclatante qui ondule même dans l'air 8-Bit."
+    },
+    "unlockables/stat-courage-1/name": {
+      "src": "a08aaa9a331c",
+      "text": "Blason Courage +1"
+    },
+    "unlockables/stat-courage-1/description": {
+      "src": "93e81ce3877b",
+      "text": "Affermit l'esprit de ton héros face aux Tempêtes de Glitch du Seigneur Null."
+    },
+    "unlockables/pip-scarf-ember/name": {
+      "src": "0689753aeeb4",
+      "text": "Écharpe Héros 8-Bit de Pip"
+    },
+    "unlockables/pip-scarf-ember/description": {
+      "src": "890663aa7b62",
+      "text": "Une petite écharpe rouge qui flotte au vent pour Pip, en l'honneur des 8 Bits restaurés !"
+    },
+    "unlockables/shield-coral/name": {
+      "src": "d6c1cfa06be0",
+      "text": "Écu Corail Verre-Marée"
+    },
+    "unlockables/shield-coral/description": {
+      "src": "0a51419dd006",
+      "text": "Un bouclier 16-Bit lumineux poussé dans les récifs des Hauts-Fonds Coralliens."
+    },
+    "unlockables/boots-sky/name": {
+      "src": "cf32d4f9e9cd",
+      "text": "Bottes Célestes Méca"
+    },
+    "unlockables/boots-sky/description": {
+      "src": "e700c48bbe0d",
+      "text": "Des bottes en laiton à ressorts de la Fonderie à Vapeur pour cavaler encore plus vite !"
+    },
+    "unlockables/cloak-caldera/name": {
+      "src": "aaf5c01cf273",
+      "text": "Cape Flamme de Caldeira"
+    },
+    "unlockables/cloak-caldera/description": {
+      "src": "acf2664d7ace",
+      "text": "Une chaude cape rubis confectionnée dans les labos de l'Alambic de Cristal."
+    },
+    "unlockables/hat-sky-captain/name": {
+      "src": "f3da547adca9",
+      "text": "Chapeau Capitaine du Ciel"
+    },
+    "unlockables/hat-sky-captain/description": {
+      "src": "64cc0dbc368f",
+      "text": "Un chapeau de capitaine bleu ciel plein de panache, porté sur les dirigeables du Quai des Nuages."
+    },
+    "unlockables/pip-scarf-sky/name": {
+      "src": "6c152ba558ec",
+      "text": "Écharpe Stellaire de Pip"
+    },
+    "unlockables/pip-scarf-sky/description": {
+      "src": "d5902cd5dd0e",
+      "text": "Une écharpe bleu ciel éclatante pour Pip afin de fêter la victoire au Trône 16-Bit !"
+    },
+    "unlockables/shield-prism/name": {
+      "src": "b16b9a5e27b0",
+      "text": "Bouclier Prisme Cristal"
+    },
+    "unlockables/shield-prism/description": {
+      "src": "c392ef7a8b24",
+      "text": "Un bouclier de cristal taillé des Cavernes Prismatiques qui accroche les reflets arc-en-ciel."
+    },
+    "unlockables/hat-prism-visor/name": {
+      "src": "381070f77500",
+      "text": "Visière Couronne Prisme"
+    },
+    "unlockables/hat-prism-visor/description": {
+      "src": "9e9e92b0910b",
+      "text": "Un diadème de cristal des Archives de Cristal serti de gemmes 3D lumineuses."
+    },
+    "unlockables/stat-charisma-2/name": {
+      "src": "d4ff0043b1a3",
+      "text": "Aura Éclat Prisme +2"
+    },
+    "unlockables/stat-charisma-2/description": {
+      "src": "d6665697bce8",
+      "text": "Booste le Charisme de +2 et entoure ton héros d'étincelles de cristal flottantes."
+    },
+    "unlockables/cloak-citadel/name": {
+      "src": "971448936fc8",
+      "text": "Cape Stellaire Polygone"
+    },
+    "unlockables/cloak-citadel/description": {
+      "src": "fb138f209bda",
+      "text": "Une cape 3D violet royal bordée d'or venue du Bastion Bouclier."
+    },
+    "unlockables/boots-starlight/name": {
+      "src": "5c636e1b1d8e",
+      "text": "Bottes Pas-Gravité"
+    },
+    "unlockables/boots-starlight/description": {
+      "src": "c324d1d94783",
+      "text": "Des bottes de vitesse ultimes forgées dans la Citadelle Polygone de Vortex pour filer comme l'éclair !"
+    },
+    "unlockables/shield-aegis-64/name": {
+      "src": "ac9c1b33014e",
+      "text": "Bouclier Gardien 64-Bit"
+    },
+    "unlockables/shield-aegis-64/description": {
+      "src": "f7b49aecdd54",
+      "text": "Un bouclier 3D or et cobalt forgé tout en haut de la Terrasse Balise."
+    },
+    "unlockables/stat-courage-2/name": {
+      "src": "0d7af4f19b47",
+      "text": "Aura Héros 64-Bit +2"
+    },
+    "unlockables/stat-courage-2/description": {
+      "src": "5ac55425d8e6",
+      "text": "Booste le Courage de +2 et enveloppe ton héros d'une lumière stellaire dorée 64-Bit."
+    },
+    "unlockables/pip-scarf-crown/name": {
+      "src": "15f436725304",
+      "text": "Écharpe Royale Or de Pip"
+    },
+    "unlockables/pip-scarf-crown/description": {
+      "src": "b4de99bc6776",
+      "text": "Une écharpe dorée de champion pour Pip venue de la Cour de Pierrelune !"
+    },
+    "unlockables/hat-crown-64/name": {
+      "src": "00e7abe899e9",
+      "text": "Couronne 64-Bit d'Aurelion"
+    },
+    "unlockables/hat-crown-64/description": {
+      "src": "302b87e9553e",
+      "text": "La légendaire Couronne 64-Bit en or portée par les Grands Dompteurs de Code de Pyria !"
+    },
+    "consumables/consumable-arrows/name": {
+      "src": "ed48b52cbebe",
+      "text": "Flèches Runiques (Cumulable)"
+    },
+    "consumables/consumable-arrows/description": {
+      "src": "5a931ac9a0b9",
+      "text": "Forge des flèches pixel lumineuses. Utilise une boucle `for` ou `forge_arrows(5)` pour remplir tout un carquois !"
+    },
+    "consumables/consumable-potions/name": {
+      "src": "e9ac2ebcb4db",
+      "text": "Potion Stellaire (Cumulable)"
+    },
+    "consumables/consumable-potions/description": {
+      "src": "188ddf279421",
+      "text": "Prépare une potion d'énergie dragon pétillante. Super pour tester les boucles et les calculs d'Éclats !"
+    },
+    "consumables/consumable-custom/name": {
+      "src": "03f7f7eeeee9",
+      "text": "Forge Relique Perso (Cumulable)"
+    },
+    "consumables/consumable-custom/description": {
+      "src": "ced763b528dc",
+      "text": "Passe un objet `class` avec `.name` et `.power` (ou un nom et une puissance) pour forger ta propre relique !"
+    },
+    "workshopRecipes/recipe-say-anvil/title": {
+      "src": "ab58fc1021c9",
+      "text": "Saluer l'enclume de Bram"
+    },
+    "workshopRecipes/recipe-say-anvil/description": {
+      "src": "046f60c44ba2",
+      "text": "Teste l'enclume de Bram tout de suite avec `say()` et `shout()` avant de dépenser le moindre Éclat de Byte !"
+    },
+    "workshopRecipes/recipe-say-anvil/starterCode": {
+      "src": "eacae7519f44",
+      "text": "# Salue l'enclume de Bram avec des sorts d'entraînement !\nsay(\"Hello, Bram!\")\nshout(\"Sparks ready!\")\n"
+    },
+    "workshopRecipes/recipe-if-budget/title": {
+      "src": "3a05cfb1d0d2",
+      "text": "Shopping Malin d'Éclats"
+    },
+    "workshopRecipes/recipe-if-budget/description": {
+      "src": "ba2a32b5e09a",
+      "text": "Vérifie `get_shards()` avec `if`/`elif`/`else` pour forger automatiquement le meilleur équipement que tu peux t'offrir !"
+    },
+    "workshopRecipes/recipe-if-budget/starterCode": {
+      "src": "aa7e7a9857e9",
+      "text": "# Choisis ton équipement automatiquement selon tes Éclats de Byte !\nbudget = get_shards()\nif budget >= 35:\n    equip_boots(\"swift\")\nelif budget >= 25:\n    wear_hat(\"explorer\")\nelif budget >= 5:\n    forge_arrows(1)\nelse:\n    say(\"Saving up more Byte Shards!\")\n"
+    },
+    "workshopRecipes/recipe-loop-arrows/title": {
+      "src": "a7af9dedd3b2",
+      "text": "Carquois de 5 Flèches Runiques"
+    },
+    "workshopRecipes/recipe-loop-arrows/description": {
+      "src": "a81984f3cc55",
+      "text": "Utilise une boucle `for` pour forger 5 Flèches Runiques cumulables (5 Éclats pièce = 25 Éclats)."
+    },
+    "workshopRecipes/recipe-loop-arrows/starterCode": {
+      "src": "d842378f4394",
+      "text": "# Forge 5 Flèches Runiques avec une boucle for : une flèche par lettre !\nfor letter in \"ARROW\":\n    forge_arrows(1)\n"
+    },
+    "workshopRecipes/recipe-def-loadout/title": {
+      "src": "e008252eac23",
+      "text": "Kit d'Aventure Réutilisable"
+    },
+    "workshopRecipes/recipe-def-loadout/description": {
+      "src": "958af65ae616",
+      "text": "Crée une fonction `def` qui fabrique le nombre de flèches et de potions de ton choix en un seul appel."
+    },
+    "workshopRecipes/recipe-def-loadout/starterCode": {
+      "src": "6aaf5a771f94",
+      "text": "# Crée une fonction réutilisable pour préparer ton équipement d'aventure !\ndef build_loadout(arrows, potions):\n    forge_arrows(arrows)\n    brew_potion(potions)\n\nbuild_loadout(3, 1)\n"
+    },
+    "workshopRecipes/recipe-class-relic/title": {
+      "src": "b6517a15943b",
+      "text": "Plan de Relique Perso"
+    },
+    "workshopRecipes/recipe-class-relic/description": {
+      "src": "8fc20fc56d1c",
+      "text": "Crée ta propre `class` Python avec `.name` et `.power`, puis passe un objet à `forge_custom()` !"
+    },
+    "workshopRecipes/recipe-class-relic/starterCode": {
+      "src": "4a520799a7d4",
+      "text": "# Invente ta propre classe Relic et forge-la !\nclass Relic:\n    def __init__(self, name, power):\n        self.name = name\n        self.power = power\n\nmy_relic = Relic(\"Dragonfang Blade\", 10)\nforge_custom(my_relic)\n"
+    },
+    "workshopChallenges/ws-chal-anvil-greeting/title": {
+      "src": "50ba1d82b827",
+      "text": "Réveiller la Forge"
+    },
+    "workshopChallenges/ws-chal-anvil-greeting/prompt": {
+      "src": "df284760cd55",
+      "text": "Utilise `say()` (ou `print()`) pour afficher `\"Anvil awake!\"` afin que Bram puisse allumer la forge."
+    },
+    "workshopChallenges/ws-chal-anvil-greeting/realmHint": {
+      "src": "633f544e1d3f",
+      "text": "Début Royaume 1"
+    },
+    "workshopChallenges/ws-chal-anvil-greeting/starterCode": {
+      "src": "4d3acfac121f",
+      "text": "# Dis à Bram que l'enclume est réveillée !\n"
+    },
+    "workshopChallenges/ws-chal-arrow-bundle/title": {
+      "src": "4831e4fbee75",
+      "text": "Révision Calcul de Carquois"
+    },
+    "workshopChallenges/ws-chal-arrow-bundle/prompt": {
+      "src": "9bc32ae5eae5",
+      "text": "Crée `quivers = 3` et `arrows_per_quiver = 6`, range `quivers * arrows_per_quiver` dans `total_arrows`, puis appelle `say()` avec `total_arrows`."
+    },
+    "workshopChallenges/ws-chal-arrow-bundle/realmHint": {
+      "src": "ceb7f545d030",
+      "text": "Révision Ère 1"
+    },
+    "workshopChallenges/ws-chal-arrow-bundle/starterCode": {
+      "src": "e53a6597d5f0",
+      "text": "# Calcule le total de flèches pour 3 carquois de 6\nquivers = 3\narrows_per_quiver = 6\n"
+    },
+    "workshopChallenges/ws-chal-budget-check/title": {
+      "src": "39781394c4fd",
+      "text": "Le Bon Plan de Bram"
+    },
+    "workshopChallenges/ws-chal-budget-check/prompt": {
+      "src": "fcf7fd88c495",
+      "text": "Avec `shards = 40` et `price = 35`, si `shards >= price`, utilise say pour afficher `\"Forge it!\"` ; sinon, affiche `\"Keep saving!\"`."
+    },
+    "workshopChallenges/ws-chal-budget-check/realmHint": {
+      "src": "ceb7f545d030",
+      "text": "Révision Ère 1"
+    },
+    "workshopChallenges/ws-chal-budget-check/starterCode": {
+      "src": "2db1097e4a16",
+      "text": "shards = 40\nprice = 35\n# Écris un test if/else ci-dessous :\n"
+    },
+    "workshopChallenges/ws-chal-loop-forging/title": {
+      "src": "bbdc4ebf074b",
+      "text": "Boucle au Rythme de l'Enclume"
+    },
+    "workshopChallenges/ws-chal-loop-forging/prompt": {
+      "src": "040cab82ec4e",
+      "text": "Utilise une boucle `for` sur le mot `\"BRAM\"` pour afficher chaque lettre avec `\"!\"` collé à la fin, une par ligne."
+    },
+    "workshopChallenges/ws-chal-loop-forging/realmHint": {
+      "src": "a460c04629cb",
+      "text": "Révision Ère 1 à 2"
+    },
+    "workshopChallenges/ws-chal-loop-forging/starterCode": {
+      "src": "35d74f497146",
+      "text": "# Utilise une boucle for pour afficher B!, R!, A! et M! sur des lignes séparées\n"
+    },
+    "workshopChallenges/ws-chal-loadout-fn/title": {
+      "src": "c4704f84d6e7",
+      "text": "Fonction Coût de Forge"
+    },
+    "workshopChallenges/ws-chal-loadout-fn/prompt": {
+      "src": "5d6fca467eb2",
+      "text": "Écris une fonction `bundle_cost(arrows, potions)` qui renvoie `arrows * 5 + potions * 10`, puis affiche `bundle_cost(4, 2)` avec print."
+    },
+    "workshopChallenges/ws-chal-loadout-fn/realmHint": {
+      "src": "ab23b3f41560",
+      "text": "Révision Ère 2 à 3"
+    },
+    "workshopChallenges/ws-chal-loadout-fn/starterCode": {
+      "src": "adbedf4865cd",
+      "text": "# Définis bundle_cost(arrows, potions) et affiche bundle_cost(4, 2)\n"
+    },
+    "workshopChallenges/ws-chal-relic-class/title": {
+      "src": "933f40144297",
+      "text": "Classe Relique de Maître"
+    },
+    "workshopChallenges/ws-chal-relic-class/prompt": {
+      "src": "f02d1dc13a9d",
+      "text": "Crée une classe `Relic` dont `__init__(self, name, power)` sauvegarde `self.name` et `self.power`, plus une action `describe(self)` qui renvoie `f\"{self.name}: {self.power}\"`. Crée `r = Relic(\"Sunburst\", 9)` et affiche `r.describe()` avec print."
+    },
+    "workshopChallenges/ws-chal-relic-class/realmHint": {
+      "src": "4be39550b4be",
+      "text": "Révision Ère 4"
+    },
+    "workshopChallenges/ws-chal-relic-class/starterCode": {
+      "src": "05df528c6f4d",
+      "text": "# Crée la classe Relic et affiche r.describe()\n"
+    }
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "locale": "fr",
+  "entries": {
+    "title": {
+      "src": "0634fe3f0ed6",
+      "text": "Pyria : Le Retour des Bits"
+    },
+    "currencyName": {
+      "src": "9465308a2293",
+      "text": "Éclats de Byte"
+    },
+    "terminology/era": {
+      "src": "60c87e4af6d3",
+      "text": "Ère"
+    },
+    "terminology/realm": {
+      "src": "2919fe8558c4",
+      "text": "Royaume"
+    },
+    "terminology/trial": {
+      "src": "98a66e9745c9",
+      "text": "Épreuve"
+    },
+    "npcs/pip/name": {
+      "src": "cf648810607d",
+      "text": "Pip"
+    },
+    "npcs/pip/role": {
+      "src": "54e9f3e535b9",
+      "text": "Compagnon Dragon et Guide du Code"
+    },
+    "npcs/pip/personality": {
+      "src": "cf609650756b",
+      "text": "Petit dragon joueur et curieux qui transforme les erreurs Python flippantes en indices sympas et file plein d'astuces."
+    },
+    "npcs/pip/catchphrase": {
+      "src": "d56dc5463d13",
+      "text": "Une ligne à la fois, Dompteur de Code. C'est dans la poche !"
+    },
+    "npcs/elder-ada/name": {
+      "src": "fb6df51057bb",
+      "text": "Sage Ada"
+    },
+    "npcs/elder-ada/role": {
+      "src": "3b58b28a8659",
+      "text": "Gardienne du Grand Compilateur"
+    },
+    "npcs/elder-ada/personality": {
+      "src": "ae9c72bc89a6",
+      "text": "Conteuse douce et sage qui se souvient de Pyria en vraie 3D couleur et te guide de Royaume en Royaume."
+    },
+    "npcs/elder-ada/catchphrase": {
+      "src": "b1b87bd15953",
+      "text": "Chaque dragon sauvé redonne vie à un autre Bit de notre monde."
+    },
+    "npcs/bram/name": {
+      "src": "33c66cdb13d5",
+      "text": "Bram le Bricoleur"
+    },
+    "npcs/bram/role": {
+      "src": "da25df0cf857",
+      "text": "Maître de l'Atelier et Forgeron"
+    },
+    "npcs/bram/personality": {
+      "src": "26a9cec5ccad",
+      "text": "Nain bâtisseur joyeux et bruyant qui n'accepte que des commandes Python pour forger ton équipement avec des Éclats de Byte."
+    },
+    "npcs/bram/catchphrase": {
+      "src": "791d83ad08c2",
+      "text": "Pas de boutons dans ma boutique, petit ! Tape la commande et regarde les étincelles voler !"
+    },
+    "npcs/lord-null/name": {
+      "src": "053410c10e26",
+      "text": "Seigneur Null"
+    },
+    "npcs/lord-null/role": {
+      "src": "1858d0fc657d",
+      "text": "Le Tyran Voleur de Bits"
+    },
+    "npcs/lord-null/personality": {
+      "src": "2c00f592a267",
+      "text": "Méchant loufoque et tout buggé qui veut transformer Pyria en un grand vide de None et de code cassé."
+    },
+    "npcs/lord-null/catchphrase": {
+      "src": "ab7bdad2d138",
+      "text": "Bientôt, tout Pyria renverra None ! Mouahahaha !"
+    },
+    "conceptProgression/function_calls/label": {
+      "src": "5683ba7a9600",
+      "text": "Appeler des fonctions"
+    },
+    "conceptProgression/function_calls/description": {
+      "src": "c69eec8d3101",
+      "text": "Lancer des commandes avec des parenthèses et des infos dedans, y compris input() plus tard."
+    },
+    "conceptProgression/print_output/label": {
+      "src": "10092bb8312c",
+      "text": "Afficher du texte"
+    },
+    "conceptProgression/print_output/description": {
+      "src": "e3170fd10fc3",
+      "text": "Afficher des messages à l'écran avec say() et shout() en 8-Bit, puis print() de Python dès le 16-Bit."
+    },
+    "conceptProgression/strings/label": {
+      "src": "ec0e3aee64e3",
+      "text": "Textes et guillemets"
+    },
+    "conceptProgression/strings/description": {
+      "src": "983966d5f259",
+      "text": "Écrire du texte entre guillemets et coller des morceaux ensemble avec +."
+    },
+    "conceptProgression/variables/label": {
+      "src": "02db55bac5e3",
+      "text": "Variables"
+    },
+    "conceptProgression/variables/description": {
+      "src": "ac09750aebdc",
+      "text": "Ranger et mettre à jour des valeurs dans des boîtes nommées avec =."
+    },
+    "conceptProgression/basic_math/label": {
+      "src": "435011f253be",
+      "text": "Calculs de base"
+    },
+    "conceptProgression/basic_math/description": {
+      "src": "c53ab5354eb3",
+      "text": "Faire des calculs avec +, -, *, /, %, // et **, et ajuster des totaux avec += et -=."
+    },
+    "conceptProgression/type_conversion/label": {
+      "src": "853cf3a8df64",
+      "text": "Changer de type (int / float)"
+    },
+    "conceptProgression/type_conversion/description": {
+      "src": "909eeff6824d",
+      "text": "Transformer du texte et des nombres en entiers, en décimaux ou en texte avec int(), float() et str()."
+    },
+    "conceptProgression/booleans/label": {
+      "src": "4d1bd2f821d2",
+      "text": "Vrai et Faux"
+    },
+    "conceptProgression/booleans/description": {
+      "src": "abc724171e20",
+      "text": "Jouer avec les valeurs oui-ou-non True et False."
+    },
+    "conceptProgression/comparisons/label": {
+      "src": "3f7ad4a6c1e5",
+      "text": "Comparaisons"
+    },
+    "conceptProgression/comparisons/description": {
+      "src": "519fb55ccd4c",
+      "text": "Comparer des valeurs avec ==, !=, <, <=, > et >=."
+    },
+    "conceptProgression/conditionals_if/label": {
+      "src": "6735b244f823",
+      "text": "Conditions if"
+    },
+    "conceptProgression/conditionals_if/description": {
+      "src": "9801ad33b420",
+      "text": "Lancer du code décalé de 4 espaces seulement quand un test vaut True."
+    },
+    "conceptProgression/conditionals_elif_else/label": {
+      "src": "24f4a568dbf2",
+      "text": "If / Elif / Else"
+    },
+    "conceptProgression/conditionals_elif_else/description": {
+      "src": "84afaf4b6ef4",
+      "text": "Choisir entre plusieurs chemins dans l'ordre avec if, elif et else."
+    },
+    "conceptProgression/boolean_logic/label": {
+      "src": "7ccb729655a1",
+      "text": "And / Or / Not"
+    },
+    "conceptProgression/boolean_logic/description": {
+      "src": "2a4730c051eb",
+      "text": "Combiner ou inverser des tests True et False avec and, or et not."
+    },
+    "conceptProgression/string_methods/label": {
+      "src": "ab8d3070337e",
+      "text": "Astuces sur le texte"
+    },
+    "conceptProgression/string_methods/description": {
+      "src": "0996bb3c90c1",
+      "text": "Nettoyer et modifier du texte avec .replace(), .split(), .strip(), .lower() et .upper()."
+    },
+    "conceptProgression/for_loops/label": {
+      "src": "12bd8aba1806",
+      "text": "Boucles for"
+    },
+    "conceptProgression/for_loops/description": {
+      "src": "9a4eceda7c5d",
+      "text": "Répéter du code pour chaque lettre d'un mot, chaque élément d'une liste ou un nombre précis de fois."
+    },
+    "conceptProgression/range_function/label": {
+      "src": "92dd3d293a6c",
+      "text": "Utiliser range()"
+    },
+    "conceptProgression/range_function/description": {
+      "src": "312f4498a31c",
+      "text": "Compter sur des nombres entiers avec range(stop) et range(start, stop)."
+    },
+    "conceptProgression/lists/label": {
+      "src": "308d5a0903f2",
+      "text": "Listes"
+    },
+    "conceptProgression/lists/description": {
+      "src": "05d88da9ff95",
+      "text": "Garder un groupe ordonné d'éléments entre crochets [ ], en ajouter avec .append() et découper des tranches."
+    },
+    "conceptProgression/list_indexing/label": {
+      "src": "fc89a085583a",
+      "text": "Positions dans une liste"
+    },
+    "conceptProgression/list_indexing/description": {
+      "src": "b2e4ebde823b",
+      "text": "Lire et changer des éléments par leur numéro de place (en partant de 0, ou -1 pour le dernier)."
+    },
+    "conceptProgression/list_iteration/label": {
+      "src": "212b47d0506c",
+      "text": "Parcourir une liste"
+    },
+    "conceptProgression/list_iteration/description": {
+      "src": "37ff2a8d3b54",
+      "text": "Passer en revue chaque élément d'une liste un par un avec une boucle for."
+    },
+    "conceptProgression/while_loops/label": {
+      "src": "5d0fd4acb844",
+      "text": "Boucles while"
+    },
+    "conceptProgression/while_loops/description": {
+      "src": "5275627fe70f",
+      "text": "Répéter du code tant qu'un test reste True, ou stopper plus tôt avec break."
+    },
+    "conceptProgression/functions_def/label": {
+      "src": "225a7fd656b2",
+      "text": "Créer des fonctions"
+    },
+    "conceptProgression/functions_def/description": {
+      "src": "bd45a6c11bf7",
+      "text": "Fabriquer tes propres commandes réutilisables avec def et des emplacements d'entrée."
+    },
+    "conceptProgression/functions_return/label": {
+      "src": "00daac92b13a",
+      "text": "Renvoyer des valeurs"
+    },
+    "conceptProgression/functions_return/description": {
+      "src": "2dbe31262021",
+      "text": "Renvoyer une réponse depuis une fonction avec return pour que la suite du code puisse s'en servir."
+    },
+    "conceptProgression/dictionaries/label": {
+      "src": "8b442368d786",
+      "text": "Dictionnaires"
+    },
+    "conceptProgression/dictionaries/description": {
+      "src": "a5badf47f4f7",
+      "text": "Ranger des paires étiquette-valeur entre accolades {} et les lire sans danger avec .get()."
+    },
+    "conceptProgression/dict_iteration/label": {
+      "src": "c4501f1f5c81",
+      "text": "Parcourir un dictionnaire"
+    },
+    "conceptProgression/dict_iteration/description": {
+      "src": "23a765198252",
+      "text": "Passer en revue les étiquettes, les valeurs ou les paires d'un dictionnaire avec .keys(), .values() et .items()."
+    },
+    "conceptProgression/nested_loops/label": {
+      "src": "fca6703554df",
+      "text": "Boucles imbriquées"
+    },
+    "conceptProgression/nested_loops/description": {
+      "src": "e919d3e00e10",
+      "text": "Glisser une boucle dans une autre pour gérer des grilles et des paires."
+    },
+    "conceptProgression/classes_intro/label": {
+      "src": "d00ac35b8125",
+      "text": "Débuter les classes"
+    },
+    "conceptProgression/classes_intro/description": {
+      "src": "662d8bf6f6c6",
+      "text": "Créer des plans d'objets 3D avec class et __init__, stocker des infos dans self et ajouter des actions."
+    },
+    "conceptProgression/f_strings/label": {
+      "src": "e538b397d7fe",
+      "text": "f-Strings"
+    },
+    "conceptProgression/f_strings/description": {
+      "src": "79e43e8f385a",
+      "text": "Insérer des variables directement dans du texte avec f\"...{var}...\"."
+    },
+    "conceptProgression/tuples/label": {
+      "src": "8e21e2d612f4",
+      "text": "Tuples"
+    },
+    "conceptProgression/tuples/description": {
+      "src": "ee893bf0daf5",
+      "text": "Groupes verrouillés entre parenthèses comme (x, y, z) qui se déballent proprement dans des variables."
+    },
+    "conceptProgression/coords_3d/label": {
+      "src": "48d7a4ae5699",
+      "text": "Points 3D (x, y, z)"
+    },
+    "conceptProgression/coords_3d/description": {
+      "src": "7cd2be052d13",
+      "text": "Utiliser x, y et la hauteur z pour placer et déplacer des trucs dans des mondes 3D."
+    },
+    "conceptProgression/list_comprehensions/label": {
+      "src": "db9d284a4b96",
+      "text": "Listes en une ligne"
+    },
+    "conceptProgression/list_comprehensions/description": {
+      "src": "391a602f2803",
+      "text": "Construire une liste neuve ou filtrée en une seule petite ligne de Python."
+    },
+    "conceptProgression/generator_expressions/label": {
+      "src": "e063735ec989",
+      "text": "Boucles sans crochets"
+    },
+    "conceptProgression/generator_expressions/description": {
+      "src": "dcc0088888af",
+      "text": "Glisser une mini-boucle directement dans sum() ou max() sans aucun crochet."
+    },
+    "conceptProgression/dictionaries_nested/label": {
+      "src": "ce47ef2131d7",
+      "text": "Dictionnaires imbriqués"
+    },
+    "conceptProgression/dictionaries_nested/description": {
+      "src": "d9b778bf3268",
+      "text": "Mettre des dictionnaires dans d'autres dictionnaires pour ranger des salles, des objets et des données de jeu."
+    },
+    "conceptProgression/sets/label": {
+      "src": "fbb0f1b48888",
+      "text": "Ensembles (Sets)"
+    },
+    "conceptProgression/sets/description": {
+      "src": "7fcba9f8bbe0",
+      "text": "Ne garder que des éléments uniques et comparer des groupes avec & (en commun) et - (différence)."
+    },
+    "conceptProgression/error_handling/label": {
+      "src": "61c338c76f65",
+      "text": "Try / Except"
+    },
+    "conceptProgression/error_handling/description": {
+      "src": "bfb53ef7be11",
+      "text": "Rattraper les erreurs avec try et except pour que de mauvaises données ne fassent jamais planter ton programme."
+    },
+    "conceptProgression/class_inheritance/label": {
+      "src": "27e02a5f5b4e",
+      "text": "Héritage de classes"
+    },
+    "conceptProgression/class_inheritance/description": {
+      "src": "f9973acca9d9",
+      "text": "Créer des classes enfants qui repartent d'une classe parente en utilisant super().__init__(...)."
+    },
+    "conceptProgression/world_scripting_3d/label": {
+      "src": "3eac933fe61e",
+      "text": "Coder des mondes 3D"
+    },
+    "conceptProgression/world_scripting_3d/description": {
+      "src": "03e154a6669f",
+      "text": "Combiner des objets, des règles de tri et des déplacements 3D pour animer des mondes 64-Bit bien vivants."
+    }
+  }
+}
