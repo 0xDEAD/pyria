@@ -12,6 +12,7 @@ import {
   TEX,
   getN64TextureAtlas,
 } from './n64Textures.js?v=20261127u';
+import { resolveTiledBiome, resolveN64Biome } from './cutsceneBiomes.js?v=20261130a';
 import { drawCutscene3DStage } from './renderer3d.js?v=20261128b';
 
 function escapeHtml(str) {
@@ -21,27 +22,6 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 }
-
-const BIOME_BACKDROPS = {
-  'realm-01-meadow': ['#14281d', '#0b1510'],
-  'realm-02-ruins': ['#1c2434', '#0c101a'],
-  'realm-03-cavern': ['#311612', '#140908'],
-  'realm-04-hollow': ['#12263a', '#09121e'],
-  'realm-05-woods': ['#15281c', '#0a140e'],
-  'realm-06-crypt': ['#10262b', '#071216'],
-  'realm-64-01-valley': ['#1d4ed8', '#143628'],
-  'realm-64-07-mesh': ['#0e7490', '#134e4a'],
-  'realm-64-08-terrace': ['#0b1026', '#312e81'],
-  'realm-64-09-mounting': ['#155e75', '#1e293b'],
-  'realm-64-10-hive': ['#a16207', '#422006'],
-  'realm-64-11-scale': ['#3f3f46', '#18181b'],
-  'realm-64-12-crest': ['#7c2d12', '#431407'],
-  'realm-64-05-workshop': ['#9a3412', '#1c1917'],
-  'realm-64-13-signal': ['#065f46', '#022c22'],
-  'realm-64-02-courtyard': ['#1e40af', '#334155'],
-  'realm-64-14-keystone': ['#4c1d95', '#1e1b4b'],
-  'realm-64-04-sanctum': ['#2e1065', '#7f1d1d'],
-};
 
 // Extract a single 56x56 tileable texture from the procedural N64 atlas as a CanvasPattern
 const N64_PATTERNS = new Map();
@@ -74,27 +54,20 @@ function getN64Pattern(ctx, slot) {
   }
 }
 
-// Live 8-Bit NES / 16-Bit SNES tileset stage using real game tiles
+// Live 8-Bit NES / 16-Bit SNES tileset stage using real game tiles matching the realm's biome
 function drawTiledEraStage(ctx, eraKey, realmId, sprites, now) {
   const is16 = eraKey === '16bit';
-  const [cTop, cBot] = BIOME_BACKDROPS[realmId] || (is16 ? ['#1d4ed8', '#0f172a'] : ['#0f172a', '#080c17']);
+  const biome = resolveTiledBiome(realmId);
+  const [cTop, cMid, cBot] = is16 ? biome.sky16 : biome.sky8;
   const sky = ctx.createLinearGradient(0, 0, 0, 88);
-  sky.addColorStop(0, is16 ? '#1e3a8a' : cTop);
-  sky.addColorStop(0.65, is16 ? '#38bdf8' : '#1e293b');
-  sky.addColorStop(1, is16 ? '#bae6fd' : cBot);
+  sky.addColorStop(0, cTop);
+  sky.addColorStop(0.65, cMid);
+  sky.addColorStop(1, cBot);
   ctx.fillStyle = sky;
   ctx.fillRect(0, 0, 320, 148);
 
-  // Pixel stars (8-bit) or drifting SNES clouds (16-bit)
-  if (!is16) {
-    for (let i = 0; i < 24; i++) {
-      const sx = (i * 47 + 13) % 316;
-      const sy = (i * 29 + 7) % 58;
-      const tw = Math.sin(now * 0.004 + i) > 0.2 ? 0.85 : 0.35;
-      ctx.fillStyle = `rgba(254, 240, 138, ${tw})`;
-      ctx.fillRect(sx, sy, 2, 2);
-    }
-  } else {
+  const skyDecor = is16 ? biome.skyDecor16 : biome.skyDecor8;
+  if (skyDecor === 'clouds') {
     const drift = (now * 0.008) % 360;
     for (let i = 0; i < 5; i++) {
       const cx = ((i * 78 + drift) % 360) - 24;
@@ -103,10 +76,32 @@ function drawTiledEraStage(ctx, eraKey, realmId, sprites, now) {
       ctx.fillRect(Math.round(cx), cy, 26, 6);
       ctx.fillRect(Math.round(cx + 5), cy - 4, 16, 4);
     }
+  } else if (skyDecor === 'embers') {
+    for (let i = 0; i < 20; i++) {
+      const ex = (i * 43 + Math.round(Math.sin(now * 0.003 + i) * 8) + 320) % 320;
+      const ey = (64 - ((now * 0.015 + i * 19) % 64));
+      ctx.fillStyle = i % 2 === 0 ? 'rgba(251, 146, 60, 0.85)' : 'rgba(254, 240, 138, 0.8)';
+      ctx.fillRect(Math.round(ex), Math.round(ey), 2, 2);
+    }
+  } else if (skyDecor === 'snow') {
+    for (let i = 0; i < 24; i++) {
+      const sx = (i * 37 + Math.round(Math.sin(now * 0.002 + i) * 6) + 320) % 320;
+      const sy = (now * 0.012 + i * 17) % 66;
+      ctx.fillStyle = 'rgba(224, 242, 254, 0.85)';
+      ctx.fillRect(Math.round(sx), Math.round(sy), 2, 2);
+    }
+  } else {
+    for (let i = 0; i < 24; i++) {
+      const sx = (i * 47 + 13) % 316;
+      const sy = (i * 29 + 7) % 58;
+      const tw = Math.sin(now * 0.004 + i) > 0.2 ? 0.85 : 0.35;
+      ctx.fillStyle = `rgba(254, 240, 138, ${tw})`;
+      ctx.fillRect(sx, sy, 2, 2);
+    }
   }
 
-  // Distant pixel hills + warm SNES sunbeam in 16-bit
-  ctx.fillStyle = is16 ? '#1e6b4a' : '#14281d';
+  // Distant pixel hills + warm SNES sunbeam in sunlit 16-bit biomes
+  ctx.fillStyle = is16 ? biome.hill16 : biome.hill8;
   ctx.beginPath();
   ctx.moveTo(0, 74);
   for (let x = 0; x <= 320; x += 32) {
@@ -117,7 +112,7 @@ function drawTiledEraStage(ctx, eraKey, realmId, sprites, now) {
   ctx.closePath();
   ctx.fill();
 
-  if (is16) {
+  if (is16 && biome.sun16) {
     const sun = ctx.createRadialGradient(48, 18, 4, 48, 18, 150);
     sun.addColorStop(0, 'rgba(254, 243, 199, 0.28)');
     sun.addColorStop(1, 'rgba(254, 243, 199, 0)');
@@ -129,17 +124,21 @@ function drawTiledEraStage(ctx, eraKey, realmId, sprites, now) {
   const T = 16;
   const startY = 68;
   const cols = 20;
+  const isCoastal = biome.key === 'shallows' || biome.key === 'grotto' || biome.key === 'lighthouse';
+  const outerProp = is16 ? biome.propOuter16 : biome.propOuter8;
+  const innerProp = biome.propInner;
+
   for (let row = 0; row < 5; row++) {
     const y = startY + row * T;
     for (let col = 0; col < cols; col++) {
       const x = col * T;
-      let gTile = 'grass';
-      if (row === 0 && (col === 8 || col === 9 || col === 10 || col === 11)) {
-        gTile = 'water';
+      let gTile = biome.ground;
+      if (biome.liquid && row === 0 && (isCoastal || (col >= 7 && col <= 12))) {
+        gTile = biome.liquid;
       } else if (row === 2 || row === 3) {
-        gTile = 'dirt_path';
-      } else if ((col + row) % 5 === 0) {
-        gTile = 'grass_flower';
+        gTile = biome.path;
+      } else if (biome.accent && (col + row) % 5 === 0) {
+        gTile = biome.accent;
       }
       if (sprites) {
         const tileId = is16 && typeof sprites.getTileVariantId === 'function'
@@ -147,19 +146,31 @@ function drawTiledEraStage(ctx, eraKey, realmId, sprites, now) {
           : gTile;
         sprites.drawTile(ctx, tileId, eraKey, x, y, T, T);
       } else {
-        ctx.fillStyle = gTile === 'dirt_path' ? '#a67c52' : gTile === 'water' ? '#0284c7' : '#2d6a4f';
+        ctx.fillStyle =
+          gTile === 'dirt_path' || gTile === 'sand' ? '#a67c52'
+          : gTile === 'water' ? '#0284c7'
+          : gTile === 'lava' ? '#ea580c'
+          : gTile === 'ice_floor' ? '#7dd3fc'
+          : gTile === 'obsidian_floor' || gTile === 'star_tile' ? '#1e1b4b'
+          : gTile === 'brass_floor' ? '#b45309'
+          : gTile === 'cloud_floor' ? '#cbd5e1'
+          : gTile === 'stone_floor' ? '#64748b'
+          : '#2d6a4f';
         ctx.fillRect(x, y, T, T);
       }
       if (gTile === 'water' && Math.sin(now * 0.004 + col) > 0.3) {
         ctx.fillStyle = 'rgba(224, 242, 254, 0.45)';
         ctx.fillRect(x + 3, y + 6, 8, 2);
+      } else if (gTile === 'lava' && Math.sin(now * 0.005 + col * 1.3) > 0.2) {
+        ctx.fillStyle = 'rgba(254, 240, 138, 0.55)';
+        ctx.fillRect(x + 4, y + 7, 7, 2);
       }
-      // Framing trees & torches on the far back row
+      // Framing biome-authentic decor props on the far back row
       if (row === 0 && sprites) {
         if (col === 1 || col === 2 || col === 17 || col === 18) {
-          sprites.drawTile(ctx, is16 ? 'pine_tree' : 'tree', eraKey, x, y - 6, T, T);
+          sprites.drawTile(ctx, outerProp, eraKey, x, y - 6, T, T);
         } else if (col === 5 || col === 14) {
-          sprites.drawTile(ctx, 'torch', eraKey, x, y - 4, T, T);
+          sprites.drawTile(ctx, innerProp, eraKey, x, y - 4, T, T);
         }
       }
     }
@@ -169,10 +180,10 @@ function drawTiledEraStage(ctx, eraKey, realmId, sprites, now) {
 // Live 64-Bit Nintendo 64 Textured 3D stage matching n64Renderer.js (cobalt sky, clouds, mountains,
 // procedural N64 textures, pine trees, battlements/crystals, and N64 atmospheric horizon fog!)
 function drawN64Stage(ctx, realmId, now) {
-  const id = String(realmId || '').toLowerCase();
-  const isObs = id.includes('observatory') || id.includes('star');
-  const isSanctum = id.includes('sanctum') || id.includes('crypt');
-  const isCourt = id.includes('courtyard') || id.includes('ruins');
+  const n64Biome = resolveN64Biome(realmId);
+  const isObs = n64Biome === 'observatory';
+  const isSanctum = n64Biome === 'sanctum';
+  const isCourt = n64Biome === 'courtyard';
 
   const horizonY = 66;
   const sky = ctx.createLinearGradient(0, 0, 0, horizonY + 8);
@@ -467,7 +478,7 @@ export const STORY_CUTSCENES = {
         side: 'right',
         vfx: 'bit_restore',
         stageEra: '16bit',
-        stageRealm: 'realm-16-01-shallows',
+        stageRealm: 'realm-16-16-throne',
         text: 'Incredible, {heroName}! You conquered all four Acts of the 16-Bit Era and shattered Lord Null’s Throne! Watch the horizon tilt upward!',
       },
       {
@@ -770,6 +781,11 @@ export function playCutscene({
     beatStartTime = performance.now();
     const beat = beats[beatIndex];
     resolveRightSprite(beat);
+
+    if (!usesHdScene) {
+      const beatEra = beat.eraTransition?.toEra || beat.stageEra || eraKey;
+      canvas.classList.toggle('pixel-canvas', beatEra !== '64bit');
+    }
 
     fullText = String(beat.text || '').replace(/\{heroName\}/g, heroName);
     charCount = 0;
