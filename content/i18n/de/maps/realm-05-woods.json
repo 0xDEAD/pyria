@@ -1,0 +1,174 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-05-woods.json",
+  "entries": {
+    "name": {
+      "src": "ddcab52d87046756",
+      "text": "Echowald"
+    },
+    "regions/realm-05-woods-r0/name": {
+      "src": "d8ddbfcaf16b2503",
+      "text": "Echowald-Lager"
+    },
+    "regions/realm-05-woods-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-05-woods-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-05-woods-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-05-woods-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-05-woods-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-05-woods-r6/name": {
+      "src": "70e7fca94e5241e0",
+      "text": "Brambles Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-04-hollow/label": {
+      "src": "446b68ee7e4d1b8f",
+      "text": "Zurück zum Frostbeulengrund"
+    },
+    "entities/trigger-trial-05-01/label": {
+      "src": "ae33b9e5001eeb7f",
+      "text": "Beide müssen wahr sein: and"
+    },
+    "entities/trigger-trial-05-02/label": {
+      "src": "3285e0a8a43c3df7",
+      "text": "Reparier die Echowald-Logik!"
+    },
+    "entities/trigger-trial-05-02b/label": {
+      "src": "849cfb1d02881f10",
+      "text": "Zwei Schlüssel für eine Tür (and)"
+    },
+    "entities/trigger-trial-05-03/label": {
+      "src": "8b623b8b20cb5813",
+      "text": "Level- & Karten-Check (and + Vergleiche)"
+    },
+    "entities/trigger-trial-05-03b/label": {
+      "src": "1e3f9ead3f2ff69d",
+      "text": "Eins von beiden reicht: or"
+    },
+    "entities/trigger-trial-05-04/label": {
+      "src": "2920ddbc8e36c082",
+      "text": "Über die Schlucht (or + Vergleiche)"
+    },
+    "entities/trigger-trial-05-05/label": {
+      "src": "5fca01f39ddd4cab",
+      "text": "Dreh es um: not"
+    },
+    "entities/trigger-trial-05-05b/label": {
+      "src": "0e3bec8cb1004af7",
+      "text": "Der Ranken-Check"
+    },
+    "entities/trigger-trial-05-06/label": {
+      "src": "d79d084a5457fea1",
+      "text": "Wecke Bramble (Logik-Boss)"
+    },
+    "entities/vault-dragon-bramble/label": {
+      "src": "70e7fca94e5241e0",
+      "text": "Brambles Logik-Tresor"
+    },
+    "entities/portal-to-realm-06-crypt/label": {
+      "src": "219259d7ca4cb6d4",
+      "text": "Portal zur Versunkenen Gruft"
+    },
+    "entities/chest-realm-05-woods-1/label": {
+      "src": "429f98fd73fb68f5",
+      "text": "Echowald-Truhe #1"
+    },
+    "entities/chest-realm-05-woods-2/label": {
+      "src": "429f95fd73fb63dc",
+      "text": "Echowald-Truhe #2"
+    },
+    "entities/chest-realm-05-woods-3/label": {
+      "src": "429f96fd73fb658f",
+      "text": "Echowald-Truhe #3"
+    },
+    "entities/chest-realm-05-woods-4/label": {
+      "src": "429f93fd73fb6076",
+      "text": "Echowald-Truhe #4"
+    },
+    "entities/chest-realm-05-woods-5/label": {
+      "src": "429f94fd73fb6229",
+      "text": "Echowald-Truhe #5"
+    },
+    "entities/chest-realm-05-woods-6/label": {
+      "src": "429f91fd73fb5d10",
+      "text": "Echowald-Truhe #6"
+    },
+    "entities/bonus-realm-05-woods/label": {
+      "src": "7b2b515a6d553ddf",
+      "text": "Geheimrune: Das geerdete Echo"
+    },
+    "entities/egg-realm-05-woods-a/label": {
+      "src": "47c96f9c08a87015",
+      "text": "Rassel im hohlen Stumpf"
+    },
+    "entities/egg-realm-05-woods-a/title": {
+      "src": "439ef8ce5be8a661",
+      "text": "Wald-Blattgeist"
+    },
+    "entities/egg-realm-05-woods-a/message": {
+      "src": "7c3ab2395221d0f0",
+      "text": "Ein winziger Waldgeist lugt mit einer Holzrassel aus dem Baumstumpf: 'Kuckuck, Code-Bändiger! Du hast mein Versteck gefunden! Verrat Bramble bloß nicht, wo meine extra Eicheln liegen.'"
+    },
+    "entities/egg-realm-05-woods-b/label": {
+      "src": "e203d55e8530f3f8",
+      "text": "Eingeritzte Baumnotiz"
+    },
+    "entities/egg-realm-05-woods-b/title": {
+      "src": "c06278c8ba12ae7e",
+      "text": "Lord Nulls Geheimes Tagebuch #3"
+    },
+    "entities/egg-realm-05-woods-b/message": {
+      "src": "b62ce6628c166928",
+      "text": "Liebes Tagebuch: Ich hab ein 'and'-Schloss vor den Wald gebaut, und trotzdem ist ein Eichhörnchen reingekommen, weil ich es großgeschrieben hab. Warum ist Python so pingelig bei Kleinbuchstaben?!"
+    },
+    "entities/rune-05-r1/label": {
+      "src": "e04e78f8ec65d05b",
+      "text": "Skill-Rune: Das laute AND-Tor"
+    },
+    "entities/rune-05-r2/label": {
+      "src": "982251053f3b39ef",
+      "text": "Skill-Rune: Eichel- und Federnest"
+    },
+    "entities/rune-05-r3/label": {
+      "src": "016a5f4a66f490b9",
+      "text": "Skill-Rune: Eichhörnchenkuchen-Check"
+    },
+    "entities/rune-05-r4/label": {
+      "src": "eb7501fa0828a56a",
+      "text": "Skill-Rune: Der hohle Eulenbaum"
+    },
+    "entities/rune-05-r5/label": {
+      "src": "822a45d8db0ce5d2",
+      "text": "Skill-Rune: Kein Regen, warmes Feuer"
+    },
+    "entities/rune-05-r6/label": {
+      "src": "f2cd047622552434",
+      "text": "Skill-Rune: Der Nebelpfad-Fix"
+    }
+  }
+}

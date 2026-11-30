@@ -1,0 +1,166 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-32-08-deepvault.json",
+  "entries": {
+    "name": {
+      "src": "9515c655ea14d643",
+      "text": "Tiefenarchiv"
+    },
+    "regions/realm-32-03-caverns-r0/name": {
+      "src": "a1b0cf9df16c8a20",
+      "text": "Tiefenarchiv-Lager"
+    },
+    "regions/realm-32-03-caverns-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-32-03-caverns-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-32-03-caverns-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-32-03-caverns-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-32-03-caverns-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-32-03-caverns-r6/name": {
+      "src": "bd645dfe2c730cd3",
+      "text": "Scribes Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-32-05-archives/label": {
+      "src": "0b74226a1d0ecc01",
+      "text": "Portal zurück zu den Kristallarchiven"
+    },
+    "entities/trigger-trial-32-08-01/label": {
+      "src": "c121617496107212",
+      "text": "Werte im verschachtelten Dict ändern"
+    },
+    "entities/trigger-trial-32-03-02/label": {
+      "src": "d497b2307d4fa983",
+      "text": "Die Tiefenarchiv-Karte wirft KeyError!"
+    },
+    "entities/trigger-trial-32-05-04/label": {
+      "src": "cfac970356ff1d4c",
+      "text": "Wert im verschachtelten Dict ändern"
+    },
+    "entities/trigger-trial-32-05-05/label": {
+      "src": "c82880195bba29cf",
+      "text": "Inneren Schlüssel im Dict ergänzen"
+    },
+    "entities/trigger-trial-32-08-02/label": {
+      "src": "92bbf80dc00ed585",
+      "text": "Einen ganz neuen Raum anlegen"
+    },
+    "entities/trigger-trial-32-05-06b/label": {
+      "src": "3ba6a84b50460ddf",
+      "text": "Schlüssel und Werte mit .items() ablaufen"
+    },
+    "entities/trigger-trial-32-05-07/label": {
+      "src": "9c1ef425b7c5b196",
+      "text": "Versiegle Scribes Tiefenarchiv (Boss)"
+    },
+    "entities/vault-dragon-scribe/label": {
+      "src": "bd645dfe2c730cd3",
+      "text": "Scribes Logik-Tresor"
+    },
+    "entities/portal-to-realm-32-06-bastion/label": {
+      "src": "94138d366df05261",
+      "text": "Portal zur Schildwall-Bastion"
+    },
+    "entities/chest-realm-32-08-deepvault-1/label": {
+      "src": "e02b53d5ce1d9fda",
+      "text": "Tiefenarchiv-Truhe #1"
+    },
+    "entities/chest-realm-32-08-deepvault-2/label": {
+      "src": "e02b52d5ce1d9e27",
+      "text": "Tiefenarchiv-Truhe #2"
+    },
+    "entities/chest-realm-32-08-deepvault-3/label": {
+      "src": "e02b51d5ce1d9c74",
+      "text": "Tiefenarchiv-Truhe #3"
+    },
+    "entities/chest-realm-32-08-deepvault-4/label": {
+      "src": "e02b50d5ce1d9ac1",
+      "text": "Tiefenarchiv-Truhe #4"
+    },
+    "entities/chest-realm-32-08-deepvault-5/label": {
+      "src": "e02b4fd5ce1d990e",
+      "text": "Tiefenarchiv-Truhe #5"
+    },
+    "entities/chest-realm-32-08-deepvault-6/label": {
+      "src": "e02b4ed5ce1d975b",
+      "text": "Tiefenarchiv-Truhe #6"
+    },
+    "entities/bonus-realm-32-08-deepvault/label": {
+      "src": "3bb03361b0b82354",
+      "text": "Geheimrune: Scribes Schlüssel-Rätsel"
+    },
+    "entities/egg-realm-32-08-deepvault-a/label": {
+      "src": "fc8e49070c11c717",
+      "text": "Tintiger Drachen-Krallenabdruck"
+    },
+    "entities/egg-realm-32-08-deepvault-a/title": {
+      "src": "422ac0f08ebb5146",
+      "text": "Pips Autogramm-Training"
+    },
+    "entities/egg-realm-32-08-deepvault-a/message": {
+      "src": "d57c7d494dd5a8cb",
+      "text": "Blaue Tinten-Fußabdrücke ziehen sich über eine leere Schriftrolle: 'Sir Pip der Tapfere, Chef-Bugjäger (und Snack-Inspektor).'"
+    },
+    "entities/egg-realm-32-08-deepvault-b/label": {
+      "src": "fc514b0b1625a414",
+      "text": "Durchgestrichenes Hauptbuch"
+    },
+    "entities/egg-realm-32-08-deepvault-b/title": {
+      "src": "7d1fbfee81b8902e",
+      "text": "Nulls Highscore-Mogelei"
+    },
+    "entities/egg-realm-32-08-deepvault-b/message": {
+      "src": "63575d44c4a5a497",
+      "text": "Lord Null wollte `scores[\"lord_null\"] = 999999` in Scribes Rekordbuch mogeln, aber Scribe hat es mit wasserfester Tinte wieder auf `0` geändert!"
+    },
+    "entities/rune-32-03-r1/label": {
+      "src": "e1d9c04c0c6f9f16",
+      "text": "Skill-Rune: Der Tippfehler in der Seekarte"
+    },
+    "entities/rune-32-05-r3/label": {
+      "src": "ac20170130d3e362",
+      "text": "Skill-Rune: Bram leiht Bücher aus"
+    },
+    "entities/rune-32-05-r4/label": {
+      "src": "7fcaf1f27a634403",
+      "text": "Skill-Rune: Das blaue Buch abzeichnen"
+    },
+    "entities/rune-32-05-r6/label": {
+      "src": "c8a3b0fc76e14b8e",
+      "text": "Skill-Rune: Jeden Flügel vorlesen"
+    },
+    "entities/rune-32-08-r1/label": {
+      "src": "a428a2d6e607dd5f",
+      "text": "Skill-Rune: Tintenzähler zurücksetzen"
+    },
+    "entities/rune-32-08-r2/label": {
+      "src": "a272b3f139084b41",
+      "text": "Skill-Rune: Den Süd-Lesesaal öffnen"
+    }
+  }
+}

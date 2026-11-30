@@ -1,0 +1,162 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-02-market.json",
+  "entries": {
+    "name": {
+      "src": "deb139ab39c3c85f",
+      "text": "Treibholzmarkt"
+    },
+    "regions/realm-16-02-market-r0/name": {
+      "src": "cce4983b7bcfee0c",
+      "text": "Treibholzmarkt-Lager"
+    },
+    "regions/realm-16-02-market-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-02-market-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-02-market-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-02-market-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-02-market-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-02-market-r6/name": {
+      "src": "9ccbfd3d6a3455ce",
+      "text": "Gullwings Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-16-01-shallows/label": {
+      "src": "dafdab6898b6e86e",
+      "text": "Zurück zur Korallenbucht"
+    },
+    "entities/trigger-trial-16-02-01/label": {
+      "src": "c8ae1e1582fd26c9",
+      "text": "Schleife über eine Liste!"
+    },
+    "entities/trigger-trial-16-02-02/label": {
+      "src": "6431e776f7d92b1b",
+      "text": "Flick die Kisten-Schleife!"
+    },
+    "entities/trigger-trial-16-02-03/label": {
+      "src": "c5af7c8f662d38d0",
+      "text": "Frachtgewicht zusammenzählen"
+    },
+    "entities/trigger-trial-16-02-04/label": {
+      "src": "4fa19a5a92152606",
+      "text": "Seltene Fracht mit `in` finden"
+    },
+    "entities/trigger-trial-16-02-05/label": {
+      "src": "7f2c08235ec0bedf",
+      "text": "Hafenglocke mit range() läuten"
+    },
+    "entities/trigger-trial-16-02-06/label": {
+      "src": "082972436cb2fc0c",
+      "text": "Räume Gullwings Pier (Boss)"
+    },
+    "entities/vault-dragon-gullwing/label": {
+      "src": "9ccbfd3d6a3455ce",
+      "text": "Gullwings Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-03-grotto/label": {
+      "src": "c1db10b8371f2cbf",
+      "text": "Portal zur Perlengrotte"
+    },
+    "entities/chest-realm-16-02-market-1/label": {
+      "src": "c20b9c096f659dbe",
+      "text": "Treibholzmarkt-Truhe #1"
+    },
+    "entities/chest-realm-16-02-market-2/label": {
+      "src": "c20b9b096f659c0b",
+      "text": "Treibholzmarkt-Truhe #2"
+    },
+    "entities/chest-realm-16-02-market-3/label": {
+      "src": "c20b9a096f659a58",
+      "text": "Treibholzmarkt-Truhe #3"
+    },
+    "entities/chest-realm-16-02-market-4/label": {
+      "src": "c20ba1096f65a63d",
+      "text": "Treibholzmarkt-Truhe #4"
+    },
+    "entities/chest-realm-16-02-market-5/label": {
+      "src": "c20ba0096f65a48a",
+      "text": "Treibholzmarkt-Truhe #5"
+    },
+    "entities/chest-realm-16-02-market-6/label": {
+      "src": "c20b9f096f65a2d7",
+      "text": "Treibholzmarkt-Truhe #6"
+    },
+    "entities/bonus-realm-16-02-market/label": {
+      "src": "81860cbd8694b804",
+      "text": "Geheimrune: Gullwings `in`-Check!"
+    },
+    "entities/egg-realm-16-02-market-a/label": {
+      "src": "e57a40b7e06fa0b2",
+      "text": "Fass voller Quietscheenten"
+    },
+    "entities/egg-realm-16-02-market-a/title": {
+      "src": "a539a332731392fb",
+      "text": "Brams Bug-Jagd-Trupp"
+    },
+    "entities/egg-realm-16-02-market-a/message": {
+      "src": "a0aeae3a35db4d05",
+      "text": "Dutzende gelbe Quietscheenten tragen winzige Matrosenmützen! Auf Brams Zettel steht: 'Erklär deine kaputte Schleife einer Ente. Klappt jedes Mal!'"
+    },
+    "entities/egg-realm-16-02-market-b/label": {
+      "src": "808b34bbafc16560",
+      "text": "Möwen-Steckbrief"
+    },
+    "entities/egg-realm-16-02-market-b/title": {
+      "src": "a8f50c7a4b5cf51f",
+      "text": "Staatsfeind #0"
+    },
+    "entities/egg-realm-16-02-market-b/message": {
+      "src": "a00dfe4ebebfee6e",
+      "text": "Ein Hafenplakat warnt: 'Gesucht: Eine freche Möwe, die drei Fischbrötchen in einer einzigen for-Schleife geklaut hat. Hört auf Käpt'n Möwe.'"
+    },
+    "entities/rune-16-02-r1/label": {
+      "src": "7826d841d5514925",
+      "text": "Skill-Rune: Ruf die Segel aus"
+    },
+    "entities/rune-16-02-r2/label": {
+      "src": "d757add324d82142",
+      "text": "Skill-Rune: Die Netz-Schleife stolpert"
+    },
+    "entities/rune-16-02-r3/label": {
+      "src": "7ebcb629cbb75e6c",
+      "text": "Skill-Rune: Füll den Münzbeutel"
+    },
+    "entities/rune-16-02-r4/label": {
+      "src": "2c174396f88bd53b",
+      "text": "Skill-Rune: Vorsicht, zerbrechlich"
+    },
+    "entities/rune-16-02-r5/label": {
+      "src": "d372c0e7bf2be179",
+      "text": "Skill-Rune: Anker lichten"
+    },
+    "entities/rune-16-02-r6/label": {
+      "src": "555482671a6a9bce",
+      "text": "Skill-Rune: Nummeriere die Flöße"
+    }
+  }
+}

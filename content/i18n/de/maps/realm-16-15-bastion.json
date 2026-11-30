@@ -1,0 +1,162 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-15-bastion.json",
+  "entries": {
+    "name": {
+      "src": "eba99ac3d4a1e56a",
+      "text": "Sturmbastion"
+    },
+    "regions/realm-16-15-bastion-r0/name": {
+      "src": "962b2fe083359ec7",
+      "text": "Sturmbastion-Lager"
+    },
+    "regions/realm-16-15-bastion-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-15-bastion-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-15-bastion-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-15-bastion-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-15-bastion-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-15-bastion-r6/name": {
+      "src": "8d5f3f87a2fc282c",
+      "text": "Fulmins Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-16-14-starbridge/label": {
+      "src": "57f7873b825db285",
+      "text": "Zurück zur Sternenlichtbrücke"
+    },
+    "entities/trigger-trial-16-15-01/label": {
+      "src": "521e004dfd138497",
+      "text": "Zwei Helfer, ein Job"
+    },
+    "entities/trigger-trial-16-15-02/label": {
+      "src": "c9e4fd1f16e9a775",
+      "text": "Der Schild-Helfer gibt nichts zurück"
+    },
+    "entities/trigger-trial-16-15-03/label": {
+      "src": "f4e857cd3c69ed81",
+      "text": "Schreib den Nachschlage-Helfer"
+    },
+    "entities/trigger-trial-16-15-04/label": {
+      "src": "3955dfcbac2e1be9",
+      "text": "Schreib den Summen-Helfer"
+    },
+    "entities/trigger-trial-16-15-05/label": {
+      "src": "3191bf35a6b23760",
+      "text": "Beide Helfer zusammenstecken"
+    },
+    "entities/trigger-trial-16-15-06/label": {
+      "src": "7f4b38a284e3e920",
+      "text": "Stürm die Sturmbastion (Fulmin-Boss)"
+    },
+    "entities/vault-dragon-fulmin/label": {
+      "src": "8d5f3f87a2fc282c",
+      "text": "Fulmins Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-16-throne/label": {
+      "src": "d8e64747681dedce",
+      "text": "Portal zu Nulls 16-Bit-Thron"
+    },
+    "entities/chest-realm-16-15-bastion-1/label": {
+      "src": "eca503baf65eab91",
+      "text": "Sturmbastion-Truhe #1"
+    },
+    "entities/chest-realm-16-15-bastion-2/label": {
+      "src": "eca500baf65ea678",
+      "text": "Sturmbastion-Truhe #2"
+    },
+    "entities/chest-realm-16-15-bastion-3/label": {
+      "src": "eca501baf65ea82b",
+      "text": "Sturmbastion-Truhe #3"
+    },
+    "entities/chest-realm-16-15-bastion-4/label": {
+      "src": "eca506baf65eb0aa",
+      "text": "Sturmbastion-Truhe #4"
+    },
+    "entities/chest-realm-16-15-bastion-5/label": {
+      "src": "eca507baf65eb25d",
+      "text": "Sturmbastion-Truhe #5"
+    },
+    "entities/chest-realm-16-15-bastion-6/label": {
+      "src": "eca504baf65ead44",
+      "text": "Sturmbastion-Truhe #6"
+    },
+    "entities/bonus-realm-16-15-bastion/label": {
+      "src": "8433dc65877ad592",
+      "text": "Geheimrune: Fulmins Return-Rätsel"
+    },
+    "entities/egg-realm-16-15-bastion-a/label": {
+      "src": "1a48e976fd7a6286",
+      "text": "Blitzfrisur-Warnschild"
+    },
+    "entities/egg-realm-16-15-bastion-a/title": {
+      "src": "8c75a7881aa4a6e2",
+      "text": "Stachelhaar-Zone"
+    },
+    "entities/egg-realm-16-15-bastion-a/message": {
+      "src": "a460857b121cbc3e",
+      "text": "Eine Kupfertafel knistert leise: 'Achtung: Wer neben Fulmins Blitzspulen steht, kriegt sofort eine 200% stachelige 90er-Heldenfrisur!'"
+    },
+    "entities/egg-realm-16-15-bastion-b/label": {
+      "src": "5b1eba0455a7fb66",
+      "text": "Klemmbrett voller Mini-Jobs"
+    },
+    "entities/egg-realm-16-15-bastion-b/title": {
+      "src": "d4ea57aad0ad05e1",
+      "text": "Helferfunktions-Manifest"
+    },
+    "entities/egg-realm-16-15-bastion-b/message": {
+      "src": "a8a8313d69449592",
+      "text": "Älteste Adas Notiz: 'Warum einen riesigen Chaos-Zauber schreiben, wenn sich zwei aufgeräumte kleine Helferfunktionen die Arbeit teilen können?'"
+    },
+    "entities/rune-16-15-r1/label": {
+      "src": "2c33d86568b348ad",
+      "text": "Skill-Rune: Folge den zwei Helfern"
+    },
+    "entities/rune-16-15-r2/label": {
+      "src": "1dc75b76c7fe9b43",
+      "text": "Skill-Rune: Der Zahnrad-Leser liefert nix"
+    },
+    "entities/rune-16-15-r3/label": {
+      "src": "5b2b23c8fe8b1fef",
+      "text": "Skill-Rune: Eine Spule auslesen"
+    },
+    "entities/rune-16-15-r4/label": {
+      "src": "1bcbcac6d5a2ae6a",
+      "text": "Skill-Rune: Alle Spulen addieren"
+    },
+    "entities/rune-16-15-r5/label": {
+      "src": "b8b8815036daf4cd",
+      "text": "Skill-Rune: Eine Spule beschriften"
+    },
+    "entities/rune-16-15-r6/label": {
+      "src": "e753d87b65522e05",
+      "text": "Skill-Rune: Das Schild zeigt Klammern"
+    }
+  }
+}

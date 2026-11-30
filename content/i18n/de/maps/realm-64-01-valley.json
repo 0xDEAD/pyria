@@ -1,0 +1,162 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-64-01-valley.json",
+  "entries": {
+    "name": {
+      "src": "0bb40f8c8d804e14",
+      "text": "Polygontal"
+    },
+    "regions/realm-64-01-valley-r0/name": {
+      "src": "048f8c456cc14181",
+      "text": "Polygontal-Lager"
+    },
+    "regions/realm-64-01-valley-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-64-01-valley-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-64-01-valley-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-64-01-valley-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-64-01-valley-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-64-01-valley-r6/name": {
+      "src": "f6dd8e670aa84180",
+      "text": "Polywings Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-32-04-citadel/label": {
+      "src": "edf320d3a5656d9c",
+      "text": "Zurück zu Nulls Polygon-Zitadelle"
+    },
+    "entities/trigger-trial-64-01-01/label": {
+      "src": "d2bd3d581f88daa4",
+      "text": "Dein erster Bauplan"
+    },
+    "entities/trigger-trial-64-01-01b/label": {
+      "src": "3e28749b7c7fa4be",
+      "text": "Einen Edelstein bauen und auslesen"
+    },
+    "entities/trigger-trial-64-01-01c/label": {
+      "src": "773d05674dd6e1e5",
+      "text": "Ein Bauplan für zwei Dinge"
+    },
+    "entities/trigger-trial-64-01-02/label": {
+      "src": "7dd33ad736f841ac",
+      "text": "Der 3D-Held rührt sich nicht"
+    },
+    "entities/trigger-trial-64-01-03/label": {
+      "src": "7ad62afe94562164",
+      "text": "Bau eine 3D-Edelstein-Klasse"
+    },
+    "entities/trigger-trial-64-01-06/label": {
+      "src": "2f38434f237da281",
+      "text": "Starte Polywing übers Tal (Boss)"
+    },
+    "entities/vault-dragon-polywing/label": {
+      "src": "f6dd8e670aa84180",
+      "text": "Polywings Logik-Tresor"
+    },
+    "entities/portal-to-realm-64-07-mesh/label": {
+      "src": "de90579b702b2486",
+      "text": "Portal zur Netz-Werkstatt"
+    },
+    "entities/chest-realm-64-01-valley-1/label": {
+      "src": "8ae397c7114afa4b",
+      "text": "Polygontal-Truhe #1"
+    },
+    "entities/chest-realm-64-01-valley-2/label": {
+      "src": "8ae398c7114afbfe",
+      "text": "Polygontal-Truhe #2"
+    },
+    "entities/chest-realm-64-01-valley-3/label": {
+      "src": "8ae399c7114afdb1",
+      "text": "Polygontal-Truhe #3"
+    },
+    "entities/chest-realm-64-01-valley-4/label": {
+      "src": "8ae39ac7114aff64",
+      "text": "Polygontal-Truhe #4"
+    },
+    "entities/chest-realm-64-01-valley-5/label": {
+      "src": "8ae39bc7114b0117",
+      "text": "Polygontal-Truhe #5"
+    },
+    "entities/chest-realm-64-01-valley-6/label": {
+      "src": "8ae39cc7114b02ca",
+      "text": "Polygontal-Truhe #6"
+    },
+    "entities/bonus-realm-64-01-valley/label": {
+      "src": "0dc89ca9135f0b65",
+      "text": "Geheimrune: Polywings Bauplan-Rätsel"
+    },
+    "entities/egg-realm-64-01-valley-a/label": {
+      "src": "a9703c718a508f8f",
+      "text": "Dreifachsprung-Schild"
+    },
+    "entities/egg-realm-64-01-valley-a/title": {
+      "src": "6bc93f5524924024",
+      "text": "120 Power-Sterne voraus?"
+    },
+    "entities/egg-realm-64-01-valley-a/message": {
+      "src": "a6d117075880dcfe",
+      "text": "Auf einem Holzschild am Hügel steht: 'Probier mal einen Dreifachsprung aus dem Lauf! Nur Spaß, bleib mit den Stiefeln im Gras und pass vor Flügelkappen-Böen auf.'"
+    },
+    "entities/egg-realm-64-01-valley-b/label": {
+      "src": "50a1e26c2d7d4fb4",
+      "text": "Verlorenes lila Modul"
+    },
+    "entities/egg-realm-64-01-valley-b/title": {
+      "src": "afdef63ef4133ad4",
+      "text": "Lord Nulls 64-Bit-Tagebuch #1"
+    },
+    "entities/egg-realm-64-01-valley-b/message": {
+      "src": "167b460b9e76c28a",
+      "text": "Du pustest Staub aus einem klobigen grauen Spielmodul. Auf Nulls Zettel darin grummelt es: 'Warum haben in 3D eigentlich alle so viele Dreiecke?!'"
+    },
+    "entities/rune-64-01-r1/label": {
+      "src": "48d700904d6c7d11",
+      "text": "Skill-Rune: Talkristall"
+    },
+    "entities/rune-64-01-r2/label": {
+      "src": "50a2c50212ea8d55",
+      "text": "Skill-Rune: Der klemmende Wachturm"
+    },
+    "entities/rune-64-01-r3/label": {
+      "src": "35d726c207ae2850",
+      "text": "Skill-Rune: Sternenkarten-Schild"
+    },
+    "entities/rune-64-01-r7/label": {
+      "src": "de4b1e8682c55c76",
+      "text": "Skill-Rune: Bau einen Talbaum"
+    },
+    "entities/rune-64-01-r8/label": {
+      "src": "3fb4e2bf03672a92",
+      "text": "Skill-Rune: Tauf ein Taltor"
+    },
+    "entities/rune-64-01-r9/label": {
+      "src": "656317259d8bd439",
+      "text": "Skill-Rune: Präge einen Grenzstein"
+    }
+  }
+}

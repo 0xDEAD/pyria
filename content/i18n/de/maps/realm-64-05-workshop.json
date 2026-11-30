@@ -1,0 +1,170 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-64-05-workshop.json",
+  "entries": {
+    "name": {
+      "src": "1c70bb3054987bd2",
+      "text": "Poly-Schmiede-Arena"
+    },
+    "regions/realm-64-02-courtyard-r0/name": {
+      "src": "f8f51b0bd99dc36f",
+      "text": "Poly-Schmiede-Lager"
+    },
+    "regions/realm-64-02-courtyard-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-64-02-courtyard-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-64-02-courtyard-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-64-02-courtyard-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-64-02-courtyard-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-64-02-courtyard-r6/name": {
+      "src": "eb47d9e11c0ae44a",
+      "text": "Vectors Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-64-12-crest/label": {
+      "src": "ed23c6488fd2e5c3",
+      "text": "Zurück zur Kammhalle"
+    },
+    "entities/trigger-trial-64-05-01/label": {
+      "src": "5be7e5fa77f0b03f",
+      "text": "Verschiedene 3D-Formen zeichnen"
+    },
+    "entities/trigger-trial-64-05-02/label": {
+      "src": "bf132c8fef00f151",
+      "text": "Der stumme Arena-Kegel"
+    },
+    "entities/trigger-trial-64-05-03/label": {
+      "src": "8a800689cff922f3",
+      "text": "Volumen einer 3D-Kiste berechnen"
+    },
+    "entities/trigger-trial-64-05-04/label": {
+      "src": "47756ce31246ec1f",
+      "text": "Formen in einer Szene darstellen"
+    },
+    "entities/trigger-trial-64-05-05/label": {
+      "src": "82ab79ebe88b5b8b",
+      "text": "Alle Requisiten in einer Schleife"
+    },
+    "entities/trigger-trial-64-05-06/label": {
+      "src": "96d3f4767d56d6b0",
+      "text": "Zwei Requisiten, ein Aktionsname"
+    },
+    "entities/trigger-trial-64-01-04/label": {
+      "src": "85154f3b1edd5ca0",
+      "text": "Lass eine Form ihren Namen sagen"
+    },
+    "entities/trigger-trial-64-05-07/label": {
+      "src": "000304f0af32a0c1",
+      "text": "Zünde Vectors Poly-Schmiede (Boss)"
+    },
+    "entities/vault-dragon-vector/label": {
+      "src": "eb47d9e11c0ae44a",
+      "text": "Vectors Logik-Tresor"
+    },
+    "entities/portal-to-realm-64-13-signal/label": {
+      "src": "61f714d6958144ab",
+      "text": "Portal zum Signaltor"
+    },
+    "entities/chest-64-05-1/label": {
+      "src": "241da7417116e6d9",
+      "text": "Poly-Schmiede-Truhe #1"
+    },
+    "entities/chest-64-05-2/label": {
+      "src": "241da4417116e1c0",
+      "text": "Poly-Schmiede-Truhe #2"
+    },
+    "entities/chest-64-05-3/label": {
+      "src": "241da5417116e373",
+      "text": "Poly-Schmiede-Truhe #3"
+    },
+    "entities/chest-64-05-4/label": {
+      "src": "241daa417116ebf2",
+      "text": "Poly-Schmiede-Truhe #4"
+    },
+    "entities/chest-64-05-5/label": {
+      "src": "241dab417116eda5",
+      "text": "Poly-Schmiede-Truhe #5"
+    },
+    "entities/chest-64-05-6/label": {
+      "src": "241da8417116e88c",
+      "text": "Poly-Schmiede-Truhe #6"
+    },
+    "entities/bonus-realm-64-05-workshop/label": {
+      "src": "298242a8930bd894",
+      "text": "Geheimrune: Vectors Aktions-Rätsel"
+    },
+    "entities/egg-realm-64-05-workshop-a/label": {
+      "src": "c6e2921595591b75",
+      "text": "Klötzchen-Werkbank"
+    },
+    "entities/egg-realm-64-05-workshop-a/title": {
+      "src": "68572f69caa1a8e5",
+      "text": "Vier Bretter machen eine Bank"
+    },
+    "entities/egg-realm-64-05-workshop-a/message": {
+      "src": "364aba83ec5d6663",
+      "text": "Neun ordentliche Quadrate sind in die steinerne Tischplatte geritzt. Pip flüstert: 'Zwei Stöcke und drei Diamanten ergeben eine Spitzhacke, oder?'"
+    },
+    "entities/egg-realm-64-05-workshop-b/label": {
+      "src": "fddb868b288f6249",
+      "text": "Abgeschliffener Würfel"
+    },
+    "entities/egg-realm-64-05-workshop-b/title": {
+      "src": "eef3d5735090050d",
+      "text": "Nulls rundes Quadrat"
+    },
+    "entities/egg-realm-64-05-workshop-b/message": {
+      "src": "0ef18cf463487bf6",
+      "text": "Ein schiefer Holzklotz trägt Nulls Unterschrift: 'Bestaunt meinen 1-seitigen Kugel-Würfel! Update: Vector sagt, das nennt man eine Kartoffel.'"
+    },
+    "entities/rune-64-05-r1/label": {
+      "src": "086b547e00a4efe2",
+      "text": "Skill-Rune: Mal die Arena-Formen an"
+    },
+    "entities/rune-64-05-r2/label": {
+      "src": "d79f50faf0a46dd7",
+      "text": "Skill-Rune: Der Turmhöhen-Bug"
+    },
+    "entities/rune-64-05-r3/label": {
+      "src": "a8fc0826a9fb31cc",
+      "text": "Skill-Rune: Vermiss einen Würfel"
+    },
+    "entities/rune-64-05-r4/label": {
+      "src": "07f6825795dadcfd",
+      "text": "Skill-Rune: Bühnen-Soundcheck"
+    },
+    "entities/rune-64-05-r5/label": {
+      "src": "7784fd7228df0347",
+      "text": "Skill-Rune: Power für die Requisiten"
+    },
+    "entities/rune-64-05-r6/label": {
+      "src": "265794e480772c8c",
+      "text": "Skill-Rune: Beide Requisiten melden sich"
+    }
+  }
+}

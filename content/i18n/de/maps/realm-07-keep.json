@@ -1,0 +1,174 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-07-keep.json",
+  "entries": {
+    "name": {
+      "src": "c56f9e21a2adb681",
+      "text": "Obsidianfeste"
+    },
+    "regions/realm-07-keep-r0/name": {
+      "src": "18083e8a873c2f8e",
+      "text": "Obsidianfeste-Lager"
+    },
+    "regions/realm-07-keep-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-07-keep-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-07-keep-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-07-keep-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-07-keep-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-07-keep-r6/name": {
+      "src": "cc045d1d1aa56112",
+      "text": "Gales Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-06-crypt/label": {
+      "src": "f5aabdd9569b0370",
+      "text": "Zurück zur Versunkenen Gruft"
+    },
+    "entities/trigger-trial-07-01/label": {
+      "src": "1ee6fefc62944c18",
+      "text": "Rate die Wind-Schleife!"
+    },
+    "entities/trigger-trial-07-02/label": {
+      "src": "98829e84cb1d3e6f",
+      "text": "Flick die kaputte Wind-Schleife!"
+    },
+    "entities/trigger-trial-07-02b/label": {
+      "src": "590bcf764baaba06",
+      "text": "Die uneingerückte Gale-Schleife"
+    },
+    "entities/trigger-trial-07-03/label": {
+      "src": "9a28e114d1bbb45e",
+      "text": "Blas die vier Sturmhörner"
+    },
+    "entities/trigger-trial-07-03b/label": {
+      "src": "b0c1c0924983c0f2",
+      "text": "Lins in die Schleifen-Variable"
+    },
+    "entities/trigger-trial-07-04/label": {
+      "src": "7871fef547305339",
+      "text": "Jubel für den Himmelsturm"
+    },
+    "entities/trigger-trial-07-04b/label": {
+      "src": "846a2e79cac35800",
+      "text": "Aufladen mit += in einer Schleife"
+    },
+    "entities/trigger-trial-07-05/label": {
+      "src": "04fb9293ed69f898",
+      "text": "Zähl die Runen-Buchstaben"
+    },
+    "entities/trigger-trial-07-06/label": {
+      "src": "7b0c377fd772c318",
+      "text": "Lade Gales fünf Windräder (Boss)"
+    },
+    "entities/vault-dragon-gale/label": {
+      "src": "cc045d1d1aa56112",
+      "text": "Gales Logik-Tresor"
+    },
+    "entities/portal-to-realm-08-citadel/label": {
+      "src": "cb1cbe35d306f473",
+      "text": "Portal zu Nulls Pixel-Zitadelle"
+    },
+    "entities/chest-realm-07-keep-1/label": {
+      "src": "569acee2af778dd0",
+      "text": "Obsidianfeste-Truhe #1"
+    },
+    "entities/chest-realm-07-keep-2/label": {
+      "src": "569ad1e2af7792e9",
+      "text": "Obsidianfeste-Truhe #2"
+    },
+    "entities/chest-realm-07-keep-3/label": {
+      "src": "569ad0e2af779136",
+      "text": "Obsidianfeste-Truhe #3"
+    },
+    "entities/chest-realm-07-keep-4/label": {
+      "src": "569ad3e2af77964f",
+      "text": "Obsidianfeste-Truhe #4"
+    },
+    "entities/chest-realm-07-keep-5/label": {
+      "src": "569ad2e2af77949c",
+      "text": "Obsidianfeste-Truhe #5"
+    },
+    "entities/chest-realm-07-keep-6/label": {
+      "src": "569ad5e2af7799b5",
+      "text": "Obsidianfeste-Truhe #6"
+    },
+    "entities/bonus-realm-07-keep/label": {
+      "src": "e6056c078aee1e33",
+      "text": "Geheimrune: Gales Rückwärts-Rätsel!"
+    },
+    "entities/egg-realm-07-keep-a/label": {
+      "src": "2c1ce1ec22d6c1b7",
+      "text": "Verwehte Hausaufgaben"
+    },
+    "entities/egg-realm-07-keep-a/title": {
+      "src": "e68901697fc62b1d",
+      "text": "Lord Nulls Schleifen-Strafarbeit"
+    },
+    "entities/egg-realm-07-keep-a/message": {
+      "src": "7632bc1735838a51",
+      "text": "Eine zerknüllte Schriftrolle weht gegen die Zinnen: 'Ich darf denselben Zauber nicht 100 Mal kopieren.' Lord Null hat ihn 99 Mal von Hand abgeschrieben, statt eine for-Schleife zu nehmen."
+    },
+    "entities/egg-realm-07-keep-b/label": {
+      "src": "b6e8a1c31e8fb3c5",
+      "text": "Wirbelnder Wetterhahn"
+    },
+    "entities/egg-realm-07-keep-b/title": {
+      "src": "e7c247fcf4329340",
+      "text": "Paragleiter-Startrampe"
+    },
+    "entities/egg-realm-07-keep-b/message": {
+      "src": "bf35f6cd13a23c75",
+      "text": "Pip breitet seine kleinen Flügel im Aufwind aus: 'Guck mal, kein grünes Ausdauerrad! Warte erst, bis wir Gale retten und echten Rückenwind kriegen!'"
+    },
+    "entities/rune-07-r1/label": {
+      "src": "e3aa33001bbc17b1",
+      "text": "Skill-Rune: Die schlaffe Fahnen-Schleife"
+    },
+    "entities/rune-07-r2/label": {
+      "src": "b65d2cfa178732b9",
+      "text": "Skill-Rune: Die platte Drachen-Schleife"
+    },
+    "entities/rune-07-r3/label": {
+      "src": "7d71c8df6e95f50a",
+      "text": "Skill-Rune: Läute die Turmglocken"
+    },
+    "entities/rune-07-r4/label": {
+      "src": "90a758b229794bb2",
+      "text": "Skill-Rune: Ruf die vier Winde"
+    },
+    "entities/rune-07-r5/label": {
+      "src": "6199c3e9e5205078",
+      "text": "Skill-Rune: Bläh die Segel auf"
+    },
+    "entities/rune-07-r6/label": {
+      "src": "7d5f53e8bdde5a3b",
+      "text": "Skill-Rune: Zähl Gales Geheimnamen"
+    }
+  }
+}

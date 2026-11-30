@@ -1,0 +1,174 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-03-cavern.json",
+  "entries": {
+    "name": {
+      "src": "4ab1009c1894d951",
+      "text": "Gluthöhle"
+    },
+    "regions/realm-03-cavern-r0/name": {
+      "src": "c48a0d2c5e63729e",
+      "text": "Gluthöhlen-Lager"
+    },
+    "regions/realm-03-cavern-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-03-cavern-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-03-cavern-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-03-cavern-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-03-cavern-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-03-cavern-r6/name": {
+      "src": "c85ef4d68d5d77d7",
+      "text": "Emberwings Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-02-ruins/label": {
+      "src": "d509b9f9b2fdc112",
+      "text": "Zurück zu den Moosruinen"
+    },
+    "entities/trigger-trial-03-01/label": {
+      "src": "b0e890a22129f864",
+      "text": "True oder False? Zahlen vergleichen"
+    },
+    "entities/trigger-trial-03-02/label": {
+      "src": "d77a2f039fa1d883",
+      "text": "Flick den fehlenden Doppelpunkt!"
+    },
+    "entities/trigger-trial-03-03/label": {
+      "src": "eafe2398d298cc87",
+      "text": "Rette die Einrückung!"
+    },
+    "entities/trigger-trial-03-03b/label": {
+      "src": "21d1b61d473c8d78",
+      "text": "Kipp den Schalter (True / False)"
+    },
+    "entities/trigger-trial-03-03c/label": {
+      "src": "c5a5c48851585197",
+      "text": "Dein erstes if (>)"
+    },
+    "entities/trigger-trial-03-04/label": {
+      "src": "fc0662632fde8653",
+      "text": "Reparier = vs ==!"
+    },
+    "entities/trigger-trial-03-04b/label": {
+      "src": "b9270abe0ad3b8d6",
+      "text": "Prüfe auf Gleichheit (==)"
+    },
+    "entities/trigger-trial-03-05/label": {
+      "src": "3b129d11d16ccd89",
+      "text": "Das Geheimwort-Schloss (if / else)"
+    },
+    "entities/trigger-trial-03-06/label": {
+      "src": "2189b36bcee91286",
+      "text": "Befreie Emberwing (Boss)"
+    },
+    "entities/vault-dragon-emberwing/label": {
+      "src": "c85ef4d68d5d77d7",
+      "text": "Emberwings Logik-Tresor"
+    },
+    "entities/portal-to-realm-04-hollow/label": {
+      "src": "ad2f4fa6636d6ceb",
+      "text": "Portal zum Frostbeulengrund"
+    },
+    "entities/chest-realm-03-cavern-1/label": {
+      "src": "77d772bdebc64860",
+      "text": "Gluthöhlen-Truhe #1"
+    },
+    "entities/chest-realm-03-cavern-2/label": {
+      "src": "77d775bdebc64d79",
+      "text": "Gluthöhlen-Truhe #2"
+    },
+    "entities/chest-realm-03-cavern-3/label": {
+      "src": "77d774bdebc64bc6",
+      "text": "Gluthöhlen-Truhe #3"
+    },
+    "entities/chest-realm-03-cavern-4/label": {
+      "src": "77d777bdebc650df",
+      "text": "Gluthöhlen-Truhe #4"
+    },
+    "entities/chest-realm-03-cavern-5/label": {
+      "src": "77d776bdebc64f2c",
+      "text": "Gluthöhlen-Truhe #5"
+    },
+    "entities/chest-realm-03-cavern-6/label": {
+      "src": "77d779bdebc65445",
+      "text": "Gluthöhlen-Truhe #6"
+    },
+    "entities/bonus-realm-03-cavern/label": {
+      "src": "413e9c02115856c1",
+      "text": "Geheimrune: Die kalte Flamme"
+    },
+    "entities/egg-realm-03-cavern-a/label": {
+      "src": "2ac54390fb38be86",
+      "text": "Angesengte lila Seite"
+    },
+    "entities/egg-realm-03-cavern-a/title": {
+      "src": "c06279c8ba12b031",
+      "text": "Lord Nulls Geheimes Tagebuch #2"
+    },
+    "entities/egg-realm-03-cavern-a/message": {
+      "src": "795c4c2550c1dadb",
+      "text": "Liebes Tagebuch: Ich bin echt in einen Vulkan gezogen, genau wie versprochen! Schlechte Nachricht: Mein Lieblingsumhang ist in die Lava geplumpst und Emberwing hat über meine angekokelten Stiefel gelacht."
+    },
+    "entities/egg-realm-03-cavern-b/label": {
+      "src": "165811707e1c8b17",
+      "text": "Obsidian-Eimer-Schild"
+    },
+    "entities/egg-realm-03-cavern-b/title": {
+      "src": "bbe71f59c807b18f",
+      "text": "Tipp vom Lava-Bergmann"
+    },
+    "entities/egg-realm-03-cavern-b/message": {
+      "src": "021a9f867110aa04",
+      "text": "Auf einem Steinschild am Magma steht: 'Tipp von einem freundlichen Klötzchen-Bergmann: Kipp Wasser auf Lava, dann gibt's Obsidian! Bitte nicht drin schwimmen, um Zeit zu sparen.'"
+    },
+    "entities/rune-03-r1/label": {
+      "src": "2782faf2a686707f",
+      "text": "Skill-Rune: Der stumme Dampfschlot"
+    },
+    "entities/rune-03-r2/label": {
+      "src": "c2ab824c0c18d242",
+      "text": "Skill-Rune: Zünde die Höhlenfackel an"
+    },
+    "entities/rune-03-r3/label": {
+      "src": "527b32361332f145",
+      "text": "Skill-Rune: Ist die Lava sicher?"
+    },
+    "entities/rune-03-r4/label": {
+      "src": "0d782600b27efd50",
+      "text": "Skill-Rune: Emberwings Snack-Check"
+    },
+    "entities/rune-03-r5/label": {
+      "src": "0a52d94a44a6900b",
+      "text": "Skill-Rune: Finde den Feuerkristall"
+    },
+    "entities/rune-03-r6/label": {
+      "src": "aa09cd56c1cc5284",
+      "text": "Skill-Rune: Fackeln im Tunnel"
+    }
+  }
+}

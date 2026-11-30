@@ -1,0 +1,162 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-12-core.json",
+  "entries": {
+    "name": {
+      "src": "1529f225a9e7080d",
+      "text": "Magmakern"
+    },
+    "regions/realm-16-12-core-r0/name": {
+      "src": "2724cf66b4dac48a",
+      "text": "Magmakern-Lager"
+    },
+    "regions/realm-16-12-core-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-12-core-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-12-core-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-12-core-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-12-core-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-12-core-r6/name": {
+      "src": "95397cc5b8cebe8c",
+      "text": "Crucibles Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-16-11-vault/label": {
+      "src": "0a01a8662939096b",
+      "text": "Zurück zum Trankgewölbe"
+    },
+    "entities/trigger-trial-16-12-01/label": {
+      "src": "17792dffd2cf44fc",
+      "text": "Funktionen + Dictionaries!"
+    },
+    "entities/trigger-trial-16-12-02/label": {
+      "src": "cb170a8d15450814",
+      "text": "Flick den Magma-Schlüssel!"
+    },
+    "entities/trigger-trial-16-12-03/label": {
+      "src": "a0215a86587eb096",
+      "text": "Bau eine Rezept-Funktion"
+    },
+    "entities/trigger-trial-16-12-04/label": {
+      "src": "7b6c7c4e084a0cfc",
+      "text": "Dinge im Dict zählen"
+    },
+    "entities/trigger-trial-16-12-05/label": {
+      "src": "96f2d98cfb47e578",
+      "text": "Zwei Dicts vereinen"
+    },
+    "entities/trigger-trial-16-12-06/label": {
+      "src": "93cdf20a49e31aba",
+      "text": "Kühl Crucibles Magmakern (Akt-III-Boss)"
+    },
+    "entities/vault-dragon-crucible/label": {
+      "src": "95397cc5b8cebe8c",
+      "text": "Crucibles Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-13-clouddock/label": {
+      "src": "afe1ed6d137fd1b4",
+      "text": "Portal zum Wolkenhafen"
+    },
+    "entities/chest-realm-16-12-core-1/label": {
+      "src": "c7908d306d32fa84",
+      "text": "Magmakern-Truhe #1"
+    },
+    "entities/chest-realm-16-12-core-2/label": {
+      "src": "c79090306d32ff9d",
+      "text": "Magmakern-Truhe #2"
+    },
+    "entities/chest-realm-16-12-core-3/label": {
+      "src": "c7908f306d32fdea",
+      "text": "Magmakern-Truhe #3"
+    },
+    "entities/chest-realm-16-12-core-4/label": {
+      "src": "c7908a306d32f56b",
+      "text": "Magmakern-Truhe #4"
+    },
+    "entities/chest-realm-16-12-core-5/label": {
+      "src": "c79089306d32f3b8",
+      "text": "Magmakern-Truhe #5"
+    },
+    "entities/chest-realm-16-12-core-6/label": {
+      "src": "c7908c306d32f8d1",
+      "text": "Magmakern-Truhe #6"
+    },
+    "entities/bonus-realm-16-12-core/label": {
+      "src": "d576cc166431a2da",
+      "text": "Geheimrune: Crucibles Akt-III-Rätsel!"
+    },
+    "entities/egg-realm-16-12-core-a/label": {
+      "src": "81af156464b76cf8",
+      "text": "Langer Eisen-Marshmallowspieß"
+    },
+    "entities/egg-realm-16-12-core-a/title": {
+      "src": "091a6ed76fff65f9",
+      "text": "Krater-Lagerfeuer-Profi"
+    },
+    "entities/egg-realm-16-12-core-a/message": {
+      "src": "be6e19bac4a03ee8",
+      "text": "Crucible hat einen Zettel am Lavaschlot gelassen: 'Marshmallow 1 Meter über die Magma halten, genau 2 Sekunden. Wird jedes Mal goldbraun!'"
+    },
+    "entities/egg-realm-16-12-core-b/label": {
+      "src": "f80fcf5cd3729af1",
+      "text": "Steinerne Spielkassette"
+    },
+    "entities/egg-realm-16-12-core-b/title": {
+      "src": "16a5daffcd6bc439",
+      "text": "Uralte 16-Bit-Kassette"
+    },
+    "entities/egg-realm-16-12-core-b/message": {
+      "src": "658a429a8dd2b96b",
+      "text": "Auf einer eingravierten Steinkassette steht: 'Dragon Quest of Pyria, Edition 1994. Niemals Staub in den Lava-Schacht pusten!'"
+    },
+    "entities/rune-16-12-r1/label": {
+      "src": "2d0f5fa975734cfe",
+      "text": "Skill-Rune: Golem-Lebenscheck"
+    },
+    "entities/rune-16-12-r2/label": {
+      "src": "0607e22d09b731b9",
+      "text": "Skill-Rune: Kohlekisten-Chaos"
+    },
+    "entities/rune-16-12-r3/label": {
+      "src": "f8bf09296f8896eb",
+      "text": "Skill-Rune: Dreifache Lavahitze"
+    },
+    "entities/rune-16-12-r4/label": {
+      "src": "6b99bc7a55e55024",
+      "text": "Skill-Rune: Zähl die Lavasteine"
+    },
+    "entities/rune-16-12-r5/label": {
+      "src": "a2e7a91c126d1032",
+      "text": "Skill-Rune: Pack zwei Beutel"
+    },
+    "entities/rune-16-12-r6/label": {
+      "src": "2cc1afa89df0609f",
+      "text": "Skill-Rune: Gesamtes Erz nach dem Mix"
+    }
+  }
+}

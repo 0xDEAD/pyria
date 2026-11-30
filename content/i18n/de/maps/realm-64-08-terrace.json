@@ -1,0 +1,162 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-64-08-terrace.json",
+  "entries": {
+    "name": {
+      "src": "c682aebc799a6bb3",
+      "text": "Signalterrasse"
+    },
+    "regions/realm-64-08-terrace-r0/name": {
+      "src": "21bc1079e7854f90",
+      "text": "Signalterrasse-Lager"
+    },
+    "regions/realm-64-08-terrace-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-64-08-terrace-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-64-08-terrace-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-64-08-terrace-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-64-08-terrace-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-64-08-terrace-r6/name": {
+      "src": "e04ac2cc8a06b5f5",
+      "text": "Clusters Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-64-07-mesh/label": {
+      "src": "c8e3b7b11a3f6fc5",
+      "text": "Zurück zur Netz-Werkstatt"
+    },
+    "entities/trigger-trial-64-08-01/label": {
+      "src": "e7a2a136fbfc3e28",
+      "text": "Eine ganze Reihe Objekte"
+    },
+    "entities/trigger-trial-64-08-02/label": {
+      "src": "2c76158ace12993d",
+      "text": "Die Leuchtfeuer-Summe stürzt ab"
+    },
+    "entities/trigger-trial-64-08-03/label": {
+      "src": "a90bce8318d8c56e",
+      "text": "Zähl die Leuchtfeuer-Reihe zusammen"
+    },
+    "entities/trigger-trial-64-08-04/label": {
+      "src": "6ed7115063c7eb00",
+      "text": "Zähl die hellen Leuchtfeuer"
+    },
+    "entities/trigger-trial-64-08-05/label": {
+      "src": "6317edeeb4b2776b",
+      "text": "Schreib ein Leuchtfeuer-Schild"
+    },
+    "entities/trigger-trial-64-08-06/label": {
+      "src": "67f1bad7a25db779",
+      "text": "Entzünde Clusters Signalterrasse (Boss)"
+    },
+    "entities/vault-dragon-cluster/label": {
+      "src": "e04ac2cc8a06b5f5",
+      "text": "Clusters Logik-Tresor"
+    },
+    "entities/portal-to-realm-64-09-mounting/label": {
+      "src": "3006e18269fdefbb",
+      "text": "Portal zur Montagebucht"
+    },
+    "entities/chest-realm-64-08-terrace-1/label": {
+      "src": "1947b837b78ba00a",
+      "text": "Signalterrasse-Truhe #1"
+    },
+    "entities/chest-realm-64-08-terrace-2/label": {
+      "src": "1947b737b78b9e57",
+      "text": "Signalterrasse-Truhe #2"
+    },
+    "entities/chest-realm-64-08-terrace-3/label": {
+      "src": "1947b637b78b9ca4",
+      "text": "Signalterrasse-Truhe #3"
+    },
+    "entities/chest-realm-64-08-terrace-4/label": {
+      "src": "1947b537b78b9af1",
+      "text": "Signalterrasse-Truhe #4"
+    },
+    "entities/chest-realm-64-08-terrace-5/label": {
+      "src": "1947b437b78b993e",
+      "text": "Signalterrasse-Truhe #5"
+    },
+    "entities/chest-realm-64-08-terrace-6/label": {
+      "src": "1947b337b78b978b",
+      "text": "Signalterrasse-Truhe #6"
+    },
+    "entities/bonus-realm-64-08-terrace/label": {
+      "src": "318a46c81697527f",
+      "text": "Geheimrune: Clusters Reihen-Rätsel"
+    },
+    "entities/egg-realm-64-08-terrace-a/label": {
+      "src": "288e3221ff84a089",
+      "text": "Kreiselnder Spielzeug-Arwing"
+    },
+    "entities/egg-realm-64-08-terrace-a/title": {
+      "src": "a6f5733dbef155a7",
+      "text": "Mach eine Fassrolle!"
+    },
+    "entities/egg-realm-64-08-terrace-a/message": {
+      "src": "4ad42c722f60e368",
+      "text": "Ein winziges silbernes Raumjäger-Modell sitzt auf der Mauer. Pip tippt einen Flügel an und piepst: 'Peppy sagt: Drück zweimal Z oder R für eine Fassrolle!'"
+    },
+    "entities/egg-realm-64-08-terrace-b/label": {
+      "src": "f609cfd85a1acd94",
+      "text": "Verhedderte Kabelspule"
+    },
+    "entities/egg-realm-64-08-terrace-b/title": {
+      "src": "917a98bf9d0f805b",
+      "text": "Lord Nulls Zählkrampf"
+    },
+    "entities/egg-realm-64-08-terrace-b/message": {
+      "src": "e97dc8bc13f63e78",
+      "text": "Auf Lord Nulls zerknüllter Checkliste steht seufzend: 'Leuchtfeuer 1, Leuchtfeuer 2, Leuchtfeuer 3... Bei 7 hab ich mich verzählt. Wer hat überhaupt `for`-Schleifen erfunden? Angeber.'"
+    },
+    "entities/rune-64-08-r1/label": {
+      "src": "1349efa9f18f6c25",
+      "text": "Skill-Rune: Lies die dritte Kapsel"
+    },
+    "entities/rune-64-08-r2/label": {
+      "src": "96d433ad2870b2ad",
+      "text": "Skill-Rune: Die Kapsel-Summe stürzt ab"
+    },
+    "entities/rune-64-08-r3/label": {
+      "src": "41d388bb609f20b8",
+      "text": "Skill-Rune: Zähl die Kapsel-Reihe zusammen"
+    },
+    "entities/rune-64-08-r4/label": {
+      "src": "b20277d846f04a35",
+      "text": "Skill-Rune: Zähl die heißen Kapseln"
+    },
+    "entities/rune-64-08-r5/label": {
+      "src": "a6d390c2181064ce",
+      "text": "Skill-Rune: Beschrifte eine Signalkapsel"
+    },
+    "entities/rune-64-08-r6/label": {
+      "src": "d60cca5d04392fca",
+      "text": "Skill-Rune: Finde die stärkste Kapsel"
+    }
+  }
+}

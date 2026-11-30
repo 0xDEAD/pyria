@@ -1,0 +1,166 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-13-clouddock.json",
+  "entries": {
+    "name": {
+      "src": "1e87cf4018b4cafd",
+      "text": "Wolkenhafen"
+    },
+    "regions/realm-16-13-clouddock-r0/name": {
+      "src": "4e58111d5436e97a",
+      "text": "Wolkenhafen-Lager"
+    },
+    "regions/realm-16-13-clouddock-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-13-clouddock-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-13-clouddock-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-13-clouddock-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-13-clouddock-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-13-clouddock-r6/name": {
+      "src": "1adce3bc15290c3f",
+      "text": "Nimbus' Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-16-12-core/label": {
+      "src": "2f76b1b874e0e300",
+      "text": "Zurück zum Magmakern"
+    },
+    "entities/trigger-trial-16-13-01/label": {
+      "src": "a148b0727335c957",
+      "text": "Verschachtelte Schleifen!"
+    },
+    "entities/trigger-trial-16-13-02/label": {
+      "src": "7206e59cd4a26deb",
+      "text": "Flick die Himmelsraster-Schleife!"
+    },
+    "entities/trigger-trial-16-13-02b/label": {
+      "src": "0b9393dda7ed7f8d",
+      "text": "2x3-Raster mit doppeltem range()"
+    },
+    "entities/trigger-trial-16-13-03/label": {
+      "src": "b5f53f823adbd012",
+      "text": "2D-Wolkenraster aufsummieren"
+    },
+    "entities/trigger-trial-16-13-04/label": {
+      "src": "56d1f31c8b80028a",
+      "text": "Dock-Paare zählen"
+    },
+    "entities/trigger-trial-16-13-05/label": {
+      "src": "5da5fc4b0cb6dd46",
+      "text": "Maximum im 2D-Raster finden"
+    },
+    "entities/trigger-trial-16-13-06/label": {
+      "src": "80de9389c7e365e4",
+      "text": "Lass Nimbus abheben (Boss)"
+    },
+    "entities/vault-dragon-nimbus/label": {
+      "src": "1adce3bc15290c3f",
+      "text": "Nimbus' Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-14-starbridge/label": {
+      "src": "32261267af644b69",
+      "text": "Portal zur Sternenlichtbrücke"
+    },
+    "entities/chest-realm-16-13-clouddock-1/label": {
+      "src": "f3282a5ee80d8574",
+      "text": "Wolkenhafen-Truhe #1"
+    },
+    "entities/chest-realm-16-13-clouddock-2/label": {
+      "src": "f3282d5ee80d8a8d",
+      "text": "Wolkenhafen-Truhe #2"
+    },
+    "entities/chest-realm-16-13-clouddock-3/label": {
+      "src": "f3282c5ee80d88da",
+      "text": "Wolkenhafen-Truhe #3"
+    },
+    "entities/chest-realm-16-13-clouddock-4/label": {
+      "src": "f328275ee80d805b",
+      "text": "Wolkenhafen-Truhe #4"
+    },
+    "entities/chest-realm-16-13-clouddock-5/label": {
+      "src": "f328265ee80d7ea8",
+      "text": "Wolkenhafen-Truhe #5"
+    },
+    "entities/chest-realm-16-13-clouddock-6/label": {
+      "src": "f328295ee80d83c1",
+      "text": "Wolkenhafen-Truhe #6"
+    },
+    "entities/bonus-realm-16-13-clouddock/label": {
+      "src": "99a41c3754ad212e",
+      "text": "Geheimrune: Nimbus' Raster-Rätsel!"
+    },
+    "entities/egg-realm-16-13-clouddock-a/label": {
+      "src": "c84316e22e36bb0a",
+      "text": "Gelber Luftschiff-Strafzettel"
+    },
+    "entities/egg-realm-16-13-clouddock-a/title": {
+      "src": "a333007c83bc1a52",
+      "text": "Luftschiff-Knöllchen"
+    },
+    "entities/egg-realm-16-13-clouddock-a/message": {
+      "src": "69ebb6450c818961",
+      "text": "Ein knallgelber Zettel flattert am Pfosten: 'Strafzettel: 1 dunkellila Schurken-Zeppelin schief geparkt auf Reihe 1, Platz 0!'"
+    },
+    "entities/egg-realm-16-13-clouddock-b/label": {
+      "src": "5f84f7634a2fef1e",
+      "text": "Flauschige Wolkenbank"
+    },
+    "entities/egg-realm-16-13-clouddock-b/title": {
+      "src": "8dbd5258936c116f",
+      "text": "100% echter Kumulus"
+    },
+    "entities/egg-realm-16-13-clouddock-b/message": {
+      "src": "f7e6fb7d63d99a5b",
+      "text": "Du piekst eine Steinbank an, die wie eine Wolke bemalt ist. Brams Schild grinst: 'Reingelegt! Echte Wolken sind furchtbare Stühle.'"
+    },
+    "entities/rune-16-13-r1/label": {
+      "src": "049e9b42de3b3d75",
+      "text": "Skill-Rune: Luftschiff-Sitzkarten"
+    },
+    "entities/rune-16-13-r2/label": {
+      "src": "47fa86dad933fd0f",
+      "text": "Skill-Rune: Der quasselnde Kistenzähler"
+    },
+    "entities/rune-16-13-r3/label": {
+      "src": "5fd52e5a1418390e",
+      "text": "Skill-Rune: Zähl die Segel"
+    },
+    "entities/rune-16-13-r4/label": {
+      "src": "9ac4cb7b5b96e961",
+      "text": "Skill-Rune: Frachtraster wiegen"
+    },
+    "entities/rune-16-13-r5/label": {
+      "src": "1f7e725efc1a5a77",
+      "text": "Skill-Rune: Drachen- und Flaggenbanner"
+    },
+    "entities/rune-16-13-r6/label": {
+      "src": "6cbfe093dec2298a",
+      "text": "Skill-Rune: Luftdruck-Scanner"
+    }
+  }
+}

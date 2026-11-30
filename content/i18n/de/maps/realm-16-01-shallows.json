@@ -1,0 +1,170 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-01-shallows.json",
+  "entries": {
+    "name": {
+      "src": "c451314ea71e84c3",
+      "text": "Korallenbucht"
+    },
+    "regions/realm-16-01-shallows-r0/name": {
+      "src": "2b585d4667ec05a0",
+      "text": "Korallenbucht-Lager"
+    },
+    "regions/realm-16-01-shallows-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-01-shallows-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-01-shallows-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-01-shallows-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-01-shallows-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-01-shallows-r6/name": {
+      "src": "9088fe3f3b6f7897",
+      "text": "Ripples Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-08-citadel/label": {
+      "src": "a92db79911c7a02f",
+      "text": "Zurück zu Nulls Pixel-Zitadelle"
+    },
+    "entities/trigger-trial-16-01-00/label": {
+      "src": "87df25c7ad20c310",
+      "text": "Hallo print(): Der echte Name von say()!"
+    },
+    "entities/trigger-trial-16-01-01/label": {
+      "src": "fb1075c4e266a24e",
+      "text": "Schau in eine Liste!"
+    },
+    "entities/trigger-trial-16-01-02/label": {
+      "src": "50dfcdd3cd427b22",
+      "text": "Flick die fehlende Klammer!"
+    },
+    "entities/trigger-trial-16-01-02b/label": {
+      "src": "a728536c2065aa1f",
+      "text": "Schnapp & druck zwei Kristalle"
+    },
+    "entities/trigger-trial-16-01-03/label": {
+      "src": "dc111a5968af332f",
+      "text": "Erster & letzter Kristall"
+    },
+    "entities/trigger-trial-16-01-04/label": {
+      "src": "ef9bfd67ef375130",
+      "text": "Perle anhängen mit .append()"
+    },
+    "entities/trigger-trial-16-01-05/label": {
+      "src": "430a3cb463d03488",
+      "text": "Tausch eine kaputte Riff-Kachel"
+    },
+    "entities/trigger-trial-16-01-06/label": {
+      "src": "78ae376e5270f717",
+      "text": "Kartiere die Riffkristalle (Ripple-Boss)"
+    },
+    "entities/vault-dragon-ripple/label": {
+      "src": "9088fe3f3b6f7897",
+      "text": "Ripples Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-02-market/label": {
+      "src": "bbbd49e49d6735ee",
+      "text": "Portal zum Treibholzmarkt"
+    },
+    "entities/chest-realm-16-01-shallows-1/label": {
+      "src": "45bf7f281c84935a",
+      "text": "Korallenbucht-Truhe #1"
+    },
+    "entities/chest-realm-16-01-shallows-2/label": {
+      "src": "45bf7e281c8491a7",
+      "text": "Korallenbucht-Truhe #2"
+    },
+    "entities/chest-realm-16-01-shallows-3/label": {
+      "src": "45bf7d281c848ff4",
+      "text": "Korallenbucht-Truhe #3"
+    },
+    "entities/chest-realm-16-01-shallows-4/label": {
+      "src": "45bf7c281c848e41",
+      "text": "Korallenbucht-Truhe #4"
+    },
+    "entities/chest-realm-16-01-shallows-5/label": {
+      "src": "45bf7b281c848c8e",
+      "text": "Korallenbucht-Truhe #5"
+    },
+    "entities/chest-realm-16-01-shallows-6/label": {
+      "src": "45bf7a281c848adb",
+      "text": "Korallenbucht-Truhe #6"
+    },
+    "entities/bonus-realm-16-01-shallows/label": {
+      "src": "ba5ddb19264b762d",
+      "text": "Geheimrune: Ripples Letztes-Ding-Rätsel"
+    },
+    "entities/egg-realm-16-01-shallows-a/label": {
+      "src": "1a326af7f3bb5abf",
+      "text": "Einsiedlerkrebs-Schild"
+    },
+    "entities/egg-realm-16-01-shallows-a/title": {
+      "src": "f512be5150fb4d1e",
+      "text": "Krabbentipp fürs Zählen"
+    },
+    "entities/egg-realm-16-01-shallows-a/message": {
+      "src": "5b904b2abbd6cd67",
+      "text": "Ein winziger Einsiedlerkrebs schwenkt ein Holzschild: 'Muschel #0 ist meine Starter-Bude. Muschel #-1 ist meine Strandvilla ganz am Ende der Reihe!'"
+    },
+    "entities/egg-realm-16-01-shallows-b/label": {
+      "src": "1597c5354887dc8b",
+      "text": "Durchnässtes lila Notizbuch"
+    },
+    "entities/egg-realm-16-01-shallows-b/title": {
+      "src": "f3e523fd48d2cfdc",
+      "text": "Lord Nulls Strand-Logbuch"
+    },
+    "entities/egg-realm-16-01-shallows-b/message": {
+      "src": "7a564647c1b2b33d",
+      "text": "Du fischst einen wasserfesten Zettel von Lord Null aus dem Wasser: 'Merke: Keine Geheimpläne mehr in Gezeitentümpeln verstecken. Eine Krabbe hat meinen Umhang gezwickt.'"
+    },
+    "entities/rune-16-01-r1/label": {
+      "src": "7df8a41d4cb33fa7",
+      "text": "Skill-Rune: Ahoi, Rifffisch"
+    },
+    "entities/rune-16-01-r2/label": {
+      "src": "c54cf0e8cc1ba321",
+      "text": "Skill-Rune: Schnapp die mittlere Muschel"
+    },
+    "entities/rune-16-01-r3/label": {
+      "src": "5f7710df65aa8a0c",
+      "text": "Skill-Rune: Der Seestern-Zähler streikt"
+    },
+    "entities/rune-16-01-r4/label": {
+      "src": "30563085e7602c35",
+      "text": "Skill-Rune: Erstes und letztes Boot"
+    },
+    "entities/rune-16-01-r5/label": {
+      "src": "611c7e16706ebbc6",
+      "text": "Skill-Rune: Eine Krabbe geht ins Netz"
+    },
+    "entities/rune-16-01-r6/label": {
+      "src": "238d70f26e651cd1",
+      "text": "Skill-Rune: Flick die zerrissene Flagge"
+    }
+  }
+}

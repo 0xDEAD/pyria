@@ -1,0 +1,166 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-09-terrace.json",
+  "entries": {
+    "name": {
+      "src": "b168b5c965d3d0aa",
+      "text": "Schwefelterrasse"
+    },
+    "regions/realm-16-09-terrace-r0/name": {
+      "src": "8fdf73c3855c6a87",
+      "text": "Schwefelterrassen-Lager"
+    },
+    "regions/realm-16-09-terrace-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-09-terrace-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-09-terrace-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-09-terrace-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-09-terrace-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-09-terrace-r6/name": {
+      "src": "bd44df4832707ae9",
+      "text": "Cinderels Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-16-08-chronometer/label": {
+      "src": "6e26bfc9b5a2a642",
+      "text": "Zurück zum Großen Chronometer"
+    },
+    "entities/trigger-trial-16-09-01/label": {
+      "src": "8b0bb4b83f36e86b",
+      "text": "Hallo Python-Dictionaries {}!"
+    },
+    "entities/trigger-trial-16-09-02/label": {
+      "src": "e002223f56285c3d",
+      "text": "Flick das Trank-Dictionary!"
+    },
+    "entities/trigger-trial-16-09-02b/label": {
+      "src": "469ae0c0face21f4",
+      "text": "Dictionary bauen & nachschlagen"
+    },
+    "entities/trigger-trial-16-09-03/label": {
+      "src": "ec4ed28e759717d8",
+      "text": "Neuen Schlüssel ins Dict legen"
+    },
+    "entities/trigger-trial-16-09-04/label": {
+      "src": "8d29960d80b6b6f8",
+      "text": "Einen Dict-Wert ändern"
+    },
+    "entities/trigger-trial-16-09-05/label": {
+      "src": "c9980635ca2ac5d3",
+      "text": "Sicher nachschlagen mit .get()"
+    },
+    "entities/trigger-trial-16-09-06/label": {
+      "src": "2becadea2f1788a0",
+      "text": "Braue Cinderels Tonikum (Boss)"
+    },
+    "entities/vault-dragon-cinderel/label": {
+      "src": "bd44df4832707ae9",
+      "text": "Cinderels Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-10-alembic/label": {
+      "src": "44c84a5f90f75dd5",
+      "text": "Portal zum Kristall-Kolben"
+    },
+    "entities/chest-realm-16-09-terrace-1/label": {
+      "src": "fda83c77675d94d1",
+      "text": "Schwefelterrassen-Truhe #1"
+    },
+    "entities/chest-realm-16-09-terrace-2/label": {
+      "src": "fda83977675d8fb8",
+      "text": "Schwefelterrassen-Truhe #2"
+    },
+    "entities/chest-realm-16-09-terrace-3/label": {
+      "src": "fda83a77675d916b",
+      "text": "Schwefelterrassen-Truhe #3"
+    },
+    "entities/chest-realm-16-09-terrace-4/label": {
+      "src": "fda83f77675d99ea",
+      "text": "Schwefelterrassen-Truhe #4"
+    },
+    "entities/chest-realm-16-09-terrace-5/label": {
+      "src": "fda84077675d9b9d",
+      "text": "Schwefelterrassen-Truhe #5"
+    },
+    "entities/chest-realm-16-09-terrace-6/label": {
+      "src": "fda83d77675d9684",
+      "text": "Schwefelterrassen-Truhe #6"
+    },
+    "entities/bonus-realm-16-09-terrace/label": {
+      "src": "eb5bce4c9b45325f",
+      "text": "Geheimrune: Cinderels Schlüssel-Check!"
+    },
+    "entities/egg-realm-16-09-terrace-a/label": {
+      "src": "211de13c0657c1f4",
+      "text": "Blubbernder Quellentopf"
+    },
+    "entities/egg-realm-16-09-terrace-a/title": {
+      "src": "bab9b78fd3a93346",
+      "text": "Vulkan-gekochte Eier"
+    },
+    "entities/egg-realm-16-09-terrace-a/message": {
+      "src": "43fff5889ca097e1",
+      "text": "Ein Korb Eier schwimmt in der heißen Quelle neben Cinderels Rezeptkarte: '{\"eggs\": 6, \"minutes\": 7, \"yum\": True}'."
+    },
+    "entities/egg-realm-16-09-terrace-b/label": {
+      "src": "0e60a9562816624e",
+      "text": "Staubiges Glas mit Fragezeichen"
+    },
+    "entities/egg-realm-16-09-terrace-b/title": {
+      "src": "28c6028cdc9ae2f5",
+      "text": "Mysteriöses Gurkenglas"
+    },
+    "entities/egg-realm-16-09-terrace-b/message": {
+      "src": "b003e4e4b65f6d51",
+      "text": "Brams Etikett warnt: 'Immer .get() bei geheimnisvollen Gläsern nehmen! Als ich letztes Mal einfach so einen fehlenden Schlüssel aufgemacht hab, waren eingelegte Socken drin.'"
+    },
+    "entities/rune-16-09-r1/label": {
+      "src": "de002737565b9e07",
+      "text": "Skill-Rune: Lies die Quellentemperatur"
+    },
+    "entities/rune-16-09-r2/label": {
+      "src": "3dd3497263dae049",
+      "text": "Skill-Rune: Das kaputte Salzglas"
+    },
+    "entities/rune-16-09-r3/label": {
+      "src": "5ddec482259cde73",
+      "text": "Skill-Rune: Cinderels Goldabzeichen"
+    },
+    "entities/rune-16-09-r4/label": {
+      "src": "08e98125aea35eea",
+      "text": "Skill-Rune: Ein neues Glas im Regal"
+    },
+    "entities/rune-16-09-r5/label": {
+      "src": "f14d8dcf9c99d214",
+      "text": "Skill-Rune: Etwas Asche verbrauchen"
+    },
+    "entities/rune-16-09-r6/label": {
+      "src": "92bbb1e2b72cceb2",
+      "text": "Skill-Rune: Brams Preisbuch"
+    }
+  }
+}

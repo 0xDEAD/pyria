@@ -1,0 +1,166 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-10-alembic.json",
+  "entries": {
+    "name": {
+      "src": "797c883d2b0dbfce",
+      "text": "Kristall-Kolben"
+    },
+    "regions/realm-16-10-alembic-r0/name": {
+      "src": "bfd58f5f7cec1b9b",
+      "text": "Kristall-Kolben-Lager"
+    },
+    "regions/realm-16-10-alembic-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-10-alembic-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-10-alembic-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-10-alembic-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-10-alembic-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-10-alembic-r6/name": {
+      "src": "a336bf08b8f3deea",
+      "text": "Prisms Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-16-09-terrace/label": {
+      "src": "975c1127d1852beb",
+      "text": "Zurück zur Schwefelterrasse"
+    },
+    "entities/trigger-trial-16-10-01/label": {
+      "src": "949b759d0d5b71c4",
+      "text": "Magische f-Strings!"
+    },
+    "entities/trigger-trial-16-10-02/label": {
+      "src": "dfb99b45daa9bbac",
+      "text": "Flick das fehlende f!"
+    },
+    "entities/trigger-trial-16-10-03/label": {
+      "src": "7ae9a73f7c45edd8",
+      "text": "Einen Kristall beschriften"
+    },
+    "entities/trigger-trial-16-10-03b/label": {
+      "src": "105422f6f44f3ffb",
+      "text": "Helden-Status mit f-String"
+    },
+    "entities/trigger-trial-16-10-04/label": {
+      "src": "9e507526ec8d519d",
+      "text": "Dict-Werte mit .values() addieren"
+    },
+    "entities/trigger-trial-16-10-05/label": {
+      "src": "49dcbdf668550941",
+      "text": "Eine Rezeptzeile formatieren"
+    },
+    "entities/trigger-trial-16-10-06/label": {
+      "src": "543d5e3d99277689",
+      "text": "Richte Prisms Kolben aus (Boss)"
+    },
+    "entities/vault-dragon-prism/label": {
+      "src": "a336bf08b8f3deea",
+      "text": "Prisms Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-11-vault/label": {
+      "src": "90a74b931d69a777",
+      "text": "Portal zum Trankgewölbe"
+    },
+    "entities/chest-realm-16-10-alembic-1/label": {
+      "src": "03acf9ad25440acd",
+      "text": "Kristall-Kolben-Truhe #1"
+    },
+    "entities/chest-realm-16-10-alembic-2/label": {
+      "src": "03acf6ad254405b4",
+      "text": "Kristall-Kolben-Truhe #2"
+    },
+    "entities/chest-realm-16-10-alembic-3/label": {
+      "src": "03acf7ad25440767",
+      "text": "Kristall-Kolben-Truhe #3"
+    },
+    "entities/chest-realm-16-10-alembic-4/label": {
+      "src": "03acf4ad2544024e",
+      "text": "Kristall-Kolben-Truhe #4"
+    },
+    "entities/chest-realm-16-10-alembic-5/label": {
+      "src": "03acf5ad25440401",
+      "text": "Kristall-Kolben-Truhe #5"
+    },
+    "entities/chest-realm-16-10-alembic-6/label": {
+      "src": "03acf2ad2543fee8",
+      "text": "Kristall-Kolben-Truhe #6"
+    },
+    "entities/bonus-realm-16-10-alembic/label": {
+      "src": "ed88f13780c18425",
+      "text": "Geheimrune: Prisms f-String-Mathe!"
+    },
+    "entities/egg-realm-16-10-alembic-a/label": {
+      "src": "69b96d7b4eab10f6",
+      "text": "Regenbogen-Prismalampe"
+    },
+    "entities/egg-realm-16-10-alembic-a/title": {
+      "src": "a6593c35e6e4fdd8",
+      "text": "Disco-Modus-Schalter"
+    },
+    "entities/egg-realm-16-10-alembic-a/message": {
+      "src": "ce582dfabe3f86f0",
+      "text": "Ein kleiner Kristallschalter verwandelt den Boden in Regenbogen-Felder! Pip übt sofort seine beste 16-Bit-Siegerpose."
+    },
+    "entities/egg-realm-16-10-alembic-b/label": {
+      "src": "c85b5f1bb0c4f6c7",
+      "text": "Fehlgedrucktes Trank-Etikett"
+    },
+    "entities/egg-realm-16-10-alembic-b/title": {
+      "src": "94036fa786bb13d4",
+      "text": "Das vergessene f"
+    },
+    "entities/egg-realm-16-10-alembic-b/message": {
+      "src": "9b459b5c999dde67",
+      "text": "Auf einem Aufkleber im Mülleimer steht buchstäblich: 'Trink für {bonus} Tempo!' Da hat wohl wer das f vor den Anführungszeichen vergessen!"
+    },
+    "entities/rune-16-10-r1/label": {
+      "src": "e141499db560da6c",
+      "text": "Skill-Rune: Zähl die Lichtstrahlen"
+    },
+    "entities/rune-16-10-r2/label": {
+      "src": "ae25524a1127c2ca",
+      "text": "Skill-Rune: Das Opal-Schild zeigt Klammern"
+    },
+    "entities/rune-16-10-r3/label": {
+      "src": "73654e9a3e83f817",
+      "text": "Skill-Rune: Ein Glasröhrchen beschriften"
+    },
+    "entities/rune-16-10-r4/label": {
+      "src": "f9d8c1811c283932",
+      "text": "Skill-Rune: Das Preisschild-Durcheinander"
+    },
+    "entities/rune-16-10-r5/label": {
+      "src": "4dd53cbda71d1509",
+      "text": "Skill-Rune: Gesamtes Kristallleuchten"
+    },
+    "entities/rune-16-10-r6/label": {
+      "src": "6ec55b07b892144e",
+      "text": "Skill-Rune: Begrüß einen Drachenfreund"
+    }
+  }
+}

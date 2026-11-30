@@ -1,0 +1,170 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-06-pendulum.json",
+  "entries": {
+    "name": {
+      "src": "34ec1c34df55cff3",
+      "text": "Pendelhallen"
+    },
+    "regions/realm-16-06-pendulum-r0/name": {
+      "src": "5c2d5b9d93ac7750",
+      "text": "Pendelhallen-Lager"
+    },
+    "regions/realm-16-06-pendulum-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-06-pendulum-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-06-pendulum-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-06-pendulum-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-06-pendulum-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-06-pendulum-r6/name": {
+      "src": "ccab15465a966a32",
+      "text": "Tocks Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-16-05-courtyard/label": {
+      "src": "19eab7f951f34b42",
+      "text": "Zurück zum Messinghof"
+    },
+    "entities/trigger-trial-16-06-01/label": {
+      "src": "3e9a028d4f697423",
+      "text": "Früher stoppen mit break!"
+    },
+    "entities/trigger-trial-16-06-02/label": {
+      "src": "1a38788200169a62",
+      "text": "Flick den Pendel-Zähler!"
+    },
+    "entities/trigger-trial-16-06-03/label": {
+      "src": "764fe3c660278bbc",
+      "text": "Stopp beim Goldpendel"
+    },
+    "entities/trigger-trial-16-06-04/label": {
+      "src": "4b0e9da48eca0ae5",
+      "text": "Klemmer überspringen mit continue"
+    },
+    "entities/trigger-trial-16-06-04b/label": {
+      "src": "368eb56217195cd4",
+      "text": "Rostteile überspringen (continue)"
+    },
+    "entities/trigger-trial-16-06-04c/label": {
+      "src": "8b7859471f5c5026",
+      "text": "Befehl lesen mit input()"
+    },
+    "entities/trigger-trial-16-06-05/label": {
+      "src": "2a66395e20f0458f",
+      "text": "Auf Befehle lauschen: while True & input()"
+    },
+    "entities/trigger-trial-16-06-06/label": {
+      "src": "c5d9f8dcec8adaa1",
+      "text": "Synchronisiere Tocks Pendel (Boss)"
+    },
+    "entities/vault-dragon-tock/label": {
+      "src": "ccab15465a966a32",
+      "text": "Tocks Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-07-foundry/label": {
+      "src": "44251944d10f5999",
+      "text": "Portal zur Dampfschmiede"
+    },
+    "entities/chest-realm-16-06-pendulum-1/label": {
+      "src": "4601ba67c24ea54a",
+      "text": "Pendelhallen-Truhe #1"
+    },
+    "entities/chest-realm-16-06-pendulum-2/label": {
+      "src": "4601b967c24ea397",
+      "text": "Pendelhallen-Truhe #2"
+    },
+    "entities/chest-realm-16-06-pendulum-3/label": {
+      "src": "4601b867c24ea1e4",
+      "text": "Pendelhallen-Truhe #3"
+    },
+    "entities/chest-realm-16-06-pendulum-4/label": {
+      "src": "4601b767c24ea031",
+      "text": "Pendelhallen-Truhe #4"
+    },
+    "entities/chest-realm-16-06-pendulum-5/label": {
+      "src": "4601b667c24e9e7e",
+      "text": "Pendelhallen-Truhe #5"
+    },
+    "entities/chest-realm-16-06-pendulum-6/label": {
+      "src": "4601b567c24e9ccb",
+      "text": "Pendelhallen-Truhe #6"
+    },
+    "entities/bonus-realm-16-06-pendulum/label": {
+      "src": "4ab3b72e70255e9c",
+      "text": "Geheimrune: Tocks While-Rätsel!"
+    },
+    "entities/egg-realm-16-06-pendulum-a/label": {
+      "src": "31e294e7c0518861",
+      "text": "Kuckucksuhr-Türchen"
+    },
+    "entities/egg-realm-16-06-pendulum-a/title": {
+      "src": "acd9100581f3122a",
+      "text": "Kurz in der Pause!"
+    },
+    "entities/egg-realm-16-06-pendulum-a/message": {
+      "src": "d03955693530367e",
+      "text": "Ein Holzvogel hüpft mit einem kleinen Schild raus: 'Uhrvogel hat heute früher break gedrückt. Punkt zwölf wieder da!'"
+    },
+    "entities/egg-realm-16-06-pendulum-b/label": {
+      "src": "0ca4a62223defeea",
+      "text": "Messing-Sprachrohr"
+    },
+    "entities/egg-realm-16-06-pendulum-b/title": {
+      "src": "0c214f3b952b2eca",
+      "text": "Falsch verbunden!"
+    },
+    "entities/egg-realm-16-06-pendulum-b/message": {
+      "src": "8a5b82ef4f4f1790",
+      "text": "Du flüsterst Hallo ins Rohr und Lord Nulls Stimme grummelt zurück: 'Nein, hier ist nicht die Pizzeria! Hör auf, input() anzurufen!'"
+    },
+    "entities/rune-16-06-r1/label": {
+      "src": "54c56dc3f225a41f",
+      "text": "Skill-Rune: Der laute Pendelzähler"
+    },
+    "entities/rune-16-06-r2/label": {
+      "src": "b7cb2ee4bba65de2",
+      "text": "Skill-Rune: Finde Brams Schraubenschlüssel"
+    },
+    "entities/rune-16-06-r3/label": {
+      "src": "78674e5bd8daab34",
+      "text": "Skill-Rune: Kaputte Uhren überspringen"
+    },
+    "entities/rune-16-06-r4/label": {
+      "src": "167c61e65196899f",
+      "text": "Skill-Rune: Nur die guten Glocken"
+    },
+    "entities/rune-16-06-r5/label": {
+      "src": "01cfd3e711ae0f54",
+      "text": "Skill-Rune: Die Passwort-Tür"
+    },
+    "entities/rune-16-06-r6/label": {
+      "src": "555d26e8dd1905a7",
+      "text": "Skill-Rune: Lies das Uhrband"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-64-13-signal.json",
+  "entries": {
+    "name": {
+      "src": "1d52974a3e2c2c3c",
+      "text": "Signaltor"
+    },
+    "regions/realm-64-13-signal-r0/name": {
+      "src": "e36e0a658ba8e9a9",
+      "text": "Signaltor-Lager"
+    },
+    "regions/realm-64-13-signal-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-64-13-signal-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-64-13-signal-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-64-13-signal-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-64-13-signal-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-64-13-signal-r6/name": {
+      "src": "0a3c1ed71a143f25",
+      "text": "Latchs Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-64-05-workshop/label": {
+      "src": "ed815c45759f5e3a",
+      "text": "Zurück zur Poly-Schmiede-Arena"
+    },
+    "entities/trigger-trial-64-13-01/label": {
+      "src": "003212323633f016",
+      "text": "Ein Objekt merkt sich seinen Stand"
+    },
+    "entities/trigger-trial-64-13-02/label": {
+      "src": "235b29d76fbeb9ff",
+      "text": "Das Tor öffnet sich, obwohl es offen ist"
+    },
+    "entities/trigger-trial-64-13-03/label": {
+      "src": "dae81e243af5e79f",
+      "text": "Bau eine Kippschalter-Lampe"
+    },
+    "entities/trigger-trial-64-13-04/label": {
+      "src": "6c55087fd7880024",
+      "text": "Eine Aktion, die Nein sagt"
+    },
+    "entities/trigger-trial-64-13-05/label": {
+      "src": "2eea4c281752f01d",
+      "text": "Durch drei Zustände schalten"
+    },
+    "entities/trigger-trial-64-13-06/label": {
+      "src": "dacde4bafdcdabbe",
+      "text": "Leg Latchs großes Signal um (Boss)"
+    },
+    "entities/vault-dragon-latch/label": {
+      "src": "0a3c1ed71a143f25",
+      "text": "Latchs Logik-Tresor"
+    },
+    "entities/portal-to-realm-64-02-courtyard/label": {
+      "src": "308e5a2918dd37e0",
+      "text": "Portal zum Steinlichthof"
+    },
+    "entities/chest-realm-64-13-signal-1/label": {
+      "src": "b15ea9552c542cf3",
+      "text": "Signaltor-Truhe #1"
+    },
+    "entities/chest-realm-64-13-signal-2/label": {
+      "src": "b15eaa552c542ea6",
+      "text": "Signaltor-Truhe #2"
+    },
+    "entities/chest-realm-64-13-signal-3/label": {
+      "src": "b15eab552c543059",
+      "text": "Signaltor-Truhe #3"
+    },
+    "entities/chest-realm-64-13-signal-4/label": {
+      "src": "b15eac552c54320c",
+      "text": "Signaltor-Truhe #4"
+    },
+    "entities/chest-realm-64-13-signal-5/label": {
+      "src": "b15ead552c5433bf",
+      "text": "Signaltor-Truhe #5"
+    },
+    "entities/chest-realm-64-13-signal-6/label": {
+      "src": "b15eae552c543572",
+      "text": "Signaltor-Truhe #6"
+    },
+    "entities/bonus-realm-64-13-signal/label": {
+      "src": "29f3c977e84aeed3",
+      "text": "Geheimrune: Latchs Halboffen-Rätsel"
+    },
+    "entities/egg-realm-64-13-signal-a/label": {
+      "src": "73ac3b6b692bc374",
+      "text": "Blaue Okarina-Flöte"
+    },
+    "entities/egg-realm-64-13-signal-a/title": {
+      "src": "f0cee4c173f4ea0e",
+      "text": "Sechs-Ton-Torlied"
+    },
+    "entities/egg-realm-64-13-signal-a/message": {
+      "src": "d97efa7e4460906c",
+      "text": "Der Wind pfeift durch eine geschnitzte blaue Steinflöte: Rechts, A, Unten, Rechts, A, Unten! Pip guckt auf seine Uhr: 'Puh, zum Glück wurde die Zeit nicht auf Tag 1 zurückgedreht!'"
+    },
+    "entities/egg-realm-64-13-signal-b/label": {
+      "src": "4b5f01d110f0b5fc",
+      "text": "Verklemmter roter Knopf"
+    },
+    "entities/egg-realm-64-13-signal-b/title": {
+      "src": "b4b17950da8c88da",
+      "text": "Nicht drücken (von Null)"
+    },
+    "entities/egg-realm-64-13-signal-b/message": {
+      "src": "e9dc392201246760",
+      "text": "Ein riesiger roter Schalter klebt voller Klebeband: 'Wenn du nicht Lord Null heißt, lass dieses Tor zu! Ja, genau du und der kleine Drache!'"
+    },
+    "entities/rune-64-13-r1/label": {
+      "src": "16c586a656dffe31",
+      "text": "Skill-Rune: Das Ventil merkt sich was"
+    },
+    "entities/rune-64-13-r2/label": {
+      "src": "4dbad267631ea54d",
+      "text": "Skill-Rune: Der Alarm klingelt zweimal"
+    },
+    "entities/rune-64-13-r3/label": {
+      "src": "90514d3a34965e9b",
+      "text": "Skill-Rune: Bau einen Umschalter"
+    },
+    "entities/rune-64-13-r4/label": {
+      "src": "fbd30d279594bfbf",
+      "text": "Skill-Rune: Die Brücke senkt sich nicht"
+    },
+    "entities/rune-64-13-r5/label": {
+      "src": "b5644075a555d439",
+      "text": "Skill-Rune: Drei Stufen der Ofentür"
+    },
+    "entities/rune-64-13-r6/label": {
+      "src": "c4f45eb9ead41036",
+      "text": "Skill-Rune: Der Lift braucht erst Strom"
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-01-meadow.json",
+  "entries": {
+    "name": {
+      "src": "e959e63ab465e94c",
+      "text": "Flüsterwiese"
+    },
+    "regions/elder-ada-clearing/name": {
+      "src": "92f372ad575025c8",
+      "text": "Lichtung der Ältesten Ada"
+    },
+    "regions/whispering-statues-grove/name": {
+      "src": "675148f77a434e41",
+      "text": "Hain der Flüsterstatuen"
+    },
+    "regions/bram-workshop-camp/name": {
+      "src": "1ee9560fa93c350b",
+      "text": "Brams Werkstatt-Lager"
+    },
+    "regions/sparkling-stream/name": {
+      "src": "c2e682a2a4c973d5",
+      "text": "Glitzerbach & Brücke"
+    },
+    "regions/sunlit-orchard/name": {
+      "src": "35d92334c6d84ab2",
+      "text": "Sonniger Obstgarten"
+    },
+    "regions/firefly-glade/name": {
+      "src": "1d7b9936f78ba047",
+      "text": "Glühwürmchen-Lichtung"
+    },
+    "regions/spark-logic-vault/name": {
+      "src": "f2d90d80229d57f2",
+      "text": "Sparks Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/trigger-trial-01-01/label": {
+      "src": "dc0a379ab94ed144",
+      "text": "Passwort-Statuen (Prüfung 1.1)"
+    },
+    "entities/trigger-trial-01-02/label": {
+      "src": "3b4a083465b8967c",
+      "text": "Kaputte Wiesenbrücke (Prüfung 1.2)"
+    },
+    "entities/trigger-trial-01-03/label": {
+      "src": "f2271b900187e2f0",
+      "text": "Obstgarten-Runentor (Prüfung 1.3)"
+    },
+    "entities/trigger-trial-01-04/label": {
+      "src": "59fd49969d44d65b",
+      "text": "Drachenbanner-Schrein (Prüfung 1.4)"
+    },
+    "entities/trigger-trial-01-03b/label": {
+      "src": "bfffec992eadbb5f",
+      "text": "Schick ein Wiesensignal"
+    },
+    "entities/trigger-trial-01-05/label": {
+      "src": "3aaf1245ad92e0ba",
+      "text": "Glühwürmchen-Tor (Prüfung 1.5)"
+    },
+    "entities/trigger-trial-01-05b/label": {
+      "src": "d345b4ae9701b1b9",
+      "text": "Klebe Wörter mit Leerzeichen!"
+    },
+    "entities/trigger-trial-01-05c/label": {
+      "src": "313e2a0ce195d969",
+      "text": "Das zerquetschte Wiesenbanner"
+    },
+    "entities/trigger-trial-01-06/label": {
+      "src": "66130cbba2993b4f",
+      "text": "Sparks Blitzschloss (Prüfung 1.6)"
+    },
+    "entities/vault-spark/label": {
+      "src": "f2d90d80229d57f2",
+      "text": "Sparks Logik-Tresor"
+    },
+    "entities/portal-to-ruins/label": {
+      "src": "adbc779e5fbe2896",
+      "text": "Portal zu den Moosruinen"
+    },
+    "entities/chest-01-01/label": {
+      "src": "84823b3ee378a19f",
+      "text": "Südlichtung-Truhe"
+    },
+    "entities/chest-01-02/label": {
+      "src": "d88a8121c7e49552",
+      "text": "Beerenhain-Truhe"
+    },
+    "entities/chest-01-03/label": {
+      "src": "c89c0a6ba96ba237",
+      "text": "Schilfufer-Truhe"
+    },
+    "entities/chest-01-04/label": {
+      "src": "ab2bcf021dcd9df6",
+      "text": "Obstgarten-Truhe"
+    },
+    "entities/chest-01-05/label": {
+      "src": "6b5dac92eb5d3d29",
+      "text": "Bannerinsel-Truhe"
+    },
+    "entities/chest-01-06/label": {
+      "src": "5e5f3aff6607a4ad",
+      "text": "Glühwürmchen-Truhe"
+    },
+    "entities/bonus-trial-01/label": {
+      "src": "bc287409aef4305c",
+      "text": "Geheimrune: Pips Text-Rätsel!"
+    },
+    "entities/egg-01-a/label": {
+      "src": "018816c99073e5e5",
+      "text": "Verdächtig eckiger Busch"
+    },
+    "entities/egg-01-a/title": {
+      "src": "39d00b589e19602f",
+      "text": "Der verbotene Erdblock"
+    },
+    "entities/egg-01-a/message": {
+      "src": "b8693c2b161aeb59",
+      "text": "Du linst hinter die Blätter und findest einen perfekt würfelförmigen Grasblock samt Zettel: 'Grabe niemals gerade nach unten! Gruß, ein freundlicher Minecraft-Dorfbewohner.'"
+    },
+    "entities/egg-01-b/label": {
+      "src": "0e4c5a8653986701",
+      "text": "Zerknüllter lila Zettel"
+    },
+    "entities/egg-01-b/title": {
+      "src": "c06276c8ba12ab18",
+      "text": "Lord Nulls Geheimes Tagebuch #1"
+    },
+    "entities/egg-01-b/message": {
+      "src": "9eea8dd1a062733d",
+      "text": "Liebes Tagebuch, Tag 4. Heute hat Pip meine allerliebste böse Quietscheente geklaut! Wenn ein 10-jähriger Code-Bändiger Spark rettet, ziehe ich SOWAS VON in einen Vulkan um."
+    },
+    "entities/rune-01-r1/label": {
+      "src": "6635a4d699116943",
+      "text": "Skill-Rune: Der kaputte Glühwürmchen-Ruf"
+    },
+    "entities/rune-01-r2/label": {
+      "src": "c03b1c532f36d92f",
+      "text": "Skill-Rune: Grüß die Obstgarten-Eule"
+    },
+    "entities/rune-01-r3/label": {
+      "src": "034c077e32581612",
+      "text": "Skill-Rune: Ruf über den Bach"
+    },
+    "entities/rune-01-r4/label": {
+      "src": "32c84fa4eedbdd0f",
+      "text": "Skill-Rune: Flick das Blumenschild"
+    },
+    "entities/rune-01-r5/label": {
+      "src": "108461bc76a9177d",
+      "text": "Skill-Rune: Jubel für den mutigen Spark"
+    },
+    "entities/rune-01-r6/label": {
+      "src": "b9a8604ad51047a3",
+      "text": "Skill-Rune: Das geklebte Picknick-Schild"
+    }
+  }
+}

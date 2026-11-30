@@ -1,0 +1,370 @@
+{
+  "locale": "de",
+  "source": "content/catalog.json",
+  "entries": {
+    "characterCreation/description": {
+      "src": "db5f4b270d52be21",
+      "text": "Spieler schmieden ihren Code-Bändiger-Helden mit echten Python-Befehlen."
+    },
+    "characterCreation/functions/0/description": {
+      "src": "55052d32cc3bbc21",
+      "text": "Legt den Namen deines Helden fest (2 bis 16 Zeichen)."
+    },
+    "characterCreation/functions/1/description": {
+      "src": "a9e9d9bcff514285",
+      "text": "Ändert den Hautton deines Helden-Sprites."
+    },
+    "characterCreation/functions/2/description": {
+      "src": "9d8424d8f4cfc53f",
+      "text": "Ändert die Frisur deines Helden-Sprites."
+    },
+    "characterCreation/functions/3/description": {
+      "src": "b495e29bb2b1babb",
+      "text": "Ändert die Farbe deiner Start-Tunika."
+    },
+    "characterCreation/functions/4/description": {
+      "src": "bc91b2d9abad5038",
+      "text": "Macht deinen Helden startklar und schickt dich in die Flüsterwiese."
+    },
+    "unlockables/hat-explorer/name": {
+      "src": "91e2a72c850f1837",
+      "text": "Entdeckerhut"
+    },
+    "unlockables/hat-explorer/description": {
+      "src": "a76dd63c3dbc335c",
+      "text": "Ein robuster Wiesenhut mit breiter Krempe und einer winzigen, leuchtenden Pixel-Feder."
+    },
+    "unlockables/stat-charisma-1/name": {
+      "src": "11e5d00f6a88584e",
+      "text": "Charisma-Funke +1"
+    },
+    "unlockables/stat-charisma-1/description": {
+      "src": "ea21e5b965451009",
+      "text": "Stärkt dein Drachenband und schaltet freche Extra-Sprüche von Pip und Bram frei."
+    },
+    "unlockables/boots-swift/name": {
+      "src": "850d26fb86958178",
+      "text": "Flinkschritt-Stiefel"
+    },
+    "unlockables/boots-swift/description": {
+      "src": "4ab0962205e95c1c",
+      "text": "Macht dich auf der Oberwelt schneller, egal ob über Moossteine oder Verliesfliesen!"
+    },
+    "unlockables/shield-oak/name": {
+      "src": "35571af2022be587",
+      "text": "Eichen-Runenschild"
+    },
+    "unlockables/shield-oak/description": {
+      "src": "bd5c03439bc24550",
+      "text": "Aus dem Holz der Flüsterwiese geschnitzt und mit schützenden Klammern verziert."
+    },
+    "unlockables/tunic-crimson/name": {
+      "src": "50eb8a46245de8cb",
+      "text": "Glut-Purpurtunika"
+    },
+    "unlockables/tunic-crimson/description": {
+      "src": "d40c74e345b98808",
+      "text": "Feuerfeste Abenteurer-Tunika, gefärbt mit Kohlenstaub aus der Gluthöhle."
+    },
+    "unlockables/hat-dragon-helm/name": {
+      "src": "4148414acef89686",
+      "text": "Emberwing-Drachenhelm"
+    },
+    "unlockables/hat-dragon-helm/description": {
+      "src": "28f4a6e02613069f",
+      "text": "Ein gehörnter Helm zu Ehren von Emberwing, der von warmer Pixel-Glut leuchtet."
+    },
+    "unlockables/tunic-navy/name": {
+      "src": "141c3b5a0c82f951",
+      "text": "Frostwacht-Tunika"
+    },
+    "unlockables/tunic-navy/description": {
+      "src": "c2c5682f03be17ad",
+      "text": "Nachtblaue Tunika mit Pelzkragen, wie gemacht für den eisigen Wind im Frostbeulengrund."
+    },
+    "unlockables/hat-wizard-cap/name": {
+      "src": "ba191258ce5a54a1",
+      "text": "Sternenschleifen-Hut"
+    },
+    "unlockables/hat-wizard-cap/description": {
+      "src": "cd14934717d4f5fe",
+      "text": "Ein spitzer Zauberhut, bestickt mit silbernen Text-Trick-Runen."
+    },
+    "unlockables/cloak-tide/name": {
+      "src": "2ba75000520512b0",
+      "text": "Gezeiten-Umhang"
+    },
+    "unlockables/cloak-tide/description": {
+      "src": "b4648c6a764d55fc",
+      "text": "Ein leuchtend meergrüner Umhang, der selbst in 8-Bit-Luft munter flattert."
+    },
+    "unlockables/stat-courage-1/name": {
+      "src": "7b2bff25a6e1a8b8",
+      "text": "Mut-Wappen +1"
+    },
+    "unlockables/stat-courage-1/description": {
+      "src": "935439c2e4955229",
+      "text": "Stärkt den Mut deines Helden gegen Lord Nulls fiese Glitch-Stürme."
+    },
+    "unlockables/pip-scarf-ember/name": {
+      "src": "41cdec00cdd9d777",
+      "text": "Pips 8-Bit-Heldenschal"
+    },
+    "unlockables/pip-scarf-ember/description": {
+      "src": "ac0733b0a3f0cf32",
+      "text": "Ein winziger, flatternder roter Schal für Pip zur Feier aller 8 geretteten Bits!"
+    },
+    "unlockables/shield-coral/name": {
+      "src": "6e222ad7cbfb9b9c",
+      "text": "Gezeitenglas-Korallenschild"
+    },
+    "unlockables/shield-coral/description": {
+      "src": "7e919baade0b54ea",
+      "text": "Ein leuchtender 16-Bit-Schild, gewachsen in den Riffen der Korallenbucht."
+    },
+    "unlockables/boots-sky/name": {
+      "src": "0062f51b36028600",
+      "text": "Uhrwerk-Himmelsstiefel"
+    },
+    "unlockables/boots-sky/description": {
+      "src": "1f99a9700d3a9fc2",
+      "text": "Gefederte Messingstiefel aus der Dampfschmiede, mit denen du noch flotter unterwegs bist!"
+    },
+    "unlockables/cloak-caldera/name": {
+      "src": "5aa439794ed82bd2",
+      "text": "Kaldera-Flammenumhang"
+    },
+    "unlockables/cloak-caldera/description": {
+      "src": "debc2f789b68eb7d",
+      "text": "Ein warmer, rubinroter Umhang aus den Kristall-Laboren im Kristall-Kolben."
+    },
+    "unlockables/hat-sky-captain/name": {
+      "src": "673e922c5ce86934",
+      "text": "Himmelskapitäns-Hut"
+    },
+    "unlockables/hat-sky-captain/description": {
+      "src": "3921ae6494c0daba",
+      "text": "Ein schneidiger himmelblauer Kapitänshut, wie ihn die Luftschiffer im Wolkenhafen tragen."
+    },
+    "unlockables/pip-scarf-sky/name": {
+      "src": "978e028916977c3d",
+      "text": "Pips Sternenlicht-Schal"
+    },
+    "unlockables/pip-scarf-sky/description": {
+      "src": "984154d17b30d098",
+      "text": "Ein strahlend himmelblauer Schal für Pip zur Feier des Sieges am 16-Bit-Thron!"
+    },
+    "unlockables/shield-prism/name": {
+      "src": "7503fb75263a3621",
+      "text": "Prisma-Kristallschild"
+    },
+    "unlockables/shield-prism/description": {
+      "src": "2d4b38a4c4f2f67e",
+      "text": "Ein geschliffener Kristallschild aus den Prismahöhlen, der das Licht in Regenbogenfarben fängt."
+    },
+    "unlockables/hat-prism-visor/name": {
+      "src": "6862ed226984c09a",
+      "text": "Prisma-Kronenvisier"
+    },
+    "unlockables/hat-prism-visor/description": {
+      "src": "d0f704ab9030f570",
+      "text": "Ein Kristall-Stirnreif aus den Kristallarchiven, besetzt mit leuchtenden 3D-Edelsteinen."
+    },
+    "unlockables/stat-charisma-2/name": {
+      "src": "8066f276b8d7612f",
+      "text": "Prisma-Strahlaura +2"
+    },
+    "unlockables/stat-charisma-2/description": {
+      "src": "90ba3a907ffbe8f4",
+      "text": "Erhöht dein Charisma um +2 und umgibt deinen Helden mit schwebenden Kristallfunken."
+    },
+    "unlockables/cloak-citadel/name": {
+      "src": "d0d8fa383d10a0b1",
+      "text": "Polygon-Sternenumhang"
+    },
+    "unlockables/cloak-citadel/description": {
+      "src": "1f8d1cee3211f93f",
+      "text": "Ein königlich violetter 3D-Umhang mit Goldsaum aus der Schildwall-Bastion."
+    },
+    "unlockables/boots-starlight/name": {
+      "src": "216fc37424c121fb",
+      "text": "Gravitations-Stiefel"
+    },
+    "unlockables/boots-starlight/description": {
+      "src": "79a864e64296c992",
+      "text": "Spitzen-Tempostiefel aus Vortex' Polygon-Zitadelle für pfeilschnelle Reisen über die Oberwelt!"
+    },
+    "unlockables/shield-aegis-64/name": {
+      "src": "948b3a6a2ad4afc1",
+      "text": "64-Bit-Wächterschild"
+    },
+    "unlockables/shield-aegis-64/description": {
+      "src": "385061d5cd6ef4fa",
+      "text": "Ein gold-kobaltblauer 3D-Schild, geschmiedet hoch oben auf der Signalterrasse."
+    },
+    "unlockables/stat-courage-2/name": {
+      "src": "a73fc3041ed542e3",
+      "text": "64-Bit-Heldenaura +2"
+    },
+    "unlockables/stat-courage-2/description": {
+      "src": "134cb2d8d19095a8",
+      "text": "Erhöht deinen Mut um +2 und hüllt deinen Helden in goldenes 64-Bit-Sternenlicht."
+    },
+    "unlockables/pip-scarf-crown/name": {
+      "src": "c6b4a93b50415f96",
+      "text": "Pips Königlicher Goldschal"
+    },
+    "unlockables/pip-scarf-crown/description": {
+      "src": "7e9f19cca21cf5c6",
+      "text": "Ein goldener Champion-Schal für Pip aus dem Steinlichthof!"
+    },
+    "unlockables/hat-crown-64/name": {
+      "src": "040b50e6e80d5b91",
+      "text": "Aurelions 64-Bit-Krone"
+    },
+    "unlockables/hat-crown-64/description": {
+      "src": "ad273697f106d710",
+      "text": "Die legendäre goldene 64-Bit-Krone der Großmeister unter Pyrias Code-Bändigern!"
+    },
+    "consumables/consumable-arrows/name": {
+      "src": "736644eed43faba6",
+      "text": "Runenpfeile (Stapelbar)"
+    },
+    "consumables/consumable-arrows/description": {
+      "src": "4201e2c43ff742be",
+      "text": "Schmiedet leuchtende Pixelpfeile. Nutze eine `for`-Schleife oder `forge_arrows(5)` für einen ganzen Köcher!"
+    },
+    "consumables/consumable-potions/name": {
+      "src": "3cb4f6c2082bed91",
+      "text": "Sternenlicht-Trank (Stapelbar)"
+    },
+    "consumables/consumable-potions/description": {
+      "src": "0fcbfd9f66c9af48",
+      "text": "Braut einen sprudelnden Drachenkraft-Trank. Mega praktisch zum Testen von Schleifen und Splitter-Mathe!"
+    },
+    "consumables/consumable-custom/name": {
+      "src": "579456d92a9bddc5",
+      "text": "Eigene Relikt-Schmiede (Stapelbar)"
+    },
+    "consumables/consumable-custom/description": {
+      "src": "444bcf8eb02801a3",
+      "text": "Übergib ein `class`-Objekt mit `.name` und `.power` (oder Name und Stärke), um dein ganz eigenes Relikt zu schmieden!"
+    },
+    "workshopRecipes/recipe-say-anvil/title": {
+      "src": "4de1b00f1d368f64",
+      "text": "Begrüße Brams Amboss"
+    },
+    "workshopRecipes/recipe-say-anvil/description": {
+      "src": "dc6c3f34ee9c52cd",
+      "text": "Teste Brams Amboss direkt mit `say()` und `shout()`, noch bevor du einen einzigen Byte-Splitter ausgibst!"
+    },
+    "workshopRecipes/recipe-if-budget/title": {
+      "src": "d9952ffd3d1d2ac1",
+      "text": "Cleverer Splitter-Shopper"
+    },
+    "workshopRecipes/recipe-if-budget/description": {
+      "src": "b38fb68422283933",
+      "text": "Prüfe `get_shards()` mit `if`/`elif`/`else`, um automatisch die beste Ausrüstung zu schmieden, die du dir leisten kannst!"
+    },
+    "workshopRecipes/recipe-loop-arrows/title": {
+      "src": "0a6fdcb945fb0065",
+      "text": "Köcher mit 5 Runenpfeilen"
+    },
+    "workshopRecipes/recipe-loop-arrows/description": {
+      "src": "d6832e9c07c0ee12",
+      "text": "Nutze eine `for`-Schleife, um 5 stapelbare Runenpfeile zu schmieden (je 5 Splitter = 25 Splitter)."
+    },
+    "workshopRecipes/recipe-def-loadout/title": {
+      "src": "c4806a41368ed093",
+      "text": "Ausrüstungs-Baukasten"
+    },
+    "workshopRecipes/recipe-def-loadout/description": {
+      "src": "1e83b6c3e430c288",
+      "text": "Bau eine `def`-Funktion, die in einem Rutsch deine Wunschmenge an Pfeilen und Tränken herstellt."
+    },
+    "workshopRecipes/recipe-class-relic/title": {
+      "src": "40a162799028605e",
+      "text": "Eigener Relikt-Bauplan"
+    },
+    "workshopRecipes/recipe-class-relic/description": {
+      "src": "c9afc2d170608c05",
+      "text": "Erstelle deine eigene Python-`class` mit `.name` und `.power` und übergib ein Objekt an `forge_custom()`!"
+    },
+    "workshopChallenges/ws-chal-anvil-greeting/title": {
+      "src": "49ed789e6a939741",
+      "text": "Weck die Schmiede"
+    },
+    "workshopChallenges/ws-chal-anvil-greeting/realmHint": {
+      "src": "d8d6e2e3ab29b688",
+      "text": "Reich-1-Starter"
+    },
+    "workshopChallenges/ws-chal-anvil-greeting/prompt": {
+      "src": "5b00017bbe02d113",
+      "text": "Nutze `say()` (oder `print()`), um `\"Anvil awake!\"` auszugeben, damit Bram die Schmiede anheizen kann."
+    },
+    "workshopChallenges/ws-chal-arrow-bundle/title": {
+      "src": "d10d10f3ab72f389",
+      "text": "Köcher-Mathe-Check"
+    },
+    "workshopChallenges/ws-chal-arrow-bundle/realmHint": {
+      "src": "947dca359bd27bc6",
+      "text": "Ära-1-Training"
+    },
+    "workshopChallenges/ws-chal-arrow-bundle/prompt": {
+      "src": "a1c5191866973794",
+      "text": "Lege `quivers = 3` und `arrows_per_quiver = 6` an, speichere `quivers * arrows_per_quiver` in `total_arrows` und rufe `say()` mit `total_arrows` auf."
+    },
+    "workshopChallenges/ws-chal-budget-check/title": {
+      "src": "c24d27947ce87b13",
+      "text": "Brams Schnäppchen-Check"
+    },
+    "workshopChallenges/ws-chal-budget-check/realmHint": {
+      "src": "947dca359bd27bc6",
+      "text": "Ära-1-Training"
+    },
+    "workshopChallenges/ws-chal-budget-check/prompt": {
+      "src": "db9cbd99a22cfc02",
+      "text": "Mit `shards = 40` und `price = 35`: Wenn `shards >= price`, gib `\"Forge it!\"` aus; sonst gib `\"Keep saving!\"` aus."
+    },
+    "workshopChallenges/ws-chal-loop-forging/title": {
+      "src": "9ecdb3c7516c80fb",
+      "text": "Amboss-Takt-Schleife"
+    },
+    "workshopChallenges/ws-chal-loop-forging/realmHint": {
+      "src": "5fa36a63ea661d0b",
+      "text": "Ära 1 bis 2 Training"
+    },
+    "workshopChallenges/ws-chal-loop-forging/prompt": {
+      "src": "e730c21dfb607602",
+      "text": "Nutze eine `for`-Schleife über das Wort `\"BRAM\"`, um jeden Buchstaben mit `\"!\"` hintendran auszugeben, einen pro Zeile."
+    },
+    "workshopChallenges/ws-chal-loadout-fn/title": {
+      "src": "1e539df62448c63f",
+      "text": "Schmiedekosten-Funktion"
+    },
+    "workshopChallenges/ws-chal-loadout-fn/realmHint": {
+      "src": "eb2853de57f9a10f",
+      "text": "Ära 2 bis 3 Training"
+    },
+    "workshopChallenges/ws-chal-loadout-fn/prompt": {
+      "src": "a8e700e04ee971b0",
+      "text": "Schreib eine Funktion `bundle_cost(arrows, potions)`, die `arrows * 5 + potions * 10` zurückgibt, und gib dann `bundle_cost(4, 2)` per print aus."
+    },
+    "workshopChallenges/ws-chal-relic-class/title": {
+      "src": "1a8f9f0c9f437d85",
+      "text": "Meisterwerk-Relikt-Klasse"
+    },
+    "workshopChallenges/ws-chal-relic-class/realmHint": {
+      "src": "02e02d080fcb006b",
+      "text": "Ära-4-Training"
+    },
+    "workshopChallenges/ws-chal-relic-class/prompt": {
+      "src": "526194c43f6792e2",
+      "text": "Erstelle eine Klasse `Relic`, deren `__init__(self, name, power)` die Werte `self.name` und `self.power` speichert, plus eine Aktion `describe(self)`, die `f\"{self.name}: {self.power}\"` zurückgibt. Bau `r = Relic(\"Sunburst\", 9)` und gib `r.describe()` aus."
+    },
+    "characterCreation/defaults/name": {
+      "src": "8bc260b044465058",
+      "text": "Code-Bändiger"
+    }
+  }
+}

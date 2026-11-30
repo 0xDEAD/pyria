@@ -1,0 +1,178 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-06-crypt.json",
+  "entries": {
+    "name": {
+      "src": "ed15f26eec75308d",
+      "text": "Versunkene Gruft"
+    },
+    "regions/realm-06-crypt-r0/name": {
+      "src": "bbde59ef4e196e0a",
+      "text": "Lager der Versunkenen Gruft"
+    },
+    "regions/realm-06-crypt-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-06-crypt-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-06-crypt-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-06-crypt-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-06-crypt-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-06-crypt-r6/name": {
+      "src": "dc10d399e4cdc61a",
+      "text": "Mires Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-05-woods/label": {
+      "src": "51cdaecb4f873927",
+      "text": "Zurück zum Echowald"
+    },
+    "entities/trigger-trial-06-01/label": {
+      "src": "5d071b5f7022c96b",
+      "text": "Rate die Tauchglocken-Luft!"
+    },
+    "entities/trigger-trial-06-02/label": {
+      "src": "010c6d45f4585cff",
+      "text": "Flick die Schleusen-Rune!"
+    },
+    "entities/trigger-trial-06-02b/label": {
+      "src": "4462ae97025b2477",
+      "text": "Tauchglocken-Luftcheck (-)"
+    },
+    "entities/trigger-trial-06-03/label": {
+      "src": "090b6424f442e48c",
+      "text": "Zwillingsventile (and + Vergleiche)"
+    },
+    "entities/trigger-trial-06-03b/label": {
+      "src": "b5ecbbdb0ac363f4",
+      "text": "Lukensensor (or)"
+    },
+    "entities/trigger-trial-06-04/label": {
+      "src": "0a9265b76b421437",
+      "text": "Flutpumpen-Notfall (or + Mathe)"
+    },
+    "entities/trigger-trial-06-04b/label": {
+      "src": "0fc50a114f84f5a7",
+      "text": "Wiege die Gruft-Truhen (*)"
+    },
+    "entities/trigger-trial-06-04c/label": {
+      "src": "433c020dea230485",
+      "text": "Die verdrehte Luftanzeige"
+    },
+    "entities/trigger-trial-06-05/label": {
+      "src": "e05731180c5ebc99",
+      "text": "Gruftfähren-Gewichtscheck"
+    },
+    "entities/trigger-trial-06-06/label": {
+      "src": "6e367bbbafa59979",
+      "text": "Befreie Mire (Gruft-Boss)"
+    },
+    "entities/vault-dragon-mire/label": {
+      "src": "dc10d399e4cdc61a",
+      "text": "Mires Logik-Tresor"
+    },
+    "entities/portal-to-realm-07-keep/label": {
+      "src": "cc808571ac3e12a6",
+      "text": "Portal zur Obsidianfeste"
+    },
+    "entities/chest-realm-06-crypt-1/label": {
+      "src": "c2fe680355aafc04",
+      "text": "Versunkene Gruft: Truhe #1"
+    },
+    "entities/chest-realm-06-crypt-2/label": {
+      "src": "c2fe6b0355ab011d",
+      "text": "Versunkene Gruft: Truhe #2"
+    },
+    "entities/chest-realm-06-crypt-3/label": {
+      "src": "c2fe6a0355aaff6a",
+      "text": "Versunkene Gruft: Truhe #3"
+    },
+    "entities/chest-realm-06-crypt-4/label": {
+      "src": "c2fe650355aaf6eb",
+      "text": "Versunkene Gruft: Truhe #4"
+    },
+    "entities/chest-realm-06-crypt-5/label": {
+      "src": "c2fe640355aaf538",
+      "text": "Versunkene Gruft: Truhe #5"
+    },
+    "entities/chest-realm-06-crypt-6/label": {
+      "src": "c2fe670355aafa51",
+      "text": "Versunkene Gruft: Truhe #6"
+    },
+    "entities/bonus-realm-06-crypt/label": {
+      "src": "da08cfcdfc38df03",
+      "text": "Geheimrune: Mires Perlen-Code"
+    },
+    "entities/egg-realm-06-crypt-a/label": {
+      "src": "3f77b49b8b7f9fdc",
+      "text": "Durchnässte Flaschenpost"
+    },
+    "entities/egg-realm-06-crypt-a/title": {
+      "src": "b0371e899bee39be",
+      "text": "Wasserlevel-Kummerkasten"
+    },
+    "entities/egg-realm-06-crypt-a/message": {
+      "src": "b37408a151e48515",
+      "text": "In einer alten Glasflasche steckt ein Zettel von Bram: 'Jedes klassische Abenteuer hat ein kniffliges Wasserlevel. Wenigstens brauchst du hier keine schweren Eisenstiefel!'"
+    },
+    "entities/egg-realm-06-crypt-b/label": {
+      "src": "568aca58af03e2c8",
+      "text": "Platscher-Fischstatue"
+    },
+    "entities/egg-realm-06-crypt-b/title": {
+      "src": "869d2398d8cc2686",
+      "text": "Null-Schaden-Platscher"
+    },
+    "entities/egg-realm-06-crypt-b/message": {
+      "src": "b0156a42bbbe2a2c",
+      "text": "Eine kleine Fischstatue aus Stein zappelt fröhlich in einer Pfütze und macht genau null Schaden. Pip feuert sie an: 'Weiter trainieren, Kumpel! Eines Tages wirst du auch ein Drache!'"
+    },
+    "entities/rune-06-r1/label": {
+      "src": "9ccc2b075827c9fe",
+      "text": "Skill-Rune: Das leuchtende Fackelsignal"
+    },
+    "entities/rune-06-r2/label": {
+      "src": "49fb210e6b1bc913",
+      "text": "Skill-Rune: Brams Rettungsseil"
+    },
+    "entities/rune-06-r3/label": {
+      "src": "353302127fb74e97",
+      "text": "Skill-Rune: Die zwei Flutglocken"
+    },
+    "entities/rune-06-r4/label": {
+      "src": "d8288313b38061fa",
+      "text": "Skill-Rune: Licht für die Glühwurm-Halle"
+    },
+    "entities/rune-06-r5/label": {
+      "src": "7c75944191c90c10",
+      "text": "Skill-Rune: Die verwechselte Juwelentruhe"
+    },
+    "entities/rune-06-r6/label": {
+      "src": "caaf29573f19c200",
+      "text": "Skill-Rune: Sandsackwall-Check"
+    }
+  }
+}

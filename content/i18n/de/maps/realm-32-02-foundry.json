@@ -1,0 +1,170 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-32-02-foundry.json",
+  "entries": {
+    "name": {
+      "src": "5c9ff4cae736a62d",
+      "text": "Himmels-Schmiede"
+    },
+    "regions/realm-32-02-foundry-r0/name": {
+      "src": "c5aa1744cfbabc6a",
+      "text": "Himmels-Schmiede-Lager"
+    },
+    "regions/realm-32-02-foundry-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-32-02-foundry-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-32-02-foundry-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-32-02-foundry-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-32-02-foundry-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-32-02-foundry-r6/name": {
+      "src": "d719b4b2ffe93552",
+      "text": "Anvilwings Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-32-07-stepstone/label": {
+      "src": "c00a44d799da40f7",
+      "text": "Portal zurück zum Stufengrat"
+    },
+    "entities/trigger-trial-32-02-01/label": {
+      "src": "b807cc15d93bfe23",
+      "text": "Einzeilen-Listenbauer!"
+    },
+    "entities/trigger-trial-32-02-02/label": {
+      "src": "752f120326ba680c",
+      "text": "Die Schmiede-Schleife streikt!"
+    },
+    "entities/trigger-trial-32-02-02b/label": {
+      "src": "d5d9fe138301bac8",
+      "text": "Dein erster Einzeilen-Listenbauer"
+    },
+    "entities/trigger-trial-32-02-03/label": {
+      "src": "b59e23098ffd537b",
+      "text": "Liste in einer Zeile filtern"
+    },
+    "entities/trigger-trial-32-02-04/label": {
+      "src": "c2d66d22e547d3ea",
+      "text": "2D-Raster-Koordinaten bauen"
+    },
+    "entities/trigger-trial-32-02-05/label": {
+      "src": "85b4640c2b46f858",
+      "text": "Brüll die Runen-Tags"
+    },
+    "entities/trigger-trial-32-02-05b/label": {
+      "src": "d8ba9231c9bea044",
+      "text": "Klammern in sum() weglassen"
+    },
+    "entities/trigger-trial-32-02-06/label": {
+      "src": "9acf758178ed25b1",
+      "text": "Zünd Anvilwings Himmels-Schmiede (Boss)"
+    },
+    "entities/vault-dragon-anvilwing/label": {
+      "src": "d719b4b2ffe93552",
+      "text": "Anvilwings Logik-Tresor"
+    },
+    "entities/portal-to-realm-32-03-caverns/label": {
+      "src": "0fd6dc3c4cb2ebb3",
+      "text": "Portal zu den Prismahöhlen"
+    },
+    "entities/chest-realm-32-02-foundry-1/label": {
+      "src": "9a526c74782c7864",
+      "text": "Himmels-Schmiede-Truhe #1"
+    },
+    "entities/chest-realm-32-02-foundry-2/label": {
+      "src": "9a526f74782c7d7d",
+      "text": "Himmels-Schmiede-Truhe #2"
+    },
+    "entities/chest-realm-32-02-foundry-3/label": {
+      "src": "9a526e74782c7bca",
+      "text": "Himmels-Schmiede-Truhe #3"
+    },
+    "entities/chest-realm-32-02-foundry-4/label": {
+      "src": "9a526974782c734b",
+      "text": "Himmels-Schmiede-Truhe #4"
+    },
+    "entities/chest-realm-32-02-foundry-5/label": {
+      "src": "9a526874782c7198",
+      "text": "Himmels-Schmiede-Truhe #5"
+    },
+    "entities/chest-realm-32-02-foundry-6/label": {
+      "src": "9a526b74782c76b1",
+      "text": "Himmels-Schmiede-Truhe #6"
+    },
+    "entities/bonus-realm-32-02-foundry/label": {
+      "src": "377bc37431c2746f",
+      "text": "Geheimrune: Anvilwings Quadrat-Rätsel"
+    },
+    "entities/egg-realm-32-02-foundry-a/label": {
+      "src": "bd5a1083a161f117",
+      "text": "Angesengte Brotdose"
+    },
+    "entities/egg-realm-32-02-foundry-a/title": {
+      "src": "955721248c3988f6",
+      "text": "Anvilwings Blitz-Toast"
+    },
+    "entities/egg-realm-32-02-foundry-a/message": {
+      "src": "3e957beb7cd0d341",
+      "text": "Neben dem Schmelzofen liegt eine Blech-Brotdose mit einem Zettel von Bram: 'Profi-Tipp: Eine Sekunde auf dem Drachenamboss macht Toast. Zwei Sekunden machen Kohle.'"
+    },
+    "entities/egg-realm-32-02-foundry-b/label": {
+      "src": "fe69ac4ef3bcbdc5",
+      "text": "Gestempelte Eisenplatte"
+    },
+    "entities/egg-realm-32-02-foundry-b/title": {
+      "src": "1e6fe3f8652e0b2a",
+      "text": "Lord Nulls abgelehnte Rüstung"
+    },
+    "entities/egg-realm-32-02-foundry-b/message": {
+      "src": "cf7d5c2319a0d83a",
+      "text": "Auf einem Bestellschein steht: '1x Extra-stacheliger Schurken-Umhang (feuerfest).' Unten prangt in roter Tinte der Stempel: 'Abgelehnt von Anvilwing.'"
+    },
+    "entities/rune-32-02-r1/label": {
+      "src": "fc73b166d9f475e4",
+      "text": "Skill-Rune: Kohlekarren-Chaos"
+    },
+    "entities/rune-32-02-r2/label": {
+      "src": "092df87e6674961d",
+      "text": "Skill-Rune: Jede Niete anheizen"
+    },
+    "entities/rune-32-02-r3/label": {
+      "src": "7f9d5a063a55bf5d",
+      "text": "Skill-Rune: Nur leichte Ladung"
+    },
+    "entities/rune-32-02-r4/label": {
+      "src": "3327a6ffcf01349d",
+      "text": "Skill-Rune: Ambossboden kartieren"
+    },
+    "entities/rune-32-02-r5/label": {
+      "src": "b8d9b01550c8515d",
+      "text": "Skill-Rune: Schwertnamen prägen"
+    },
+    "entities/rune-32-02-r6/label": {
+      "src": "c56aa698584b16c7",
+      "text": "Skill-Rune: Bolzenkisten wiegen"
+    }
+  }
+}

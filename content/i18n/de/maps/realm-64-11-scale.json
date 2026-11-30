@@ -1,0 +1,162 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-64-11-scale.json",
+  "entries": {
+    "name": {
+      "src": "c089745192bf2a5e",
+      "text": "Schuppenhof"
+    },
+    "regions/realm-64-11-scale-r0/name": {
+      "src": "e29efec658846eeb",
+      "text": "Schuppenhof-Lager"
+    },
+    "regions/realm-64-11-scale-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-64-11-scale-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-64-11-scale-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-64-11-scale-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-64-11-scale-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-64-11-scale-r6/name": {
+      "src": "0500b2a804f73649",
+      "text": "Scales Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-64-10-hive/label": {
+      "src": "4cbaf8bbf417d341",
+      "text": "Zurück zur Wabengalerie"
+    },
+    "entities/trigger-trial-64-11-01/label": {
+      "src": "44546dd86d298785",
+      "text": "Zwei Objekte, gleiche Zahlen"
+    },
+    "entities/trigger-trial-64-11-02/label": {
+      "src": "d1661e20b3f93d9a",
+      "text": "Die Waage wiegt Ochse gegen Zahl"
+    },
+    "entities/trigger-trial-64-11-03/label": {
+      "src": "c94f809548e040bd",
+      "text": "Eine Aktion nimmt ein zweites Objekt"
+    },
+    "entities/trigger-trial-64-11-04/label": {
+      "src": "3c1f93865a006633",
+      "text": "Gib den Sieger zurück"
+    },
+    "entities/trigger-trial-64-11-05/label": {
+      "src": "e7de7b41e45cad31",
+      "text": "Finde den Hof-Champion"
+    },
+    "entities/trigger-trial-64-11-06/label": {
+      "src": "977618463ed3496a",
+      "text": "Kipp Scales großen Balken (Boss)"
+    },
+    "entities/vault-dragon-scale/label": {
+      "src": "0500b2a804f73649",
+      "text": "Scales Logik-Tresor"
+    },
+    "entities/portal-to-realm-64-12-crest/label": {
+      "src": "935b5b3a560b7dae",
+      "text": "Portal zur Kammhalle"
+    },
+    "entities/chest-realm-64-11-scale-1/label": {
+      "src": "c7c959c518a1171d",
+      "text": "Schuppenhof-Truhe #1"
+    },
+    "entities/chest-realm-64-11-scale-2/label": {
+      "src": "c7c956c518a11204",
+      "text": "Schuppenhof-Truhe #2"
+    },
+    "entities/chest-realm-64-11-scale-3/label": {
+      "src": "c7c957c518a113b7",
+      "text": "Schuppenhof-Truhe #3"
+    },
+    "entities/chest-realm-64-11-scale-4/label": {
+      "src": "c7c954c518a10e9e",
+      "text": "Schuppenhof-Truhe #4"
+    },
+    "entities/chest-realm-64-11-scale-5/label": {
+      "src": "c7c955c518a11051",
+      "text": "Schuppenhof-Truhe #5"
+    },
+    "entities/chest-realm-64-11-scale-6/label": {
+      "src": "c7c952c518a10b38",
+      "text": "Schuppenhof-Truhe #6"
+    },
+    "entities/bonus-realm-64-11-scale/label": {
+      "src": "58b00b7cf1548a84",
+      "text": "Geheimrune: Scales Gleichheits-Rätsel"
+    },
+    "entities/egg-realm-64-11-scale-a/label": {
+      "src": "54bc5471c3a520cf",
+      "text": "Schwere Eisenstiefel"
+    },
+    "entities/egg-realm-64-11-scale-a/title": {
+      "src": "5e1d4f2e4b2da408",
+      "text": "Wassertempel-Bleistiefel"
+    },
+    "entities/egg-realm-64-11-scale-a/message": {
+      "src": "178e998be23f5a88",
+      "text": "Zwei klobige Eisenstiefel stehen neben der Waagschale. Ein Schild warnt: 'Super zum Unterwasser-Wandern. Furchtbar zum Stepptanzen.'"
+    },
+    "entities/egg-realm-64-11-scale-b/label": {
+      "src": "bbfd0b5bb1d61012",
+      "text": "Gezinkte Waage"
+    },
+    "entities/egg-realm-64-11-scale-b/title": {
+      "src": "dc09a21ec4e384b0",
+      "text": "Nulls geschummeltes Wiegen"
+    },
+    "entities/egg-realm-64-11-scale-b/message": {
+      "src": "187c493ab0458804",
+      "text": "Unter Lord Nulls Seite einer Mini-Waage klebt ein Bleigewicht mit Schild: '100 % faires Schurkengewicht. Nicht druntergucken!'"
+    },
+    "entities/rune-64-11-r1/label": {
+      "src": "f25bb553de9596cd",
+      "text": "Skill-Rune: Zwei Karren, eine Ladung"
+    },
+    "entities/rune-64-11-r2/label": {
+      "src": "5f281a55421ef910",
+      "text": "Skill-Rune: Der Seiltest vergleicht falsch"
+    },
+    "entities/rune-64-11-r3/label": {
+      "src": "ec56a5302e25c5ae",
+      "text": "Skill-Rune: Welche Laterne leuchtet heller"
+    },
+    "entities/rune-64-11-r4/label": {
+      "src": "6d245fbd87ee650d",
+      "text": "Skill-Rune: Gib die lautere Glocke zurück"
+    },
+    "entities/rune-64-11-r5/label": {
+      "src": "aa581e12e51b4530",
+      "text": "Skill-Rune: Finde den schwersten Stein"
+    },
+    "entities/rune-64-11-r6/label": {
+      "src": "e83521adc1f6211c",
+      "text": "Skill-Rune: Passen die Zahnräder zusammen?"
+    }
+  }
+}

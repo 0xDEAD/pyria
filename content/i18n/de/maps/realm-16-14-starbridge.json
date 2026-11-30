@@ -1,0 +1,166 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-14-starbridge.json",
+  "entries": {
+    "name": {
+      "src": "d62ef1491f7314f4",
+      "text": "Sternenlichtbrücke"
+    },
+    "regions/realm-16-14-starbridge-r0/name": {
+      "src": "7ad37bf1af67b821",
+      "text": "Sternenlichtbrücken-Lager"
+    },
+    "regions/realm-16-14-starbridge-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-14-starbridge-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-14-starbridge-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-14-starbridge-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-14-starbridge-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-14-starbridge-r6/name": {
+      "src": "198cdb3fef1bb3ef",
+      "text": "Comets Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-16-13-clouddock/label": {
+      "src": "d3e1276ca3b7d128",
+      "text": "Zurück zum Wolkenhafen"
+    },
+    "entities/trigger-trial-16-14-01/label": {
+      "src": "d4520fd89990027b",
+      "text": "Das Signal mit dem geheimen Leerzeichen"
+    },
+    "entities/trigger-trial-16-14-02/label": {
+      "src": "d2f59521b053b93f",
+      "text": "Das Brückentor klemmt!"
+    },
+    "entities/trigger-trial-16-14-03/label": {
+      "src": "dd1a874d883e617d",
+      "text": "Wort erkennen, egal ob groß oder klein"
+    },
+    "entities/trigger-trial-16-14-03b/label": {
+      "src": "f7f81c77aa2ef59f",
+      "text": "Brüll das Sternen-Tag"
+    },
+    "entities/trigger-trial-16-14-04/label": {
+      "src": "998db1dae4b4d0c4",
+      "text": "Hat der Sternencode die richtige Länge?"
+    },
+    "entities/trigger-trial-16-14-05/label": {
+      "src": "c6763cdcc6d69b21",
+      "text": "Signal putzen, dann Liste prüfen"
+    },
+    "entities/trigger-trial-16-14-06/label": {
+      "src": "967f11c99af86dd4",
+      "text": "Über die Sternenlichtbrücke (Comet-Boss)"
+    },
+    "entities/vault-dragon-comet/label": {
+      "src": "198cdb3fef1bb3ef",
+      "text": "Comets Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-15-bastion/label": {
+      "src": "45e98540bc15b7e9",
+      "text": "Portal zur Sturmbastion"
+    },
+    "entities/chest-realm-16-14-starbridge-1/label": {
+      "src": "e7536f045b1436eb",
+      "text": "Sternenlichtbrücke-Truhe #1"
+    },
+    "entities/chest-realm-16-14-starbridge-2/label": {
+      "src": "e75370045b14389e",
+      "text": "Sternenlichtbrücke-Truhe #2"
+    },
+    "entities/chest-realm-16-14-starbridge-3/label": {
+      "src": "e75371045b143a51",
+      "text": "Sternenlichtbrücke-Truhe #3"
+    },
+    "entities/chest-realm-16-14-starbridge-4/label": {
+      "src": "e75372045b143c04",
+      "text": "Sternenlichtbrücke-Truhe #4"
+    },
+    "entities/chest-realm-16-14-starbridge-5/label": {
+      "src": "e75373045b143db7",
+      "text": "Sternenlichtbrücke-Truhe #5"
+    },
+    "entities/chest-realm-16-14-starbridge-6/label": {
+      "src": "e75374045b143f6a",
+      "text": "Sternenlichtbrücke-Truhe #6"
+    },
+    "entities/bonus-realm-16-14-starbridge/label": {
+      "src": "c0ef804b93961df5",
+      "text": "Geheimrune: Comets Leerzeichen-Rätsel"
+    },
+    "entities/egg-realm-16-14-starbridge-a/label": {
+      "src": "9003c565ef317ed7",
+      "text": "Winziger Besen am Tor"
+    },
+    "entities/egg-realm-16-14-starbridge-a/title": {
+      "src": "4710556b1b5dd48d",
+      "text": "Der Leerzeichen-Feger"
+    },
+    "entities/egg-realm-16-14-starbridge-a/message": {
+      "src": "b53959f9981b986a",
+      "text": "Ein Mini-Besen lehnt am Sternenpfosten mit einem Zettel: 'Zum Wegfegen fieser extra Leerzeichen an beiden Enden von Passwörtern!'"
+    },
+    "entities/egg-realm-16-14-starbridge-b/label": {
+      "src": "3414203f2aebb9cc",
+      "text": "Sternbild-Teleskop"
+    },
+    "entities/egg-realm-16-14-starbridge-b/title": {
+      "src": "3fe105c920c0bc62",
+      "text": "Der Große Quietscheenten-Stern"
+    },
+    "entities/egg-realm-16-14-starbridge-b/message": {
+      "src": "d0627d5cd8f83269",
+      "text": "Durch die Messinglinse siehst du sieben helle Sterne, die verdächtig genau so aussehen wie Pip beim Beerenmampfen!"
+    },
+    "entities/rune-16-14-r1/label": {
+      "src": "9ca1357decdaef69",
+      "text": "Skill-Rune: Das Laternenwort"
+    },
+    "entities/rune-16-14-r2/label": {
+      "src": "ef01119869b5b0ed",
+      "text": "Skill-Rune: Das Seiltor klemmt"
+    },
+    "entities/rune-16-14-r3/label": {
+      "src": "d83d5f25abeead8c",
+      "text": "Skill-Rune: Schnee in jeder Schreibweise"
+    },
+    "entities/rune-16-14-r4/label": {
+      "src": "a66e1281d04e1adf",
+      "text": "Skill-Rune: Stegschild anschalten"
+    },
+    "entities/rune-16-14-r5/label": {
+      "src": "d47e36e758717ab1",
+      "text": "Skill-Rune: Seil-Schild abmessen"
+    },
+    "entities/rune-16-14-r6/label": {
+      "src": "d2b60f2578f89bd6",
+      "text": "Skill-Rune: Leuchtfeuer-Farbe prüfen"
+    }
+  }
+}

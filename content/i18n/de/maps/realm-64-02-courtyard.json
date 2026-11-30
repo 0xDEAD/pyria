@@ -1,0 +1,162 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-64-02-courtyard.json",
+  "entries": {
+    "name": {
+      "src": "368587ed5c687ce1",
+      "text": "Steinlichthof"
+    },
+    "regions/realm-64-02-courtyard-r0/name": {
+      "src": "4a43e3b409aab7ae",
+      "text": "Steinlichthof-Lager"
+    },
+    "regions/realm-64-02-courtyard-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-64-02-courtyard-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-64-02-courtyard-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-64-02-courtyard-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-64-02-courtyard-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-64-02-courtyard-r6/name": {
+      "src": "4dd12fb1261888c7",
+      "text": "Vertex' Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-64-13-signal/label": {
+      "src": "d18351d24c0e2e84",
+      "text": "Zurück zum Signaltor"
+    },
+    "entities/trigger-trial-64-02-01/label": {
+      "src": "ddc3f0b033440ba2",
+      "text": "Eltern- und Kind-Klassen"
+    },
+    "entities/trigger-trial-64-02-02/label": {
+      "src": "1b1d514acdd96dae",
+      "text": "IceDragon kann nicht brüllen"
+    },
+    "entities/trigger-trial-64-02-03/label": {
+      "src": "a9dc4f1573470e42",
+      "text": "Eine Eltern-Aktion ersetzen"
+    },
+    "entities/trigger-trial-64-02-03b/label": {
+      "src": "6d0dd0c429765d08",
+      "text": "Eigenes Tempo für die Kind-Klasse"
+    },
+    "entities/trigger-trial-64-02-05/label": {
+      "src": "4ea5ac567f4c4b9e",
+      "text": "Verschiedene Dinge in einer Schleife"
+    },
+    "entities/trigger-trial-64-02-06/label": {
+      "src": "ccf74539ef1d81b1",
+      "text": "Öffne den Steinlichthof (Boss)"
+    },
+    "entities/vault-dragon-vertex/label": {
+      "src": "4dd12fb1261888c7",
+      "text": "Vertex' Logik-Tresor"
+    },
+    "entities/portal-to-realm-64-14-keystone/label": {
+      "src": "275f31d3829a87b4",
+      "text": "Portal zum Schlusssteinbogen"
+    },
+    "entities/chest-realm-64-02-courtyard-1/label": {
+      "src": "2499b046b425a170",
+      "text": "Steinlichthof-Truhe #1"
+    },
+    "entities/chest-realm-64-02-courtyard-2/label": {
+      "src": "2499b346b425a689",
+      "text": "Steinlichthof-Truhe #2"
+    },
+    "entities/chest-realm-64-02-courtyard-3/label": {
+      "src": "2499b246b425a4d6",
+      "text": "Steinlichthof-Truhe #3"
+    },
+    "entities/chest-realm-64-02-courtyard-4/label": {
+      "src": "2499b546b425a9ef",
+      "text": "Steinlichthof-Truhe #4"
+    },
+    "entities/chest-realm-64-02-courtyard-5/label": {
+      "src": "2499b446b425a83c",
+      "text": "Steinlichthof-Truhe #5"
+    },
+    "entities/chest-realm-64-02-courtyard-6/label": {
+      "src": "2499b746b425ad55",
+      "text": "Steinlichthof-Truhe #6"
+    },
+    "entities/bonus-realm-64-02-courtyard/label": {
+      "src": "8c2419f578b3f1d7",
+      "text": "Geheimrune: Vertex' Erbe-Rätsel"
+    },
+    "entities/egg-realm-64-02-courtyard-a/label": {
+      "src": "17140daa9767bc19",
+      "text": "Sternenbrunnen-Plakette"
+    },
+    "entities/egg-realm-64-02-courtyard-a/title": {
+      "src": "ca76056069e0af10",
+      "text": "L Is Real 2401"
+    },
+    "entities/egg-realm-64-02-courtyard-a/message": {
+      "src": "1bf2922d8800773d",
+      "text": "Winzige, verschwommene Buchstaben sind in den Brunnensockel geritzt. Pip kneift die Augen zusammen: 'Moment mal... steht da etwa `Pip Is Real 2401`?'"
+    },
+    "entities/egg-realm-64-02-courtyard-b/label": {
+      "src": "578dec2ca7a64d19",
+      "text": "Steinerne Wasserspeier-Nase"
+    },
+    "entities/egg-realm-64-02-courtyard-b/title": {
+      "src": "68c2549a89951484",
+      "text": "Familienähnlichkeit"
+    },
+    "entities/egg-realm-64-02-courtyard-b/message": {
+      "src": "34522f5c621dd791",
+      "text": "Lord Null hat einer Babydrachen-Statue einen Pappschnurrbart angeklebt und dazu notiert: 'Siehste? Erbt jetzt garantiert nicht mehr von `Dragon`!'"
+    },
+    "entities/rune-64-02-r1/label": {
+      "src": "a4a7c5006dc58d8c",
+      "text": "Skill-Rune: Held kann nicht springen"
+    },
+    "entities/rune-64-02-r2/label": {
+      "src": "efa02566b76ff903",
+      "text": "Skill-Rune: Dreifachlicht-Rubin"
+    },
+    "entities/rune-64-02-r3/label": {
+      "src": "19a3fe872316373a",
+      "text": "Skill-Rune: Rauch oder Feuer"
+    },
+    "entities/rune-64-02-r6/label": {
+      "src": "1ec9fe0322c0c45a",
+      "text": "Skill-Rune: Bolzen- und Spulen-Schub"
+    },
+    "entities/rune-64-02-r7/label": {
+      "src": "c47ccc85082b95f7",
+      "text": "Skill-Rune: Das Kind ohne Extras"
+    },
+    "entities/rune-64-02-r8/label": {
+      "src": "0221355ffcb4e5c9",
+      "text": "Skill-Rune: Eine Schleife, zwei Requisiten"
+    }
+  }
+}

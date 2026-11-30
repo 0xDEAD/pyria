@@ -1,0 +1,174 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-08-citadel.json",
+  "entries": {
+    "name": {
+      "src": "376256d77056821a",
+      "text": "Nulls Pixel-Zitadelle"
+    },
+    "regions/realm-08-citadel-r0/name": {
+      "src": "c10036ad5a60c677",
+      "text": "Lager: Nulls Pixel-Zitadelle"
+    },
+    "regions/realm-08-citadel-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-08-citadel-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-08-citadel-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-08-citadel-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-08-citadel-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-08-citadel-r6/name": {
+      "src": "2618a4fc8a1f74df",
+      "text": "Novas Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-07-keep/label": {
+      "src": "b6be30ffc187d50a",
+      "text": "Zurück zur Obsidianfeste"
+    },
+    "entities/trigger-trial-08-01/label": {
+      "src": "84c34b96ce19183f",
+      "text": "Rate den Bit-Scanner!"
+    },
+    "entities/trigger-trial-08-01b/label": {
+      "src": "16a3d10a03144dd1",
+      "text": "Bits anknipsen (if / else in Schleife)"
+    },
+    "entities/trigger-trial-08-02/label": {
+      "src": "6cf8379a4ec4664e",
+      "text": "Knack die Einrückungs-Falle!"
+    },
+    "entities/trigger-trial-08-02b/label": {
+      "src": "6e95bd478d44a8b4",
+      "text": "Bau Novas Sternen-Passwort"
+    },
+    "entities/trigger-trial-08-03/label": {
+      "src": "6dd902cae2cecd39",
+      "text": "Pixelfarben sortieren (elif in Schleife)"
+    },
+    "entities/trigger-trial-08-04/label": {
+      "src": "c26e5dcbdb9e7bf4",
+      "text": "Doppelschlüssel-Schloss (and)"
+    },
+    "entities/trigger-trial-08-04b/label": {
+      "src": "30610f7b9ee1fbd8",
+      "text": "Zähl die Stern-Buchstaben (or)"
+    },
+    "entities/trigger-trial-08-05/label": {
+      "src": "ad67c7b6bba02c70",
+      "text": "Lade die Sternenlicht-Leiter"
+    },
+    "entities/trigger-trial-08-06/label": {
+      "src": "5b957e7913ae4404",
+      "text": "Sprenge die 8-Bit-Barriere (Ära-1-Boss)"
+    },
+    "entities/vault-dragon-nova/label": {
+      "src": "2618a4fc8a1f74df",
+      "text": "Novas Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-01-shallows/label": {
+      "src": "038756e045b711ba",
+      "text": "Portal zur Korallenbucht"
+    },
+    "entities/chest-realm-08-citadel-1/label": {
+      "src": "100c6455414caa41",
+      "text": "Pixel-Zitadelle: Truhe #1"
+    },
+    "entities/chest-realm-08-citadel-2/label": {
+      "src": "100c6155414ca528",
+      "text": "Pixel-Zitadelle: Truhe #2"
+    },
+    "entities/chest-realm-08-citadel-3/label": {
+      "src": "100c6255414ca6db",
+      "text": "Pixel-Zitadelle: Truhe #3"
+    },
+    "entities/chest-realm-08-citadel-4/label": {
+      "src": "100c6755414caf5a",
+      "text": "Pixel-Zitadelle: Truhe #4"
+    },
+    "entities/chest-realm-08-citadel-5/label": {
+      "src": "100c6855414cb10d",
+      "text": "Pixel-Zitadelle: Truhe #5"
+    },
+    "entities/chest-realm-08-citadel-6/label": {
+      "src": "100c6555414cabf4",
+      "text": "Pixel-Zitadelle: Truhe #6"
+    },
+    "entities/bonus-realm-08-citadel/label": {
+      "src": "8d3d6f087c4dd284",
+      "text": "Geheimrune: Novas Sternen-Faktor"
+    },
+    "entities/egg-realm-08-citadel-a/label": {
+      "src": "f0395d02d00c9cd0",
+      "text": "Königliches Klemmbrett"
+    },
+    "entities/egg-realm-08-citadel-a/title": {
+      "src": "7fec1838c5341dea",
+      "text": "Lord Nulls Endboss-Checkliste"
+    },
+    "entities/egg-realm-08-citadel-a/message": {
+      "src": "5117bdf9b98e3b90",
+      "text": "1. Dramatischer Pixel-Umhang? Check. 2. Unknackbare 8-Bit-Barriere? Check. 3. Ersatz-Ruderboot zu den 16-Bit-Inseln für alle Fälle? Doppel-Check!"
+    },
+    "entities/egg-realm-08-citadel-b/label": {
+      "src": "b63bdee988689889",
+      "text": "Retro-Arcade-Automat"
+    },
+    "entities/egg-realm-08-citadel-b/title": {
+      "src": "b9d29e1f61f9db6e",
+      "text": "Highscore-Liste von 1985"
+    },
+    "entities/egg-realm-08-citadel-b/message": {
+      "src": "c025a5a730a176ac",
+      "text": "Ein alter 8-Bit-Automat blinkt in der Ecke: '1. ADA 999.900. 2. PIP 888.800. 3. NUL 000.000 (hat in Level 1 einen Doppelpunkt vergessen).'"
+    },
+    "entities/rune-08-r1/label": {
+      "src": "1c3320f886baaf17",
+      "text": "Skill-Rune: Sterne oder Nachthimmel"
+    },
+    "entities/rune-08-r2/label": {
+      "src": "bf8b540925ff0f1a",
+      "text": "Skill-Rune: Der Dunkel-Bit-Zähler"
+    },
+    "entities/rune-08-r3/label": {
+      "src": "41c73e29f2a6127e",
+      "text": "Skill-Rune: Novas Doppel-Echo"
+    },
+    "entities/rune-08-r4/label": {
+      "src": "e82b79473ad38e8d",
+      "text": "Skill-Rune: Das Sternenbrücken-Schloss"
+    },
+    "entities/rune-08-r5/label": {
+      "src": "9a34fd8a3ce58018",
+      "text": "Skill-Rune: Zähl die Mond-Buchstaben"
+    },
+    "entities/rune-08-r6/label": {
+      "src": "5f207289df244634",
+      "text": "Skill-Rune: Lade den Kristallpfad"
+    }
+  }
+}

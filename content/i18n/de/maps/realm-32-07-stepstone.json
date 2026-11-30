@@ -1,0 +1,170 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-32-07-stepstone.json",
+  "entries": {
+    "name": {
+      "src": "0272213312823caf",
+      "text": "Stufengrat"
+    },
+    "regions/realm-32-07-stepstone-r0/name": {
+      "src": "59735d94c903a55c",
+      "text": "Stufengrat-Lager"
+    },
+    "regions/realm-32-07-stepstone-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-32-07-stepstone-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-32-07-stepstone-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-32-07-stepstone-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-32-07-stepstone-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-32-07-stepstone-r6/name": {
+      "src": "4d23615bce2c4b05",
+      "text": "Tallys Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-32-01-highlands/label": {
+      "src": "af21dd6e941cd0b5",
+      "text": "Portal zurück zum Blockstein-Hochland"
+    },
+    "entities/trigger-trial-32-07-01/label": {
+      "src": "8e1486f866046bd6",
+      "text": "Liste mit Positionsnummern ablaufen"
+    },
+    "entities/trigger-trial-32-07-02/label": {
+      "src": "f0463dfa25ebb7e3",
+      "text": "Der Stufenzähler druckt Paare"
+    },
+    "entities/trigger-trial-32-01-03b/label": {
+      "src": "becf04f2eace40ba",
+      "text": "Position und Höhe mit enumerate()"
+    },
+    "entities/trigger-trial-32-07-03/label": {
+      "src": "67207218157f4238",
+      "text": "Jede Stufe am Grat nummerieren"
+    },
+    "entities/trigger-trial-32-07-03b/label": {
+      "src": "d4ea28a83bfaad67",
+      "text": "Ab 1 loszählen"
+    },
+    "entities/trigger-trial-32-01-04/label": {
+      "src": "72b1dce5e4eb13d3",
+      "text": "Höchste Terrasse mit enumerate() finden"
+    },
+    "entities/trigger-trial-32-07-04/label": {
+      "src": "1845811f0fdb7fff",
+      "text": "Welche Stufe ist locker?"
+    },
+    "entities/trigger-trial-32-07-05/label": {
+      "src": "d9218cb9292f2272",
+      "text": "Erklimme Tallys Stufengrat (Boss)"
+    },
+    "entities/vault-dragon-tally/label": {
+      "src": "4d23615bce2c4b05",
+      "text": "Tallys Logik-Tresor"
+    },
+    "entities/portal-to-realm-32-02-foundry/label": {
+      "src": "708946977684d15a",
+      "text": "Portal zur Himmels-Schmiede"
+    },
+    "entities/chest-realm-32-07-stepstone-1/label": {
+      "src": "92eb1760c50b3e8e",
+      "text": "Stufengrat-Truhe #1"
+    },
+    "entities/chest-realm-32-07-stepstone-2/label": {
+      "src": "92eb1660c50b3cdb",
+      "text": "Stufengrat-Truhe #2"
+    },
+    "entities/chest-realm-32-07-stepstone-3/label": {
+      "src": "92eb1560c50b3b28",
+      "text": "Stufengrat-Truhe #3"
+    },
+    "entities/chest-realm-32-07-stepstone-4/label": {
+      "src": "92eb1c60c50b470d",
+      "text": "Stufengrat-Truhe #4"
+    },
+    "entities/chest-realm-32-07-stepstone-5/label": {
+      "src": "92eb1b60c50b455a",
+      "text": "Stufengrat-Truhe #5"
+    },
+    "entities/chest-realm-32-07-stepstone-6/label": {
+      "src": "92eb1a60c50b43a7",
+      "text": "Stufengrat-Truhe #6"
+    },
+    "entities/bonus-realm-32-07-stepstone/label": {
+      "src": "35574d02945dc070",
+      "text": "Geheimrune: Tallys Positionsrätsel"
+    },
+    "entities/egg-realm-32-07-stepstone-a/label": {
+      "src": "767c074eced5e6bc",
+      "text": "Kreide-Stufe Null"
+    },
+    "entities/egg-realm-32-07-stepstone-a/title": {
+      "src": "4445d15b37b9316b",
+      "text": "Stufe 0 war hier!"
+    },
+    "entities/egg-realm-32-07-stepstone-a/message": {
+      "src": "c6b209a096d9d3da",
+      "text": "Jemand hat eine riesige '0' auf die allererste Stufe gemalt. Lord Null hat sie durchgestrichen, '1' drübergepinselt und ist prompt über seinen eigenen Umhang gestolpert!"
+    },
+    "entities/egg-realm-32-07-stepstone-b/label": {
+      "src": "66f8425e78de1462",
+      "text": "Tickende Messinguhr"
+    },
+    "entities/egg-realm-32-07-stepstone-b/title": {
+      "src": "3ccd7219662dc6ac",
+      "text": "Tallys Schrittzähler-Uhr"
+    },
+    "entities/egg-realm-32-07-stepstone-b/message": {
+      "src": "7a8eb40b9a614c01",
+      "text": "Ein Messing-Schrittzähler tickt laut auf dem Fels: '9.999 Stufen heute erklommen!' Pip flattert auf der Stelle, damit endlich die 10.000 knackt."
+    },
+    "entities/rune-32-01-r4/label": {
+      "src": "337a49fa8979ef21",
+      "text": "Skill-Rune: Wegsteine nummerieren"
+    },
+    "entities/rune-32-01-r5/label": {
+      "src": "e02655c3093fc3e9",
+      "text": "Skill-Rune: Das tiefste Podest finden"
+    },
+    "entities/rune-32-07-r1/label": {
+      "src": "3542b4af3d6a26fc",
+      "text": "Skill-Rune: Tallys Werkzeug zählen"
+    },
+    "entities/rune-32-07-r2/label": {
+      "src": "16d91d4756abb109",
+      "text": "Skill-Rune: Der Kistenzähler druckt Paare"
+    },
+    "entities/rune-32-07-r3/label": {
+      "src": "1992ec26185f273b",
+      "text": "Skill-Rune: Tallys Jobs nummerieren"
+    },
+    "entities/rune-32-07-r4/label": {
+      "src": "a065dfd2bff23ce4",
+      "text": "Skill-Rune: Finde die angeknackste Planke"
+    }
+  }
+}

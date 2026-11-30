@@ -1,0 +1,170 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-16-07-foundry.json",
+  "entries": {
+    "name": {
+      "src": "7c87d21027fbb58e",
+      "text": "Dampfschmiede"
+    },
+    "regions/realm-16-07-foundry-r0/name": {
+      "src": "96b94cc8106029db",
+      "text": "Dampfschmiede-Lager"
+    },
+    "regions/realm-16-07-foundry-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-16-07-foundry-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-16-07-foundry-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-16-07-foundry-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-16-07-foundry-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-16-07-foundry-r6/name": {
+      "src": "5ceeb53d21935c38",
+      "text": "Pistons Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-16-06-pendulum/label": {
+      "src": "a7c37f8cd1d8267a",
+      "text": "Zurück zu den Pendelhallen"
+    },
+    "entities/trigger-trial-16-07-01/label": {
+      "src": "25f849630c1cff66",
+      "text": "Deine erste eigene Funktion (def)!"
+    },
+    "entities/trigger-trial-16-07-02/label": {
+      "src": "f7411e55b4ea2f68",
+      "text": "Flick die Dampf-Funktion!"
+    },
+    "entities/trigger-trial-16-07-03/label": {
+      "src": "00b534c4ee3ea0a2",
+      "text": "Bau einen Ruf-Zauber"
+    },
+    "entities/trigger-trial-16-07-04/label": {
+      "src": "79cd55183283ea44",
+      "text": "Eine Eingabe in die Funktion geben"
+    },
+    "entities/trigger-trial-16-07-04b/label": {
+      "src": "8815747a4edbe821",
+      "text": "Grüß jeden Drachen (Eingabe-Übung)"
+    },
+    "entities/trigger-trial-16-07-05/label": {
+      "src": "af975efab2b324cc",
+      "text": "Einen Wert zurückgeben!"
+    },
+    "entities/trigger-trial-16-07-05b/label": {
+      "src": "f18c572a2a5b8678",
+      "text": "Brenner & Hitze malnehmen (2 Eingaben)"
+    },
+    "entities/trigger-trial-16-07-06/label": {
+      "src": "4dece4339e59c6a2",
+      "text": "Öffne Pistons Druckventil (Boss)"
+    },
+    "entities/vault-dragon-piston/label": {
+      "src": "5ceeb53d21935c38",
+      "text": "Pistons Logik-Tresor"
+    },
+    "entities/portal-to-realm-16-08-chronometer/label": {
+      "src": "957004daa8fbc4c6",
+      "text": "Portal zum Großen Chronometer"
+    },
+    "entities/chest-realm-16-07-foundry-1/label": {
+      "src": "d4446598b3c6018d",
+      "text": "Dampfschmiede-Truhe #1"
+    },
+    "entities/chest-realm-16-07-foundry-2/label": {
+      "src": "d4446298b3c5fc74",
+      "text": "Dampfschmiede-Truhe #2"
+    },
+    "entities/chest-realm-16-07-foundry-3/label": {
+      "src": "d4446398b3c5fe27",
+      "text": "Dampfschmiede-Truhe #3"
+    },
+    "entities/chest-realm-16-07-foundry-4/label": {
+      "src": "d4446098b3c5f90e",
+      "text": "Dampfschmiede-Truhe #4"
+    },
+    "entities/chest-realm-16-07-foundry-5/label": {
+      "src": "d4446198b3c5fac1",
+      "text": "Dampfschmiede-Truhe #5"
+    },
+    "entities/chest-realm-16-07-foundry-6/label": {
+      "src": "d4445e98b3c5f5a8",
+      "text": "Dampfschmiede-Truhe #6"
+    },
+    "entities/bonus-realm-16-07-foundry/label": {
+      "src": "bb5217571aaa8f5d",
+      "text": "Geheimrune: Pistons Return-Rätsel!"
+    },
+    "entities/egg-realm-16-07-foundry-a/label": {
+      "src": "a7b3fe9b592093a7",
+      "text": "Pfeifender Teekessel"
+    },
+    "entities/egg-realm-16-07-foundry-a/title": {
+      "src": "132303de1f663ffe",
+      "text": "Brams Dampf-Kakaomaschine"
+    },
+    "entities/egg-realm-16-07-foundry-a/message": {
+      "src": "acc08ed3b13e2955",
+      "text": "Ein riesiger Schmiedekessel führt direkt in eine winzige Tasse mit dem Etikett: 'def make_cocoa(marshmallows): return marshmallows * 10'."
+    },
+    "entities/egg-realm-16-07-foundry-b/label": {
+      "src": "3cdcab7afd9cedd1",
+      "text": "Angekokelter Klebezettel"
+    },
+    "entities/egg-realm-16-07-foundry-b/title": {
+      "src": "c2a8ce049d5163ae",
+      "text": "Lord Nulls angesengte Augenbraue"
+    },
+    "entities/egg-realm-16-07-foundry-b/message": {
+      "src": "3d402001b25ac508",
+      "text": "Auf einem leicht getoasteten Zettel steht: 'Hinweis an alle Schergen: Erst gucken, wohin das Dampfventil zeigt, dann am roten Hebel ziehen!'"
+    },
+    "entities/rune-16-07-r1/label": {
+      "src": "fe2bb855d761ccac",
+      "text": "Skill-Rune: Die stumme Glocke"
+    },
+    "entities/rune-16-07-r2/label": {
+      "src": "dc16056635fe63e2",
+      "text": "Skill-Rune: Dreimal Dampf ablassen"
+    },
+    "entities/rune-16-07-r3/label": {
+      "src": "1eeda81a515ea76d",
+      "text": "Skill-Rune: Stoß mit Extra-Power"
+    },
+    "entities/rune-16-07-r4/label": {
+      "src": "bd97481898dea455",
+      "text": "Skill-Rune: Ruf die Arbeiter rein"
+    },
+    "entities/rune-16-07-r5/label": {
+      "src": "e71c00e14efda1eb",
+      "text": "Skill-Rune: Dreifache Ofenhitze"
+    },
+    "entities/rune-16-07-r6/label": {
+      "src": "bdfef32b1183198c",
+      "text": "Skill-Rune: Mal richtig Dampf ablassen"
+    }
+  }
+}

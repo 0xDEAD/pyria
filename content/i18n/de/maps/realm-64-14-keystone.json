@@ -1,0 +1,162 @@
+{
+  "locale": "de",
+  "source": "content/maps/realm-64-14-keystone.json",
+  "entries": {
+    "name": {
+      "src": "e7b23e43dee5ae37",
+      "text": "Schlusssteinbogen"
+    },
+    "regions/realm-64-14-keystone-r0/name": {
+      "src": "212dad50c6226744",
+      "text": "Schlusssteinbogen-Lager"
+    },
+    "regions/realm-64-14-keystone-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Erster Übergang"
+    },
+    "regions/realm-64-14-keystone-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Äußeres Heiligtum"
+    },
+    "regions/realm-64-14-keystone-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Zentrale Terrasse"
+    },
+    "regions/realm-64-14-keystone-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Oberer Aufgang"
+    },
+    "regions/realm-64-14-keystone-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Innere Bastion"
+    },
+    "regions/realm-64-14-keystone-r6/name": {
+      "src": "4788487300e09781",
+      "text": "Keystones Logik-Tresor"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Älteste Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram der Tüftler"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Brams Werkstatt"
+    },
+    "entities/portal-back-realm-64-02-courtyard/label": {
+      "src": "28a5ebf56a9d8799",
+      "text": "Zurück zum Steinlichthof"
+    },
+    "entities/trigger-trial-64-14-01/label": {
+      "src": "ad51b33479cc844e",
+      "text": "Erst die Eltern-Klasse einrichten"
+    },
+    "entities/trigger-trial-64-14-02/label": {
+      "src": "b2f08937a52d90d8",
+      "text": "Der Stein hat sein Gewicht verloren"
+    },
+    "entities/trigger-trial-64-02-04/label": {
+      "src": "0fc3feaa004844d0",
+      "text": "Eltern-Start mit super().__init__()"
+    },
+    "entities/trigger-trial-64-02-04b/label": {
+      "src": "1b3716e1e111dcad",
+      "text": "Standard-Tiefe mit super()"
+    },
+    "entities/trigger-trial-64-14-03/label": {
+      "src": "3761524e1a82e9d2",
+      "text": "Beschreib einen Steinbogen"
+    },
+    "entities/trigger-trial-64-14-04/label": {
+      "src": "d0fd57873feb2a5f",
+      "text": "Versiegel Keystones großen Bogen (Boss)"
+    },
+    "entities/vault-dragon-keystone/label": {
+      "src": "4788487300e09781",
+      "text": "Keystones Logik-Tresor"
+    },
+    "entities/portal-to-realm-64-04-sanctum/label": {
+      "src": "c163410214a5cbe6",
+      "text": "Portal zu Nulls 64-Bit-Sanktum"
+    },
+    "entities/chest-realm-64-14-keystone-1/label": {
+      "src": "66453a83e10cf576",
+      "text": "Schlusssteinbogen-Truhe #1"
+    },
+    "entities/chest-realm-64-14-keystone-2/label": {
+      "src": "66453983e10cf3c3",
+      "text": "Schlusssteinbogen-Truhe #2"
+    },
+    "entities/chest-realm-64-14-keystone-3/label": {
+      "src": "66453883e10cf210",
+      "text": "Schlusssteinbogen-Truhe #3"
+    },
+    "entities/chest-realm-64-14-keystone-4/label": {
+      "src": "66453f83e10cfdf5",
+      "text": "Schlusssteinbogen-Truhe #4"
+    },
+    "entities/chest-realm-64-14-keystone-5/label": {
+      "src": "66453e83e10cfc42",
+      "text": "Schlusssteinbogen-Truhe #5"
+    },
+    "entities/chest-realm-64-14-keystone-6/label": {
+      "src": "66453d83e10cfa8f",
+      "text": "Schlusssteinbogen-Truhe #6"
+    },
+    "entities/bonus-realm-64-14-keystone/label": {
+      "src": "3685229d21d5aadd",
+      "text": "Geheimrune: Keystones Eltern-Rätsel"
+    },
+    "entities/egg-realm-64-14-keystone-a/label": {
+      "src": "b173fc0eda04143a",
+      "text": "Dreizack-Controller-Statue"
+    },
+    "entities/egg-realm-64-14-keystone-a/title": {
+      "src": "94795bf088f60775",
+      "text": "Wie viele Hände braucht man?"
+    },
+    "entities/egg-realm-64-14-keystone-a/message": {
+      "src": "d1164639edcedc65",
+      "text": "Ein uraltes Stein-Gamepad hat drei Griffe an der Unterseite. Pip kratzt sich am Kopf: 'Sind 64-Bit-Helden etwa drei Arme gewachsen?'"
+    },
+    "entities/egg-realm-64-14-keystone-b/label": {
+      "src": "7c0158308ad7b774",
+      "text": "Wackeliger Schaumstoff-Ziegel"
+    },
+    "entities/egg-realm-64-14-keystone-b/title": {
+      "src": "797f192fbe9ec6ad",
+      "text": "Nulls falscher Schlussstein"
+    },
+    "entities/egg-realm-64-14-keystone-b/message": {
+      "src": "29a95cfc5f43dd0b",
+      "text": "Hinter dem Bogen klemmt ein angemalter Schaumstoff-Schwamm mit Schild: 'Austauschen, wenn Keystone pennt. Merkt eh keiner, wenn die Brücke federt!'"
+    },
+    "entities/rune-64-14-r1/label": {
+      "src": "90802f1f4cb42c17",
+      "text": "Skill-Rune: Eine Kachel mit Glasur"
+    },
+    "entities/rune-64-14-r2/label": {
+      "src": "213fd4fcf9682d7b",
+      "text": "Skill-Rune: Die Eisentür hat keine Höhe"
+    },
+    "entities/rune-64-14-r3/label": {
+      "src": "724efd2f17156113",
+      "text": "Skill-Rune: Eine Lampe mit Schirm"
+    },
+    "entities/rune-64-14-r4/label": {
+      "src": "65632ac848fa12bf",
+      "text": "Skill-Rune: Beschrifte das Bandfass"
+    },
+    "entities/rune-64-02-r4/label": {
+      "src": "c2ac7f2246d086ba",
+      "text": "Skill-Rune: Held auf der Mauer"
+    },
+    "entities/rune-64-02-r5/label": {
+      "src": "bf62e4f266c18d73",
+      "text": "Skill-Rune: Edelstein mit Preisschild"
+    }
+  }
+}
