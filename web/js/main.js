@@ -63,6 +63,7 @@ import {
   applyDomTranslations,
   getLocale,
   initI18n,
+  populateLocaleSelect,
   readBrowserLocaleSources,
   resolveLocale,
   storeLocale,
@@ -1806,6 +1807,90 @@ async function fetchLocalizedConfig() {
   return localizeConfig(await fetchConfig(), getLocale());
 }
 
+function renderLocalizedRichText() {
+  const blurb = $('#title-blurb');
+  if (blurb) {
+    blurb.innerHTML = t('ui.title.blurb', { pip: '<strong>Pip</strong>' });
+  }
+  const pipIntro = $('#charcreate-pip-intro');
+  if (pipIntro) {
+    pipIntro.innerHTML = t('ui.charcreate.pipIntro', {
+      run: `<strong>${escapeHtml(t('ui.charcreate-output.run-python'))}</strong>`,
+      confirm: '<code>confirm_hero()</code>',
+    });
+  }
+}
+
+function syncLocalePickers() {
+  populateLocaleSelect($('#title-lang-select'), $('#title-lang-bar'));
+  populateLocaleSelect($('#charcreate-lang-select'));
+}
+
+async function reloadLocalizedContent() {
+  const config = await fetchLocalizedConfig();
+  const eraOrder = config?.game?.eraOrder || ['era-01-8bit', 'era-02-16bit', 'era-03-32bit', 'era-04-64bit'];
+  const loadedEras = await Promise.all(
+    eraOrder.map((eid) => fetchEra(eid).catch(() => null))
+  );
+  state.eras = new Map();
+  for (const e of loadedEras) {
+    if (e && e.id) state.eras.set(e.id, e);
+  }
+  state.mapsCache.clear();
+  if (config?.game) {
+    state.gameConfig = config.game;
+    if (config.heroPreferences) {
+      state.gameConfig.heroPreferences = config.heroPreferences;
+    }
+  }
+  if (config?.catalog) state.catalog = config.catalog;
+  const activeEraId = state.activeSave?.eraId || state.era?.id || 'era-01-8bit';
+  state.era = state.eras.get(activeEraId) || [...state.eras.values()][0] || null;
+  if (state.activeRealm) {
+    const refreshed = getRealm(state.activeRealm.id);
+    if (refreshed) state.activeRealm = refreshed;
+  }
+}
+
+async function switchLocale(nextLocale, { persist = true } = {}) {
+  const target = await initI18n(nextLocale);
+  storeLocale(target);
+  applyDomTranslations(document);
+  renderLocalizedRichText();
+  syncLocalePickers();
+  syncMusicButtons();
+
+  await reloadLocalizedContent();
+
+  renderAccountIdentityBar();
+  renderAdminRealmJump();
+  buildFamiliarityPicker();
+  buildVisualHeroPickers();
+  buildCharCreateSpellbook();
+
+  if (state.activeSave) {
+    if (persist) {
+      state.activeSave.preferences = {
+        ...(state.activeSave.preferences || {}),
+        locale: target,
+      };
+      persistSave().catch(() => {});
+    }
+    document.title = t('doc.title.hero', { hero: state.activeSave.heroName || t('hero.defaultName') });
+    if ($('#screen-game')?.classList.contains('active') && state.activeRealm) {
+      const pos = state.world?.getHeroTilePosition?.() || null;
+      await loadRealm(state.activeRealm.id, pos);
+    }
+  } else {
+    document.title = $('#screen-charcreate')?.classList.contains('active')
+      ? t('doc.title.forge')
+      : t('doc.title.game');
+    if ($('#screen-title')?.classList.contains('active')) {
+      await refreshSavesList();
+    }
+  }
+}
+
 // ==================== OVERWORLD ENTRY & REALM LOADING ====================
 async function refreshLiveContent() {
   const eraId = state.activeSave?.eraId || state.era?.id || 'era-01-8bit';
@@ -1967,6 +2052,10 @@ async function enterOverworld(save) {
     state.titleAnimTimer = null;
   }
   state.activeSave = save;
+  const savedLocale = save?.preferences?.locale;
+  if (savedLocale && !readBrowserLocaleSources().query && savedLocale !== getLocale()) {
+    await switchLocale(savedLocale, { persist: false });
+  }
   showScreen('screen-game');
   state.world.setPaused(false);
 
@@ -2693,11 +2782,21 @@ function openGameMenu() {
       await persistSave();
       await upgradeGuestSaveToHeroCode(state.activeSave);
     },
+    onChangeLocale: async (nextLocale) => {
+      await switchLocale(nextLocale);
+    },
   });
 }
 
 // ==================== WIRE UI EVENTS ====================
 function wireControls() {
+  for (const sel of ['#title-lang-select', '#charcreate-lang-select']) {
+    $(sel)?.addEventListener('change', async (e) => {
+      audio.playClick();
+      await switchLocale(e.target.value);
+    });
+  }
+
   // Title
   $('#btn-new-adventure').addEventListener('click', () => {
     audio.playClick();
@@ -3226,6 +3325,8 @@ async function init() {
     // heroes have no saved preference to fall back on otherwise.
     if (localeSources.query) storeLocale(activeLocale);
     applyDomTranslations(document);
+    renderLocalizedRichText();
+    syncLocalePickers();
     const config = await localizeConfig(englishConfig, getLocale());
 
     const eraOrder = config.game?.eraOrder || ['era-01-8bit', 'era-02-16bit', 'era-03-32bit', 'era-04-64bit'];

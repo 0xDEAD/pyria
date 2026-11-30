@@ -27,37 +27,46 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-i18n="nav.skipToContent">Skip to content</a>
 
   <!-- ==================== STICKY NAVIGATION ==================== -->
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Pyria Home">
+      <a href="#top" class="brand" aria-label="Pyria Home" data-i18n-aria-label="nav.brandAria">
         <img src="favicon.png" alt="" class="brand-icon" width="36" height="36" />
         <span class="brand-text">
-          <span class="brand-name">PYRIA</span>
-          <span class="brand-sub">Return of the Bits</span>
+          <span class="brand-name" data-i18n="brand.name">PYRIA</span>
+          <span class="brand-sub" data-i18n="brand.subtitle">Return of the Bits</span>
         </span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#gameplay">Screenshots</a>
-        <a href="#challenges">Challenges</a>
-        <a href="#eras">4 Eras</a>
-        <a href="#safety">Child Safety</a>
-        <a href="#faq">FAQ</a>
-        <a href="https://github.com/dknowles2/pyria" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <nav class="nav-links" aria-label="Primary navigation" data-i18n-aria-label="nav.primaryAria">
+        <a href="#gameplay" data-i18n="nav.screenshots">Screenshots</a>
+        <a href="#challenges" data-i18n="nav.challenges">Challenges</a>
+        <a href="#eras" data-i18n="nav.eras">4 Eras</a>
+        <a href="#safety" data-i18n="nav.safety">Child Safety</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="https://github.com/dknowles2/pyria" target="_blank" rel="noopener noreferrer" data-i18n="nav.github">GitHub</a>
       </nav>
 
       <div class="nav-actions">
+        <select
+          id="site-lang-select"
+          class="lang-select"
+          aria-label="Language"
+          data-i18n-aria-label="nav.languageAria"
+        >
+          <option value="en">English</option>
+        </select>
         <a href="https://play.pyria.dev" class="btn btn-primary btn-nav">
-          <span aria-hidden="true">▶</span> Play Now
+          <span aria-hidden="true">▶</span> <span data-i18n="nav.playNow">Play Now</span>
         </a>
         <button
           id="nav-toggle"
           class="nav-toggle"
           type="button"
           aria-label="Toggle navigation menu"
+          data-i18n-aria-label="nav.toggleMenuAria"
           aria-expanded="false"
           aria-controls="mobile-menu"
         >
@@ -67,14 +76,22 @@
     </div>
 
     <div id="mobile-menu" class="mobile-menu" hidden>
-      <a href="#gameplay">Screenshots</a>
-      <a href="#challenges">Challenges</a>
-      <a href="#eras">4 Playable Eras</a>
-      <a href="#safety">Child Safety</a>
-      <a href="#faq">FAQ</a>
-      <a href="https://github.com/dknowles2/pyria" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://github.com/dknowles2/pyria/issues/new" target="_blank" rel="noopener noreferrer">Report an Issue</a>
-      <a href="https://play.pyria.dev" class="btn btn-primary btn-block">▶ Start Playing on play.pyria.dev</a>
+      <select
+        id="site-lang-select-mobile"
+        class="lang-select lang-select-mobile"
+        aria-label="Language"
+        data-i18n-aria-label="nav.languageAria"
+      >
+        <option value="en">English</option>
+      </select>
+      <a href="#gameplay" data-i18n="nav.screenshots">Screenshots</a>
+      <a href="#challenges" data-i18n="nav.challenges">Challenges</a>
+      <a href="#eras" data-i18n="nav.mobileEras">4 Playable Eras</a>
+      <a href="#safety" data-i18n="nav.safety">Child Safety</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="https://github.com/dknowles2/pyria" target="_blank" rel="noopener noreferrer" data-i18n="nav.github">GitHub</a>
+      <a href="https://github.com/dknowles2/pyria/issues/new" target="_blank" rel="noopener noreferrer" data-i18n="nav.reportIssue">Report an Issue</a>
+      <a href="https://play.pyria.dev" class="btn btn-primary btn-block" data-i18n="nav.mobilePlayCta">▶ Start Playing on play.pyria.dev</a>
     </div>
   </header>
 
@@ -84,13 +101,13 @@
       <div class="container hero-inner">
         <div class="hero-copy">
           <div class="eyebrow">
-            <span class="pill pill-gold">FREE BROWSER PYTHON RPG · AGES 10+</span>
+            <span class="pill pill-gold" data-i18n="hero.eyebrow">FREE BROWSER PYTHON RPG · AGES 10+</span>
           </div>
           <h1 class="hero-title">
-            <span class="title-glow">PYRIA</span>
-            <span class="title-sub">Return of the Bits</span>
+            <span class="title-glow" data-i18n="hero.title">PYRIA</span>
+            <span class="title-sub" data-i18n="hero.subtitle">Return of the Bits</span>
           </h1>
-          <p class="hero-lead">
+          <p class="hero-lead" data-i18n-html="hero.lead">
             Lord Null drained the magical world of Pyria down to flat 8-bit pixels and locked its
             guardian dragons inside <strong>Logic Vaults</strong>. Team up with your tiny
             glitch-dragon sidekick <strong>Pip</strong>, write real <strong>Python 3</strong> right
@@ -101,44 +118,44 @@
           <div class="hero-cta-group">
             <a href="https://play.pyria.dev" class="btn btn-primary btn-xl hero-play-btn">
               <span class="cta-spark" aria-hidden="true">✦</span>
-              <span>Start Playing Now</span>
+              <span data-i18n="hero.ctaPrimary">Start Playing Now</span>
               <span class="cta-arrow" aria-hidden="true">→</span>
             </a>
-            <a href="#gameplay" class="btn btn-ghost btn-xl">
+            <a href="#gameplay" class="btn btn-ghost btn-xl" data-i18n="hero.ctaSecondary">
               See Gameplay &amp; Eras
             </a>
           </div>
 
-          <p class="hero-domain-note">
+          <p class="hero-domain-note" data-i18n-html="hero.domainNote">
             Launches directly at <a href="https://play.pyria.dev">play.pyria.dev</a> — no downloads, no installs, no credit card.
           </p>
 
-          <ul class="trust-strip" aria-label="Key safety and access highlights">
-            <li><span class="trust-dot dot-green" aria-hidden="true"></span> No account or email required to play</li>
-            <li><span class="trust-dot dot-sky" aria-hidden="true"></span> Real Python 3 sandboxed in your browser</li>
-            <li><span class="trust-dot dot-gold" aria-hidden="true"></span> Zero ads, zero chat, zero tracking</li>
-            <li><span class="trust-dot dot-violet" aria-hidden="true"></span> Desktop &amp; iPad touch-ready</li>
+          <ul class="trust-strip" aria-label="Key safety and access highlights" data-i18n-aria-label="hero.trustAria">
+            <li><span class="trust-dot dot-green" aria-hidden="true"></span> <span data-i18n="hero.trust1">No account or email required to play</span></li>
+            <li><span class="trust-dot dot-sky" aria-hidden="true"></span> <span data-i18n="hero.trust2">Real Python 3 sandboxed in your browser</span></li>
+            <li><span class="trust-dot dot-gold" aria-hidden="true"></span> <span data-i18n="hero.trust3">Zero ads, zero chat, zero tracking</span></li>
+            <li><span class="trust-dot dot-violet" aria-hidden="true"></span> <span data-i18n="hero.trust4">Desktop &amp; iPad touch-ready</span></li>
           </ul>
         </div>
 
         <!-- Interactive Hero Era Preview -->
         <div class="hero-stage card">
           <div class="stage-topbar">
-            <div class="stage-tabs" role="tablist" aria-label="Preview Pyria's 4 visual eras">
-              <button type="button" class="stage-tab active" role="tab" aria-selected="true" data-era="8bit">
+            <div class="stage-tabs" role="tablist" aria-label="Preview Pyria's 4 visual eras" data-i18n-aria-label="stage.tablistAria">
+              <button type="button" class="stage-tab active" role="tab" aria-selected="true" data-era="8bit" data-i18n="stage.tabs.8bit">
                 8-Bit NES
               </button>
-              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-era="16bit">
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-era="16bit" data-i18n="stage.tabs.16bit">
                 16-Bit SNES
               </button>
-              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-era="32bit">
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-era="32bit" data-i18n="stage.tabs.32bit">
                 32-Bit 2.5D
               </button>
-              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-era="64bit">
+              <button type="button" class="stage-tab" role="tab" aria-selected="false" data-era="64bit" data-i18n="stage.tabs.64bit">
                 64-Bit N64 3D
               </button>
             </div>
-            <span id="stage-era-pill" class="pill pill-green">Playable Now</span>
+            <span id="stage-era-pill" class="pill pill-green" data-i18n="stage.playablePill">Playable Now</span>
           </div>
 
           <button
@@ -146,6 +163,7 @@
             id="stage-zoom-btn"
             class="stage-image-wrap"
             aria-label="Open full-size screenshot"
+            data-i18n-aria-label="stage.zoomAria"
           >
             <img
               id="stage-image"
@@ -154,7 +172,7 @@
               width="1024"
               height="608"
             />
-            <span class="zoom-hint">Click to zoom</span>
+            <span class="zoom-hint" data-i18n="stage.zoomHint">Click to zoom</span>
           </button>
 
           <div class="stage-caption">
@@ -165,7 +183,7 @@
                 <code>say()</code>, variables, and loops.
               </p>
             </div>
-            <a href="https://play.pyria.dev" class="btn btn-gold btn-sm">Play This World →</a>
+            <a href="https://play.pyria.dev" class="btn btn-gold btn-sm" data-i18n="stage.playCta">Play This World →</a>
           </div>
         </div>
       </div>
@@ -175,19 +193,19 @@
         <div class="stats-bar">
           <div class="stat-item">
             <span class="stat-num">4+</span>
-            <span class="stat-label">Playable Eras (+ More Coming)</span>
+            <span class="stat-label" data-i18n="stats.eras">Playable Eras (+ More Coming)</span>
           </div>
           <div class="stat-item">
             <span class="stat-num">44</span>
-            <span class="stat-label">Realms &amp; Dragon Guardians</span>
+            <span class="stat-label" data-i18n="stats.realms">Realms &amp; Dragon Guardians</span>
           </div>
           <div class="stat-item">
             <span class="stat-num">600+</span>
-            <span class="stat-label">Scaffolded Python Trials</span>
+            <span class="stat-label" data-i18n="stats.trials">Scaffolded Python Trials</span>
           </div>
           <div class="stat-item">
             <span class="stat-num">100%</span>
-            <span class="stat-label">In-Browser &amp; Kid-Safe</span>
+            <span class="stat-label" data-i18n="stats.safe">In-Browser &amp; Kid-Safe</span>
           </div>
         </div>
       </div>
@@ -197,9 +215,9 @@
     <section id="gameplay" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="pill pill-sky">LIVE GAMEPLAY SCREENSHOTS</span>
-          <h2>Watch the World Level Up as Your Python Skills Grow</h2>
-          <p>
+          <span class="pill pill-sky" data-i18n="gallery.pill">LIVE GAMEPLAY SCREENSHOTS</span>
+          <h2 data-i18n="gallery.heading">Watch the World Level Up as Your Python Skills Grow</h2>
+          <p data-i18n="gallery.intro">
             Every Dragon Guardian you rescue restores lost bits to Pyria. Finish an era and the
             entire game—sprites, tiles, camera perspective, and procedural synth soundtrack—upgrades
             before your eyes.
@@ -208,54 +226,54 @@
 
         <div class="gallery-grid">
           <figure class="shot-card card">
-            <button type="button" class="shot-trigger" data-lightbox-src="assets/gameplay-8bit.png" data-lightbox-caption="Era 1 (8-Bit NES): Whispering Meadow — crisp 8-bit pixels, chiptune music, and your first Python spells.">
-              <img src="assets/gameplay-8bit.png" alt="8-Bit NES gameplay in Whispering Meadow" loading="lazy" width="1024" height="608" />
+            <button type="button" class="shot-trigger" data-lightbox-src="assets/gameplay-8bit.png" data-lightbox-caption="Era 1 (8-Bit NES): Whispering Meadow — crisp 8-bit pixels, chiptune music, and your first Python spells." data-i18n-lightbox-caption="gallery.shots.era1.caption">
+              <img src="assets/gameplay-8bit.png" alt="8-Bit NES gameplay in Whispering Meadow" data-i18n-alt="gallery.shots.era1.alt" loading="lazy" width="1024" height="608" />
             </button>
             <figcaption>
               <div class="shot-meta">
-                <span class="pill pill-gold">Era 1 · 8-Bit NES</span>
-                <span class="shot-realm">Whispering Meadow</span>
+                <span class="pill pill-gold" data-i18n="gallery.shots.era1.pill">Era 1 · 8-Bit NES</span>
+                <span class="shot-realm" data-i18n="gallery.shots.era1.realm">Whispering Meadow</span>
               </div>
-              <p>Classic top-down 2D pixels and NES chiptunes while mastering strings, variables, branching, and <code>for</code> loops.</p>
+              <p data-i18n-html="gallery.shots.era1.desc">Classic top-down 2D pixels and NES chiptunes while mastering strings, variables, branching, and <code>for</code> loops.</p>
             </figcaption>
           </figure>
 
           <figure class="shot-card card">
-            <button type="button" class="shot-trigger" data-lightbox-src="assets/gameplay-16bit.png" data-lightbox-caption="Era 2 (16-Bit SNES): Coral Shallows — upgraded 32x32 SNES pixel art and multi-voice synth music.">
-              <img src="assets/gameplay-16bit.png" alt="16-Bit SNES gameplay in Coral Shallows" loading="lazy" width="1024" height="608" />
+            <button type="button" class="shot-trigger" data-lightbox-src="assets/gameplay-16bit.png" data-lightbox-caption="Era 2 (16-Bit SNES): Coral Shallows — upgraded 32x32 SNES pixel art and multi-voice synth music." data-i18n-lightbox-caption="gallery.shots.era2.caption">
+              <img src="assets/gameplay-16bit.png" alt="16-Bit SNES gameplay in Coral Shallows" data-i18n-alt="gallery.shots.era2.alt" loading="lazy" width="1024" height="608" />
             </button>
             <figcaption>
               <div class="shot-meta">
-                <span class="pill pill-green">Era 2 · 16-Bit SNES</span>
-                <span class="shot-realm">Coral Shallows</span>
+                <span class="pill pill-green" data-i18n="gallery.shots.era2.pill">Era 2 · 16-Bit SNES</span>
+                <span class="shot-realm" data-i18n="gallery.shots.era2.realm">Coral Shallows</span>
               </div>
-              <p>Rich 32×32 SNES sprites, 4 themed Acts, and lush synth soundtracks covering lists, functions, dictionaries, and text checks.</p>
+              <p data-i18n="gallery.shots.era2.desc">Rich 32×32 SNES sprites, 4 themed Acts, and lush synth soundtracks covering lists, functions, dictionaries, and text checks.</p>
             </figcaption>
           </figure>
 
           <figure class="shot-card card">
-            <button type="button" class="shot-trigger" data-lightbox-src="assets/gameplay-32bit-iso.png" data-lightbox-caption="Era 3 (32-Bit Isometric 2.5D): Blockstone Highlands — sculpted 3D avatars, elevated terrain terraces, and an isometric 32-bit minimap.">
-              <img src="assets/gameplay-32bit-iso.png" alt="32-Bit Isometric 2.5D gameplay in Blockstone Highlands with sculpted 3D characters and isometric minimap" loading="lazy" width="1024" height="608" />
+            <button type="button" class="shot-trigger" data-lightbox-src="assets/gameplay-32bit-iso.png" data-lightbox-caption="Era 3 (32-Bit Isometric 2.5D): Blockstone Highlands — sculpted 3D avatars, elevated terrain terraces, and an isometric 32-bit minimap." data-i18n-lightbox-caption="gallery.shots.era3.caption">
+              <img src="assets/gameplay-32bit-iso.png" alt="32-Bit Isometric 2.5D gameplay in Blockstone Highlands with sculpted 3D characters and isometric minimap" data-i18n-alt="gallery.shots.era3.alt" loading="lazy" width="1024" height="608" />
             </button>
             <figcaption>
               <div class="shot-meta">
-                <span class="pill pill-sky">Era 3 · 32-Bit 2.5D</span>
-                <span class="shot-realm">Blockstone Highlands</span>
+                <span class="pill pill-sky" data-i18n="gallery.shots.era3.pill">Era 3 · 32-Bit 2.5D</span>
+                <span class="shot-realm" data-i18n="gallery.shots.era3.realm">Blockstone Highlands</span>
               </div>
-              <p>Pyria tilts into an isometric PS1/GBA world with sculpted 3D avatars and heightmap terraces while you learn tuples, comprehensions, sets, and <code>try/except</code>.</p>
+              <p data-i18n-html="gallery.shots.era3.desc">Pyria tilts into an isometric PS1/GBA world with sculpted 3D avatars and heightmap terraces while you learn tuples, comprehensions, sets, and <code>try/except</code>.</p>
             </figcaption>
           </figure>
 
           <figure class="shot-card card">
-            <button type="button" class="shot-trigger" data-lightbox-src="assets/gameplay-64bit-n64.png" data-lightbox-caption="Era 4 (64-Bit N64 3D): Polygon Valley — WebGL textured 3D with sculpted 3D characters, a third-person follow camera, and an N64 3D radar minimap.">
-              <img src="assets/gameplay-64bit-n64.png" alt="64-Bit Nintendo 64 textured 3D gameplay in Polygon Valley with sculpted 3D characters and N64 radar minimap" loading="lazy" width="1024" height="608" />
+            <button type="button" class="shot-trigger" data-lightbox-src="assets/gameplay-64bit-n64.png" data-lightbox-caption="Era 4 (64-Bit N64 3D): Polygon Valley — WebGL textured 3D with sculpted 3D characters, a third-person follow camera, and an N64 3D radar minimap." data-i18n-lightbox-caption="gallery.shots.era4.caption">
+              <img src="assets/gameplay-64bit-n64.png" alt="64-Bit Nintendo 64 textured 3D gameplay in Polygon Valley with sculpted 3D characters and N64 radar minimap" data-i18n-alt="gallery.shots.era4.alt" loading="lazy" width="1024" height="608" />
             </button>
             <figcaption>
               <div class="shot-meta">
-                <span class="pill pill-violet">Era 4 · 64-Bit N64 3D</span>
-                <span class="shot-realm">Polygon Valley</span>
+                <span class="pill pill-violet" data-i18n="gallery.shots.era4.pill">Era 4 · 64-Bit N64 3D</span>
+                <span class="shot-realm" data-i18n="gallery.shots.era4.realm">Polygon Valley</span>
               </div>
-              <p>WebGL N64 textured 3D with sculpted 3D characters, cobalt skies, and orchestral synth as you build 3D entity classes, inheritance, and self-tests.</p>
+              <p data-i18n="gallery.shots.era4.desc">WebGL N64 textured 3D with sculpted 3D characters, cobalt skies, and orchestral synth as you build 3D entity classes, inheritance, and self-tests.</p>
             </figcaption>
           </figure>
         </div>
@@ -263,9 +281,9 @@
         <!-- Hero Forge & Workshop Feature Banner -->
         <div class="feature-split card">
           <div class="feature-split-copy">
-            <span class="pill pill-gold">HERO FORGE &amp; WORKSHOP</span>
-            <h3>Customize Your Code-Tamer—Visually or With Python</h3>
-            <p>
+            <span class="pill pill-gold" data-i18n="workshop.pill">HERO FORGE &amp; WORKSHOP</span>
+            <h3 data-i18n="workshop.heading">Customize Your Code-Tamer—Visually or With Python</h3>
+            <p data-i18n-html="workshop.body">
               Pick your hero's name, skin, hair, and tunic with visual buttons—or flip on
               <strong>Advanced Python Mode</strong> to forge your character using real commands.
               Choose your <strong>Python familiarity</strong> during onboarding to calibrate starting
@@ -278,7 +296,7 @@
 set_tunic_color("crimson")
 equip_boots("swift")
 forge_arrows(5)</code></pre>
-            <p class="muted-note">
+            <p class="muted-note" data-i18n-html="workshop.note">
               Unlock progressive Era 1–4 outfits, 64-Bit Dragon Crowns &amp; Aegis Shields, Swift-Step Boots, stackable Rune Arrows &amp; Starlight Potions, secret dragon spells, and custom <code>class</code> relics—while every hero sprite upgrades from 16×16 8-bit to 32×32 16-bit SNES art and sculpted 3D!
             </p>
           </div>
@@ -287,10 +305,12 @@ forge_arrows(5)</code></pre>
             class="feature-split-media shot-trigger"
             data-lightbox-src="assets/hero_showcase.png"
             data-lightbox-caption="Modular Code-Tamer hero sprites and Pip sidekick upgrading from 8-Bit (16x16) to 16-Bit (32x32)."
+            data-i18n-lightbox-caption="workshop.caption"
           >
             <img
               src="assets/hero_showcase.png"
               alt="Pyria modular hero sprites comparing 8-Bit and 16-Bit styles alongside Pip"
+              data-i18n-alt="workshop.alt"
               loading="lazy"
               width="960"
               height="560"
@@ -304,9 +324,9 @@ forge_arrows(5)</code></pre>
     <section id="challenges" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <span class="pill pill-green">SLOW-GROWTH CHALLENGE CADENCE</span>
-          <h2>Real Python 3—Never a Steep Cliff</h2>
-          <p>
+          <span class="pill pill-green" data-i18n="challenges.pill">SLOW-GROWTH CHALLENGE CADENCE</span>
+          <h2 data-i18n="challenges.heading">Real Python 3—Never a Steep Cliff</h2>
+          <p data-i18n="challenges.intro">
             Every one of Pyria's 44 Realms follows a gentle, confidence-building progression so
             learners of any age can read, debug, and write real code without feeling stuck.
           </p>
@@ -315,8 +335,8 @@ forge_arrows(5)</code></pre>
         <div class="steps-grid">
           <article class="step-card card">
             <div class="step-num">01</div>
-            <h3>Predict &amp; Choose</h3>
-            <p>
+            <h3 data-i18n="challenges.steps.step1.title">Predict &amp; Choose</h3>
+            <p data-i18n="challenges.steps.step1.body">
               Each new concept opens with guided two-step multiple-choice introductions. Players
               read real Python snippets and predict outputs or spot valid syntax before typing a
               single line.
@@ -325,8 +345,8 @@ forge_arrows(5)</code></pre>
 
           <article class="step-card card">
             <div class="step-num">02</div>
-            <h3>Fix the Bug</h3>
-            <p>
+            <h3 data-i18n="challenges.steps.step2.title">Fix the Bug</h3>
+            <p data-i18n-html="challenges.steps.step2.body">
               Lord Null sabotages a working spell! Players diagnose and repair one clear bug—like a
               missing quote, colon <code>:</code>, 4-space indent, or <code>=</code> vs
               <code>==</code>—with inline red line highlights.
@@ -335,8 +355,8 @@ forge_arrows(5)</code></pre>
 
           <article class="step-card card">
             <div class="step-num">03</div>
-            <h3>Guided Coding Trials</h3>
-            <p>
+            <h3 data-i18n="challenges.steps.step3.title">Guided Coding Trials</h3>
+            <p data-i18n-html="challenges.steps.step3.body">
               Step-by-step coding puzzles adapt to Explorer, Standard, or Challenge mode with
               gradually fading scaffolding as skills grow. Quick symbol buttons
               (<code>⇥ Indent</code>, <code>( )</code>, <code>" "</code>, <code>:</code>,
@@ -346,8 +366,8 @@ forge_arrows(5)</code></pre>
 
           <article class="step-card card">
             <div class="step-num">04</div>
-            <h3>Skill Runes, Boss Battles &amp; Secrets</h3>
-            <p>
+            <h3 data-i18n="challenges.steps.step4.title">Skill Runes, Boss Battles &amp; Secrets</h3>
+            <p data-i18n="challenges.steps.step4.body">
               Every Realm has 6 Skill Runes: extra practice challenges that repeat earlier lessons
               in new situations. Solve at least 2 to open the Realm Boss Battle (including animated
               8-bit maze and spell arenas in Era 1), then combine everything you learned to free
@@ -360,8 +380,8 @@ forge_arrows(5)</code></pre>
         <div class="pip-callout card">
           <div class="pip-badge" aria-hidden="true">🐉</div>
           <div>
-            <h3>Stuck on a Puzzle? Pip Has Your Back.</h3>
-            <p>
+            <h3 data-i18n="challenges.pip.title">Stuck on a Puzzle? Pip Has Your Back.</h3>
+            <p data-i18n-html="challenges.pip.body">
               Every Trial includes <strong>Pip's 3-Tier Hint System</strong>, a
               <strong>Worked Example</strong> if all hints are exhausted so learners never hit a
               dead end, plus a secret <strong>Tier 4 Solution Guide</strong> unlocked by finding
@@ -377,9 +397,9 @@ forge_arrows(5)</code></pre>
     <section id="eras" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="pill pill-violet">CURRICULUM ROADMAP</span>
-          <h2>44 Realms Across 4 Playable Eras</h2>
-          <p>
+          <span class="pill pill-violet" data-i18n="eras.pill">CURRICULUM ROADMAP</span>
+          <h2 data-i18n="eras.heading">44 Realms Across 4 Playable Eras</h2>
+          <p data-i18n-html="eras.intro">
             From your very first <code>say("Hello, Pyria!")</code> spell all the way to a whole era
             of 3D objects, building blueprints with their own data, actions, and inheritance.
           </p>
@@ -388,103 +408,103 @@ forge_arrows(5)</code></pre>
         <div class="eras-grid">
           <article class="era-card card era-1">
             <div class="era-card-top">
-              <span class="pill pill-gold">Era 1 · 8-Bit NES</span>
-              <span class="era-count">8 Realms</span>
+              <span class="pill pill-gold" data-i18n="eras.cards.era1.pill">Era 1 · 8-Bit NES</span>
+              <span class="era-count" data-i18n="eras.cards.era1.count">8 Realms</span>
             </div>
-            <h3>The Flatlands of Pixels</h3>
-            <p class="era-summary">
+            <h3 data-i18n="eras.cards.era1.title">The Flatlands of Pixels</h3>
+            <p class="era-summary" data-i18n-html="eras.cards.era1.summary">
               Starts gently with <code>say()</code> and <code>shout()</code> training spells. Real
               <code>print()</code> arrives at the start of the 16-Bit Era.
             </p>
             <ul class="topic-list">
-              <li>Strings, whole numbers &amp; <code>True</code> / <code>False</code>, and string joining (<code>+</code>)</li>
-              <li>Variables, math (<code>+</code>, <code>-</code>, <code>*</code>) &amp; comparison operators</li>
-              <li>Colons <code>:</code>, 4-space indentation &amp; <code>if</code> / <code>elif</code> / <code>else</code></li>
-              <li>Logical operators (<code>and</code> / <code>or</code> / <code>not</code>)</li>
-              <li><code>for</code> loops over the letters of a word</li>
+              <li data-i18n-html="eras.cards.era1.topics.t1">Strings, whole numbers &amp; <code>True</code> / <code>False</code>, and string joining (<code>+</code>)</li>
+              <li data-i18n-html="eras.cards.era1.topics.t2">Variables, math (<code>+</code>, <code>-</code>, <code>*</code>) &amp; comparison operators</li>
+              <li data-i18n-html="eras.cards.era1.topics.t3">Colons <code>:</code>, 4-space indentation &amp; <code>if</code> / <code>elif</code> / <code>else</code></li>
+              <li data-i18n-html="eras.cards.era1.topics.t4">Logical operators (<code>and</code> / <code>or</code> / <code>not</code>)</li>
+              <li data-i18n-html="eras.cards.era1.topics.t5"><code>for</code> loops over the letters of a word</li>
             </ul>
-            <p class="era-reward"><strong>Reward:</strong> Rescue 8 Dragons → Upgrade to 16-Bit SNES!</p>
+            <p class="era-reward" data-i18n-html="eras.cards.era1.reward"><strong>Reward:</strong> Rescue 8 Dragons → Upgrade to 16-Bit SNES!</p>
           </article>
 
           <article class="era-card card era-2">
             <div class="era-card-top">
-              <span class="pill pill-green">Era 2 · 16-Bit SNES</span>
-              <span class="era-count">16 Realms</span>
+              <span class="pill pill-green" data-i18n="eras.cards.era2.pill">Era 2 · 16-Bit SNES</span>
+              <span class="era-count" data-i18n="eras.cards.era2.count">16 Realms</span>
             </div>
-            <h3>The Sunken Isles &amp; Beyond</h3>
-            <p class="era-summary">
+            <h3 data-i18n="eras.cards.era2.title">The Sunken Isles &amp; Beyond</h3>
+            <p class="era-summary" data-i18n="eras.cards.era2.summary">
               Four themed Acts—Tideglass Archipelago, Clockwork Spire, Alchemist's Caldera, and
               Shattered Skyway.
             </p>
             <ul class="topic-list">
-              <li>Real <code>print()</code>, lists, indexing, slicing, <code>.append()</code>, <code>range()</code>, <code>/</code> division &amp; filtering</li>
-              <li><code>while</code> loops, <code>break</code>, <code>continue</code> &amp; interactive <code>input()</code></li>
-              <li>Defining functions (<code>def</code>), parameters &amp; <code>return</code></li>
-              <li>Dictionaries (<code>{...}</code>), <code>.get()</code>, <code>.values()</code> &amp; f-strings</li>
-              <li>Nested loops &amp; 2D grids, cleaning and checking text, building a program from helpers</li>
+              <li data-i18n-html="eras.cards.era2.topics.t1">Real <code>print()</code>, lists, indexing, slicing, <code>.append()</code>, <code>range()</code>, <code>/</code> division &amp; filtering</li>
+              <li data-i18n-html="eras.cards.era2.topics.t2"><code>while</code> loops, <code>break</code>, <code>continue</code> &amp; interactive <code>input()</code></li>
+              <li data-i18n-html="eras.cards.era2.topics.t3">Defining functions (<code>def</code>), parameters &amp; <code>return</code></li>
+              <li data-i18n-html="eras.cards.era2.topics.t4">Dictionaries (<code>{...}</code>), <code>.get()</code>, <code>.values()</code> &amp; f-strings</li>
+              <li data-i18n="eras.cards.era2.topics.t5">Nested loops &amp; 2D grids, cleaning and checking text, building a program from helpers</li>
             </ul>
-            <p class="era-reward"><strong>Reward:</strong> Rescue 16 Dragons → Upgrade to 32-Bit 2.5D!</p>
+            <p class="era-reward" data-i18n-html="eras.cards.era2.reward"><strong>Reward:</strong> Rescue 16 Dragons → Upgrade to 32-Bit 2.5D!</p>
           </article>
 
           <article class="era-card card era-3">
             <div class="era-card-top">
-              <span class="pill pill-sky">Era 3 · 32-Bit PS1 / GBA</span>
-              <span class="era-count">8 Realms</span>
+              <span class="pill pill-sky" data-i18n="eras.cards.era3.pill">Era 3 · 32-Bit PS1 / GBA</span>
+              <span class="era-count" data-i18n="eras.cards.era3.count">8 Realms</span>
             </div>
-            <h3>The 3D Block Frontier</h3>
-            <p class="era-summary">
+            <h3 data-i18n="eras.cards.era3.title">The 3D Block Frontier</h3>
+            <p class="era-summary" data-i18n="eras.cards.era3.summary">
               Navigate elevated 3D stone terraces across Blockstone Highlands, Stepstone Ridge,
               Sky-Forge Foundry, Prism Caverns, the Crystal Archives, the Deepvault Archive,
               Shieldwall Bastion, and Polygon Citadel.
             </p>
             <ul class="topic-list">
-              <li>Tuples <code>(x, y, z)</code>, unpacking &amp; 3D elevation math</li>
-              <li><code>enumerate()</code>: each item with its position number</li>
-              <li>List comprehensions, generator expressions &amp; coordinate grids</li>
-              <li>Sets (<code>&amp;</code> intersection, <code>|</code> union, <code>-</code> difference)</li>
-              <li>Nested room maps: reading, updating &amp; <code>.items()</code> loops</li>
-              <li>Error handling with <code>try</code> / <code>except</code> &amp; safe parsers</li>
+              <li data-i18n-html="eras.cards.era3.topics.t1">Tuples <code>(x, y, z)</code>, unpacking &amp; 3D elevation math</li>
+              <li data-i18n-html="eras.cards.era3.topics.t2"><code>enumerate()</code>: each item with its position number</li>
+              <li data-i18n="eras.cards.era3.topics.t3">List comprehensions, generator expressions &amp; coordinate grids</li>
+              <li data-i18n-html="eras.cards.era3.topics.t4">Sets (<code>&amp;</code> intersection, <code>|</code> union, <code>-</code> difference)</li>
+              <li data-i18n-html="eras.cards.era3.topics.t5">Nested room maps: reading, updating &amp; <code>.items()</code> loops</li>
+              <li data-i18n-html="eras.cards.era3.topics.t6">Error handling with <code>try</code> / <code>except</code> &amp; safe parsers</li>
             </ul>
-            <p class="era-reward"><strong>Reward:</strong> Rescue 8 Dragons → Upgrade to 64-Bit N64 3D!</p>
+            <p class="era-reward" data-i18n-html="eras.cards.era3.reward"><strong>Reward:</strong> Rescue 8 Dragons → Upgrade to 64-Bit N64 3D!</p>
           </article>
 
           <article class="era-card card era-4">
             <div class="era-card-top">
-              <span class="pill pill-violet">Era 4 · 64-Bit N64 3D</span>
-              <span class="era-count">12 Realms</span>
+              <span class="pill pill-violet" data-i18n="eras.cards.era4.pill">Era 4 · 64-Bit N64 3D</span>
+              <span class="era-count" data-i18n="eras.cards.era4.count">12 Realms</span>
             </div>
-            <h3>The Realm of Polygons</h3>
-            <p class="era-summary">
+            <h3 data-i18n="eras.cards.era4.title">The Realm of Polygons</h3>
+            <p class="era-summary" data-i18n="eras.cards.era4.summary">
               Explore WebGL N64 textured 3D landscapes across 12 OOP realms—from Polygon Valley,
               Mesh Workshop, and Beacon Terrace to Null's 64-Bit Sanctum and the Victory Finale.
             </p>
             <ul class="topic-list">
-              <li>Object-oriented blueprints: <code>class</code>, <code>__init__</code> &amp; <code>self</code></li>
-              <li>Object methods, state guards &amp; lists of objects</li>
-              <li>Object composition: one object holding another or a whole collection</li>
-              <li>Comparing two objects, plus shared class data vs. per-object data</li>
-              <li>Shared <code>.tick()</code> / <code>.draw()</code> actions, <code>Scene</code> entities &amp; <code>__str__</code></li>
-              <li>Class inheritance (<code>class Sub(Parent):</code>) &amp; <code>super().__init__()</code></li>
-              <li>64-Bit Boss Gauntlet, Victory Cutscene &amp; Grand Code-Tamer Hall of Fame</li>
+              <li data-i18n-html="eras.cards.era4.topics.t1">Object-oriented blueprints: <code>class</code>, <code>__init__</code> &amp; <code>self</code></li>
+              <li data-i18n="eras.cards.era4.topics.t2">Object methods, state guards &amp; lists of objects</li>
+              <li data-i18n="eras.cards.era4.topics.t3">Object composition: one object holding another or a whole collection</li>
+              <li data-i18n="eras.cards.era4.topics.t4">Comparing two objects, plus shared class data vs. per-object data</li>
+              <li data-i18n-html="eras.cards.era4.topics.t5">Shared <code>.tick()</code> / <code>.draw()</code> actions, <code>Scene</code> entities &amp; <code>__str__</code></li>
+              <li data-i18n-html="eras.cards.era4.topics.t6">Class inheritance (<code>class Sub(Parent):</code>) &amp; <code>super().__init__()</code></li>
+              <li data-i18n="eras.cards.era4.topics.t7">64-Bit Boss Gauntlet, Victory Cutscene &amp; Grand Code-Tamer Hall of Fame</li>
             </ul>
-            <p class="era-reward"><strong>Reward:</strong> Restore all 64 Bits &amp; enter the 64-Bit Hall of Fame!</p>
+            <p class="era-reward" data-i18n-html="eras.cards.era4.reward"><strong>Reward:</strong> Restore all 64 Bits &amp; enter the 64-Bit Hall of Fame!</p>
           </article>
         </div>
 
         <div class="future-eras-callout card">
           <div class="future-eras-copy">
-            <span class="pill pill-violet">ON THE HORIZON</span>
-            <h3>New Eras &amp; Challenges Coming in Future Updates</h3>
-            <p>
+            <span class="pill pill-violet" data-i18n="eras.future.pill">ON THE HORIZON</span>
+            <h3 data-i18n="eras.future.heading">New Eras &amp; Challenges Coming in Future Updates</h3>
+            <p data-i18n="eras.future.body">
               The 64-Bit N64 Era is just the beginning. Pyria's long-term roadmap continues across
               video game history—with new realms, deeper Python challenges, and upgraded visual eras
               planned for future releases:
             </p>
           </div>
-          <div class="future-eras-pills" aria-label="Planned future eras">
-            <span class="future-era-chip"><strong>Era 5</strong> · 128-Bit (GameCube / PS2)</span>
-            <span class="future-era-chip"><strong>Era 6</strong> · HD Era</span>
-            <span class="future-era-chip"><strong>Era 7</strong> · Modern 4K Sandbox</span>
+          <div class="future-eras-pills" aria-label="Planned future eras" data-i18n-aria-label="eras.future.pillsAria">
+            <span class="future-era-chip" data-i18n-html="eras.future.chip5"><strong>Era 5</strong> · 128-Bit (GameCube / PS2)</span>
+            <span class="future-era-chip" data-i18n-html="eras.future.chip6"><strong>Era 6</strong> · HD Era</span>
+            <span class="future-era-chip" data-i18n-html="eras.future.chip7"><strong>Era 7</strong> · Modern 4K Sandbox</span>
           </div>
         </div>
       </div>
@@ -494,9 +514,9 @@ forge_arrows(5)</code></pre>
     <section id="safety" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <span class="pill pill-rose">BUILT FOR KIDS &amp; PEACE OF MIND</span>
-          <h2>Privacy-First &amp; Kid-Safe by Architecture</h2>
-          <p>
+          <span class="pill pill-rose" data-i18n="safety.pill">BUILT FOR KIDS &amp; PEACE OF MIND</span>
+          <h2 data-i18n="safety.heading">Privacy-First &amp; Kid-Safe by Architecture</h2>
+          <p data-i18n="safety.intro">
             Pyria is built for ages 10 and up—from first-time young coders to adults picking up
             Python. Safety isn't an afterthought or a toggle—it's built into how the game runs.
           </p>
@@ -505,8 +525,8 @@ forge_arrows(5)</code></pre>
         <div class="safety-grid">
           <article class="safety-card card">
             <div class="safety-icon" aria-hidden="true">🛡️</div>
-            <h3>No Child Accounts Required</h3>
-            <p>
+            <h3 data-i18n="safety.cards.accounts.title">No Child Accounts Required</h3>
+            <p data-i18n-html="safety.cards.accounts.body">
               Kids jump straight into Guest Play with zero sign-up wall, zero email collection, and
               zero passwords. Optional anonymous <strong>Hero Codes</strong> and
               <strong>QR code linking</strong> let families sync saves across devices without
@@ -516,8 +536,8 @@ forge_arrows(5)</code></pre>
 
           <article class="safety-card card">
             <div class="safety-icon" aria-hidden="true">🔒</div>
-            <h3>Sandboxed In-Browser Python</h3>
-            <p>
+            <h3 data-i18n="safety.cards.sandbox.title">Sandboxed In-Browser Python</h3>
+            <p data-i18n-html="safety.cards.sandbox.body">
               Player code executes 100% locally inside the browser via <strong>Pyodide WebAssembly</strong>
               in an isolated, opaque-origin sandboxed iframe with strict CSP rules—never on our
               servers and never with access to local files.
@@ -526,8 +546,8 @@ forge_arrows(5)</code></pre>
 
           <article class="safety-card card">
             <div class="safety-icon" aria-hidden="true">🚫</div>
-            <h3>No Ads, Chat, or Trackers</h3>
-            <p>
+            <h3 data-i18n="safety.cards.noAds.title">No Ads, Chat, or Trackers</h3>
+            <p data-i18n="safety.cards.noAds.body">
               Pyria is a calm, single-player RPG. There are no ads, no behavioral analytics, no
               in-app purchases, no public leaderboards, and no chat or messaging with strangers.
             </p>
@@ -536,9 +556,9 @@ forge_arrows(5)</code></pre>
 
         <div class="feature-split feature-split-reverse card">
           <div class="feature-split-copy">
-            <span class="pill pill-sky">OPTIONAL PARENT CONSOLE</span>
-            <h3>Track Progress Without Looking Over Their Shoulder</h3>
-            <p>
+            <span class="pill pill-sky" data-i18n="safety.parentConsole.pill">OPTIONAL PARENT CONSOLE</span>
+            <h3 data-i18n="safety.parentConsole.heading">Track Progress Without Looking Over Their Shoulder</h3>
+            <p data-i18n-html="safety.parentConsole.body">
               Parents can sign in with <strong>Google</strong> or a passwordless
               <strong>Email Magic Link</strong> to link kids' devices via <strong>Hero Codes</strong>
               or <strong>Scan-to-Play QR codes</strong>, monitor rescued dragons and Python trial
@@ -551,10 +571,12 @@ forge_arrows(5)</code></pre>
             class="feature-split-media shot-trigger"
             data-lightbox-src="assets/builder-console.png"
             data-lightbox-caption="Pyria's optional Parent & Builder Console for tracking realm progress and trial attempts."
+            data-i18n-lightbox-caption="safety.parentConsole.caption"
           >
             <img
               src="assets/builder-console.png"
               alt="Pyria Parent and Builder Console showing realm progress and trial tracking"
+              data-i18n-alt="safety.parentConsole.alt"
               loading="lazy"
               width="1024"
               height="608"
@@ -568,9 +590,9 @@ forge_arrows(5)</code></pre>
     <section id="faq" class="section">
       <div class="container faq-container">
         <div class="section-header">
-          <span class="pill pill-gold">CHILD SAFETY &amp; COMPLIANCE FAQ</span>
-          <h2>Questions From Parents &amp; Educators</h2>
-          <p>
+          <span class="pill pill-gold" data-i18n="faq.pill">CHILD SAFETY &amp; COMPLIANCE FAQ</span>
+          <h2 data-i18n="faq.heading">Questions From Parents &amp; Educators</h2>
+          <p data-i18n="faq.intro">
             Straightforward answers about privacy, COPPA alignment, sandbox security, and classroom
             or home use.
           </p>
@@ -578,9 +600,9 @@ forge_arrows(5)</code></pre>
 
         <div class="faq-list">
           <details class="faq-item card" open>
-            <summary>Does my child need an account or email address to play Pyria?</summary>
+            <summary data-i18n="faq.items.q1.question">Does my child need an account or email address to play Pyria?</summary>
             <div class="faq-answer">
-              <p>
+              <p data-i18n-html="faq.items.q1.answer">
                 <strong>No.</strong> Kids can start playing immediately at
                 <a href="https://play.pyria.dev">play.pyria.dev</a> in Guest Mode without creating
                 an account, entering an email address, or sharing a real name. Progress saves
@@ -593,26 +615,26 @@ forge_arrows(5)</code></pre>
           </details>
 
           <details class="faq-item card">
-            <summary>How does Pyria handle COPPA and children's privacy compliance?</summary>
+            <summary data-i18n="faq.items.q2.question">How does Pyria handle COPPA and children's privacy compliance?</summary>
             <div class="faq-answer">
-              <p>
+              <p data-i18n-html="faq.items.q2.intro">
                 Pyria follows strict <strong>data minimization</strong> principles aligned with
                 COPPA (the U.S. Children's Online Privacy Protection Act) and GDPR-K best practices:
               </p>
               <ul>
-                <li>We do not knowingly collect personal information (real names, email addresses, birthdays, photos, or precise locations) from children under 13.</li>
-                <li>Hero names are fictional in-game character names and are never displayed publicly to other players.</li>
-                <li>We do not run third-party advertising networks, cross-site tracking pixels, or behavioral profiling scripts.</li>
-                <li>In Guest Mode, Pyria records only anonymous, aggregate daily counters (such as trial pass rates, hint counts, and realm visits) with zero cookies, zero device identifiers, and zero player code sent to our servers, strictly to help tune lesson difficulty.</li>
-                <li>Optional Parent Console sign-in (via Google or passwordless Email Magic Link), the one-time parent welcome email, and optional weekly progress digest emails are intended strictly for parents or adult educators, never children.</li>
+                <li data-i18n="faq.items.q2.bullet1">We do not knowingly collect personal information (real names, email addresses, birthdays, photos, or precise locations) from children under 13.</li>
+                <li data-i18n="faq.items.q2.bullet2">Hero names are fictional in-game character names and are never displayed publicly to other players.</li>
+                <li data-i18n="faq.items.q2.bullet3">We do not run third-party advertising networks, cross-site tracking pixels, or behavioral profiling scripts.</li>
+                <li data-i18n="faq.items.q2.bulletGuest">In Guest Mode, Pyria records only anonymous, aggregate daily counters (such as trial pass rates, hint counts, and realm visits) with zero cookies, zero device identifiers, and zero player code sent to our servers, strictly to help tune lesson difficulty.</li>
+                <li data-i18n="faq.items.q2.bullet4">Optional Parent Console sign-in (via Google or passwordless Email Magic Link), the one-time parent welcome email, and optional weekly progress digest emails are intended strictly for parents or adult educators, never children.</li>
               </ul>
             </div>
           </details>
 
           <details class="faq-item card">
-            <summary>Is it safe for my child to run real Python code in the browser?</summary>
+            <summary data-i18n="faq.items.q3.question">Is it safe for my child to run real Python code in the browser?</summary>
             <div class="faq-answer">
-              <p>
+              <p data-i18n-html="faq.items.q3.answer">
                 <strong>Yes.</strong> Pyria runs Python 3 entirely inside your own browser using
                 <strong>Pyodide (WebAssembly)</strong>—nothing your child types is ever executed on
                 a remote server. Even better, the Python runtime is isolated inside a dedicated
@@ -624,9 +646,9 @@ forge_arrows(5)</code></pre>
           </details>
 
           <details class="faq-item card">
-            <summary>Are there ads, in-app purchases, loot boxes, or external links inside the game?</summary>
+            <summary data-i18n="faq.items.q4.question">Are there ads, in-app purchases, loot boxes, or external links inside the game?</summary>
             <div class="faq-answer">
-              <p>
+              <p data-i18n-html="faq.items.q4.answer">
                 <strong>Never.</strong> Pyria has zero advertisements, zero sponsored content, zero
                 microtransactions, and zero pay-to-win mechanics. Every hat, tunic color, boot
                 upgrade, stackable consumable, and custom relic in Bram's Tinkerer Workshop is
@@ -636,9 +658,9 @@ forge_arrows(5)</code></pre>
           </details>
 
           <details class="faq-item card">
-            <summary>Can my child chat with strangers or see user-generated content?</summary>
+            <summary data-i18n="faq.items.q5.question">Can my child chat with strangers or see user-generated content?</summary>
             <div class="faq-answer">
-              <p>
+              <p data-i18n-html="faq.items.q5.answer">
                 <strong>No.</strong> Pyria is a 100% single-player adventure RPG. There is no text
                 chat, no voice chat, no friend lists, no public profiles, and no user-generated
                 content shared between players. All dialogue and story cutscenes are curated and
@@ -648,9 +670,9 @@ forge_arrows(5)</code></pre>
           </details>
 
           <details class="faq-item card">
-            <summary>What data is stored, and how can a parent review or delete it?</summary>
+            <summary data-i18n="faq.items.q6.question">What data is stored, and how can a parent review or delete it?</summary>
             <div class="faq-answer">
-              <p>
+              <p data-i18n="faq.items.q6.answer">
                 Only gameplay state is stored—such as the hero's chosen pixel appearance, current
                 realm, Byte Shards, unlocked gear, and Python trial attempts so players don't lose
                 their progress. Parents can review progress or delete any saved hero and its
@@ -661,9 +683,9 @@ forge_arrows(5)</code></pre>
           </details>
 
           <details class="faq-item card">
-            <summary>What age range and experience level is Pyria built for?</summary>
+            <summary data-i18n="faq.items.q7.question">What age range and experience level is Pyria built for?</summary>
             <div class="faq-answer">
-              <p>
+              <p data-i18n-html="faq.items.q7.answer">
                 Pyria is targeted for ages <strong>10 and up</strong>—great for kids, teens, and
                 adults alike—and no prior coding experience is needed. Hero Forge lets players pick
                 their starting Python familiarity (brand new, some coding, or comfortable with
@@ -676,9 +698,9 @@ forge_arrows(5)</code></pre>
           </details>
 
           <details class="faq-item card">
-            <summary>What devices does Pyria work on? Does it work on iPad or Chromebooks?</summary>
+            <summary data-i18n="faq.items.q8.question">What devices does Pyria work on? Does it work on iPad or Chromebooks?</summary>
             <div class="faq-answer">
-              <p>
+              <p data-i18n-html="faq.items.q8.answer">
                 Pyria runs directly in modern web browsers (Chrome, Safari, Firefox, and Edge) on
                 Mac, Windows, Linux, Chromebooks, and <strong>iPads / tablets</strong>. On touch
                 devices, Pyria includes an on-screen 360° analog thumbstick, tap-to-walk
@@ -691,9 +713,9 @@ forge_arrows(5)</code></pre>
 
         <div id="open-source" class="github-callout card">
           <div class="github-callout-copy">
-            <span class="pill pill-sky">OPEN SOURCE ON GITHUB</span>
-            <h3>Explore the Code or Report an Issue</h3>
-            <p>
+            <span class="pill pill-sky" data-i18n="openSource.pill">OPEN SOURCE ON GITHUB</span>
+            <h3 data-i18n="openSource.heading">Explore the Code or Report an Issue</h3>
+            <p data-i18n-html="openSource.body">
               Pyria is open source under the Apache 2.0 license. Parents, educators, and developers
               can inspect the source code on
               <a href="https://github.com/dknowles2/pyria" target="_blank" rel="noopener noreferrer">GitHub</a>,
@@ -711,7 +733,7 @@ forge_arrows(5)</code></pre>
               <svg class="icon-github" viewBox="0 0 16 16" aria-hidden="true">
                 <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
               </svg>
-              <span>View on GitHub</span>
+              <span data-i18n="openSource.viewGithub">View on GitHub</span>
             </a>
             <a
               href="https://github.com/dknowles2/pyria/issues/new"
@@ -719,7 +741,7 @@ forge_arrows(5)</code></pre>
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span>File an Issue</span>
+              <span data-i18n="openSource.fileIssue">File an Issue</span>
               <span aria-hidden="true">→</span>
             </a>
           </div>
@@ -731,15 +753,15 @@ forge_arrows(5)</code></pre>
     <section class="section cta-section">
       <div class="container">
         <div class="cta-banner card">
-          <span class="pill pill-green">READY FOR ADVENTURE?</span>
-          <h2>Help Pip Restore the Bits</h2>
-          <p>
+          <span class="pill pill-green" data-i18n="cta.pill">READY FOR ADVENTURE?</span>
+          <h2 data-i18n="cta.heading">Help Pip Restore the Bits</h2>
+          <p data-i18n="cta.body">
             Jump straight into Whispering Meadow, cast your first Python spell in under a minute,
             and start rescuing Pyria's 44 Dragon Guardians.
           </p>
           <a href="https://play.pyria.dev" class="btn btn-primary btn-xl hero-play-btn">
             <span class="cta-spark" aria-hidden="true">✦</span>
-            <span>Play Pyria Free at play.pyria.dev</span>
+            <span data-i18n="cta.button">Play Pyria Free at play.pyria.dev</span>
             <span class="cta-arrow" aria-hidden="true">→</span>
           </a>
         </div>
@@ -752,27 +774,27 @@ forge_arrows(5)</code></pre>
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="favicon.png" alt="" width="28" height="28" />
-        <span><strong>PYRIA</strong> · Return of the Bits</span>
+        <span data-i18n-html="footer.brand"><strong>PYRIA</strong> · Return of the Bits</span>
       </div>
       <div class="footer-links">
-        <a href="https://play.pyria.dev">Play the Game</a>
-        <a href="#gameplay">Screenshots</a>
-        <a href="#challenges">Challenges</a>
-        <a href="#faq">Child Safety FAQ</a>
-        <a href="https://github.com/dknowles2/pyria" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/dknowles2/pyria/issues/new" target="_blank" rel="noopener noreferrer">File an Issue</a>
+        <a href="https://play.pyria.dev" data-i18n="footer.links.play">Play the Game</a>
+        <a href="#gameplay" data-i18n="footer.links.screenshots">Screenshots</a>
+        <a href="#challenges" data-i18n="footer.links.challenges">Challenges</a>
+        <a href="#faq" data-i18n="footer.links.faq">Child Safety FAQ</a>
+        <a href="https://github.com/dknowles2/pyria" target="_blank" rel="noopener noreferrer" data-i18n="footer.links.github">GitHub</a>
+        <a href="https://github.com/dknowles2/pyria/issues/new" target="_blank" rel="noopener noreferrer" data-i18n="footer.links.fileIssue">File an Issue</a>
       </div>
-      <p class="footer-note">
+      <p class="footer-note" data-i18n-html="footer.note">
         pyria.dev · Hosted game at <a href="https://play.pyria.dev">play.pyria.dev</a> · Open source on <a href="https://github.com/dknowles2/pyria" target="_blank" rel="noopener noreferrer">GitHub</a>
       </p>
     </div>
   </footer>
 
   <!-- ==================== SCREENSHOT LIGHTBOX ==================== -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Full-size screenshot preview" hidden>
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Full-size screenshot preview" data-i18n-aria-label="lightbox.dialogAria" hidden>
     <div class="lightbox-backdrop" data-lightbox-close></div>
     <div class="lightbox-dialog">
-      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close preview">✕</button>
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close preview" data-i18n-aria-label="lightbox.closeAria">✕</button>
       <img id="lightbox-img" src="" alt="" />
       <p id="lightbox-caption" class="lightbox-caption"></p>
     </div>

@@ -242,3 +242,25 @@ export function applyDomTranslations(root) {
   }
   return count;
 }
+
+/**
+ * Populates a <select> language picker from SUPPORTED_LOCALES / LOCALE_LABELS
+ * and hides it (or its optional wrapper) while only one locale is shipped.
+ */
+export function populateLocaleSelect(selectEl, wrapperEl = null) {
+  if (!selectEl) return;
+  const host = wrapperEl || selectEl;
+  if (SUPPORTED_LOCALES.length <= 1) {
+    host.classList.add('hidden');
+    return;
+  }
+  host.classList.remove('hidden');
+  selectEl.innerHTML = '';
+  for (const code of SUPPORTED_LOCALES) {
+    const opt = document.createElement('option');
+    opt.value = code;
+    opt.textContent = LOCALE_LABELS[code] || code;
+    selectEl.appendChild(opt);
+  }
+  selectEl.value = activeLocale;
+}

@@ -1,0 +1,6 @@
+{
+  "default": "en",
+  "locales": [
+    { "code": "en", "label": "English" }
+  ]
+}

@@ -755,7 +755,8 @@ export function render8BitWayfinder(engine, ctx, next, label) {
   ctx.save();
   ctx.font = 'bold 12px ui-monospace, "Cascadia Mono", "Courier New", monospace';
   const textW = ctx.measureText(label).width;
-  const boxW = Math.ceil(textW + 24);
+  const maxBoxW = Math.max(120, (engine.canvas?.width || 640) - 28);
+  const boxW = Math.min(Math.ceil(textW + 24), maxBoxW);
   const boxH = 28;
   const px = 14;
   const py = 14;
@@ -800,7 +801,7 @@ export function render8BitWayfinder(engine, ctx, next, label) {
   ctx.fillStyle = innerRim;
   ctx.textAlign = 'left';
   ctx.textBaseline = 'middle';
-  ctx.fillText(label, px + 12, py + boxH / 2 + 0.5);
+  ctx.fillText(label, px + 12, py + boxH / 2 + 0.5, Math.max(40, boxW - 24));
   ctx.restore();
 }
 

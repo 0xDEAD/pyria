@@ -1,7 +1,7 @@
 // Interactive Modals: NPC Dialogue, Chest Pickup, Python Trial, Bram's Workshop, Dragon Rescue
 
 import { audio } from './audio.js?v=20261127i';
-import { t, tPlural } from './i18n.js?v=20261130c';
+import { SUPPORTED_LOCALES, populateLocaleSelect, t, tPlural } from './i18n.js?v=20261130c';
 import { music } from './music.js?v=20261127j';
 import { pyRunner } from './pyRunner.js?v=20261130b';
 import { BossArenaRenderer, drawBossPortrait } from './bossArena.js?v=20261130c';
@@ -3605,6 +3605,7 @@ export class ModalManager {
     onToggleMusic,
     onToggleMute,
     onGetHeroCode,
+    onChangeLocale,
   }) {
     const heroName = save?.heroName || 'Code-Tamer';
     const realmName = realm?.name || save?.realmId || t('realm.fallbackName');
@@ -3627,9 +3628,9 @@ export class ModalManager {
       <div class="game-menu-summary">
         <div class="game-menu-hero-name">${escapeHtml(heroName)}</div>
         <div class="game-menu-stats">
-          <span>✦ ${shards} Shards</span>
+          <span>${escapeHtml(t('menu.stats.shards', { count: shards }))}</span>
           <span>·</span>
-          <span>🐉 ${dragons} Dragons</span>
+          <span>${escapeHtml(t('menu.stats.dragons', { count: dragons }))}</span>
         </div>
       </div>
 
@@ -3652,10 +3653,26 @@ export class ModalManager {
         <button id="btn-menu-mute" type="button" class="btn btn-sm btn-ghost">
           ${muted ? t('audio.sfxOff') : t('audio.sfxOn')}
         </button>
+        ${
+          SUPPORTED_LOCALES.length > 1
+            ? `<select id="menu-lang-select" class="lang-select" aria-label="${escapeHtml(t('lang.selectAria'))}"></select>`
+            : ''
+        }
       </div>
       `,
       'modal-compact'
     );
+
+    const menuLangSelect = this.content.querySelector('#menu-lang-select');
+    if (menuLangSelect) {
+      populateLocaleSelect(menuLangSelect);
+      menuLangSelect.addEventListener('change', async (e) => {
+        audio.playClick();
+        const nextLocale = e.target.value;
+        this.close();
+        if (onChangeLocale) await onChangeLocale(nextLocale);
+      });
+    }
 
     this.content.querySelector('#btn-menu-workshop')?.addEventListener('click', () => {
       audio.playClick();
@@ -3674,7 +3691,7 @@ export class ModalManager {
       const btn = this.content.querySelector('#btn-menu-save');
       if (btn) {
         btn.disabled = true;
-        btn.textContent = '💾 Saving...';
+        btn.textContent = t('menu.btn.savingProgress');
       }
       try {
         if (onSaveNow) await onSaveNow();
@@ -3691,7 +3708,7 @@ export class ModalManager {
       const btn = this.content.querySelector('#btn-menu-title');
       if (btn) {
         btn.disabled = true;
-        btn.textContent = 'Saving...';
+        btn.textContent = t('menu.btn.saving');
       }
       this.close();
       if (onReturnToTitle) await onReturnToTitle();

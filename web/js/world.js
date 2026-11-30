@@ -2430,7 +2430,8 @@ export class WorldEngine {
     const dirIdx = ((Math.round(angle / (Math.PI / 4)) % 8) + 8) % 8;
     const arrow = dirs[dirIdx];
     const steps = Math.round(dist);
-    const shortName = next.text.length > 24 ? `${next.text.slice(0, 22)}…` : next.text;
+    const maxNameLen = this.canvas.width < 520 ? 15 : 24;
+    const shortName = next.text.length > maxNameLen ? `${next.text.slice(0, maxNameLen - 2)}…` : next.text;
     const label = this.autoPath
       ? t('nav.hud.walking', { name: shortName, steps })
       : t('nav.hud.walkTo', { arrow, name: shortName, steps });
@@ -2443,7 +2444,8 @@ export class WorldEngine {
     ctx.save();
     ctx.font = 'bold 12px system-ui, -apple-system, sans-serif';
     const textW = ctx.measureText(label).width;
-    const pillW = textW + 22;
+    const maxPillW = Math.max(120, this.canvas.width - 28);
+    const pillW = Math.min(textW + 22, maxPillW);
     const pillH = 26;
     const px = 14;
     const py = 14;
@@ -2494,7 +2496,7 @@ export class WorldEngine {
     ctx.fillStyle = next.kind === 'portal' ? '#bae6fd' : next.kind === 'vault' ? '#fecdd3' : '#fef08a';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText(label, px + 11, py + pillH / 2 + 0.5);
+    ctx.fillText(label, px + 11, py + pillH / 2 + 0.5, Math.max(40, pillW - 22));
     ctx.restore();
   }
 

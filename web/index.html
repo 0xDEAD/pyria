@@ -11,21 +11,27 @@
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <title>Pyria: Return of the Bits</title>
-  <link rel="stylesheet" href="/css/style.css?v=20261130b" />
+  <link rel="stylesheet" href="/css/style.css?v=20261130d" />
 </head>
 <body>
   <div id="app">
     <!-- ==================== SCREEN 1: TITLE & SAVE PICKER ==================== -->
     <section id="screen-title" class="screen active">
       <div class="title-shell">
-        <div id="title-account-bar" class="title-account-bar hidden">
-          <span data-i18n="ui.title-user-pill.signed-in" id="title-user-pill" class="pill pill-blue">👤 Signed In</span>
-          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-            <button data-i18n="ui.hero-link-parent.link-account" id="btn-hero-link-parent" type="button" class="btn btn-sm btn-sky hidden">🔗 Link Account</button>
-            <button data-i18n="ui.hero-signout.switch-hero" id="btn-hero-signout" type="button" class="btn btn-sm btn-ghost hidden">Switch Hero</button>
-            <a data-i18n="ui.title-parents.sign-in" id="btn-title-parents" href="/console" class="btn btn-sm btn-ghost hidden">👤 Sign In</a>
-            <a data-i18n="ui.title-builder.builder" id="btn-title-builder" href="/builder" class="btn btn-sm btn-gold hidden">🛠️ Builder</a>
-            <button data-i18n="ui.account-signout.sign-out" id="btn-account-signout" type="button" class="btn btn-sm btn-ghost hidden">Sign Out</button>
+        <div class="title-top-row">
+          <div id="title-account-bar" class="title-account-bar hidden">
+            <span data-i18n="ui.title-user-pill.signed-in" id="title-user-pill" class="pill pill-blue">👤 Signed In</span>
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <button data-i18n="ui.hero-link-parent.link-account" id="btn-hero-link-parent" type="button" class="btn btn-sm btn-sky hidden">🔗 Link Account</button>
+              <button data-i18n="ui.hero-signout.switch-hero" id="btn-hero-signout" type="button" class="btn btn-sm btn-ghost hidden">Switch Hero</button>
+              <a data-i18n="ui.title-parents.sign-in" id="btn-title-parents" href="/console" class="btn btn-sm btn-ghost hidden">👤 Sign In</a>
+              <a data-i18n="ui.title-builder.builder" id="btn-title-builder" href="/builder" class="btn btn-sm btn-gold hidden">🛠️ Builder</a>
+              <button data-i18n="ui.account-signout.sign-out" id="btn-account-signout" type="button" class="btn btn-sm btn-ghost hidden">Sign Out</button>
+            </div>
+          </div>
+          <div id="title-lang-bar" class="title-lang-bar hidden">
+            <label for="title-lang-select" class="sr-only" data-i18n="lang.label">Language</label>
+            <select id="title-lang-select" class="lang-select" data-i18n-attr="aria-label:lang.selectAria" aria-label="Select language"></select>
           </div>
         </div>
 
@@ -33,7 +39,7 @@
           <div data-i18n="ui.title.python-adventure-rpg" class="title-badge">PYTHON ADVENTURE RPG</div>
           <h1 class="game-title">PYRIA</h1>
           <p data-i18n="ui.title.return-of-the-bits" class="game-subtitle">Return of the Bits</p>
-          <p class="title-blurb">
+          <p id="title-blurb" class="title-blurb">
             Lord Null drained Pyria down to 8-bit pixels! Cast real Python spells alongside your dragon sidekick
             <strong>Pip</strong> to rescue the lost dragons and bring the world back to life.
           </p>
@@ -60,7 +66,7 @@
               <div id="admin-account-bar" class="admin-account-bar hidden">
                 <label data-i18n="ui.admin-account-bar.account" for="admin-account-select" class="hint-sub" style="font-weight:700;">Account:</label>
                 <select id="admin-account-select" class="admin-account-select">
-                  <option value="all">All Accounts</option>
+                  <option data-i18n="admin.allAccounts" value="all">All Accounts</option>
                 </select>
               </div>
               <span data-i18n="ui.saves-count.loading" id="saves-count" class="pill pill-muted">Loading...</span>
@@ -93,10 +99,11 @@
         <header class="screen-topbar">
           <button data-i18n="ui.charcreate-back.back-to-title" id="btn-charcreate-back" class="btn btn-ghost">← Back to Title</button>
           <div class="topbar-title">
-            <span class="pill pill-gold">PROLOGUE</span>
+            <span data-i18n="ui.charcreate.prologue" class="pill pill-gold">PROLOGUE</span>
             <h2 data-i18n="ui.charcreate.forge-your-code-tamer">Forge Your Code-Tamer Hero</h2>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
+            <select id="charcreate-lang-select" class="lang-select hidden" data-i18n-attr="aria-label:lang.selectAria" aria-label="Select language"></select>
             <button data-i18n-attr="title:ui.charcreate-music.title.toggle-background-music" data-i18n="ui.charcreate-music.music-on" id="btn-charcreate-music" class="btn btn-sm btn-ghost" title="Toggle Background Music">
               🎵 Music: On
             </button>
@@ -123,7 +130,7 @@
             </div>
 
             <div id="charcreate-spellbook-box" class="spellbook-box hidden">
-              <h3>Starter Spellbook <span data-i18n="ui.charcreate-spellbook-box.click-any-pill-to" class="hint-sub">(click any pill to insert)</span></h3>
+              <h3><span data-i18n="ui.charcreate.starterSpellbook">Starter Spellbook</span> <span data-i18n="ui.charcreate-spellbook-box.click-any-pill-to" class="hint-sub">(click any pill to insert)</span></h3>
               <div id="charcreate-spellbook" class="spell-pills"></div>
             </div>
           </div>
@@ -140,7 +147,7 @@
             <!-- Visual Hero Forge Panel (Default) -->
             <div id="charcreate-visual-panel" class="visual-forge-panel">
               <div class="forge-field">
-                <label for="cc-name-input" class="forge-label">Hero Name <span data-i18n="ui.charcreate-visual-panel.2-16-characters" class="hint-sub">(2–16 characters)</span></label>
+                <label for="cc-name-input" class="forge-label"><span data-i18n="ui.charcreate.heroName">Hero Name</span> <span data-i18n="ui.charcreate-visual-panel.2-16-characters" class="hint-sub">(2–16 characters)</span></label>
                 <input data-i18n-attr="placeholder:ui.charcreate-visual-panel.placeholder.enter-hero-name"
                   id="cc-name-input"
                   type="text"
@@ -155,7 +162,7 @@
               </div>
 
               <div class="forge-field">
-                <span class="forge-label">Python Experience <span data-i18n="ui.charcreate-visual-panel.calibrates-hints-starter-code" class="hint-sub">(calibrates hints &amp; starter code)</span></span>
+                <span class="forge-label"><span data-i18n="ui.charcreate.pythonExperience">Python Experience</span> <span data-i18n="ui.charcreate-visual-panel.calibrates-hints-starter-code" class="hint-sub">(calibrates hints &amp; starter code)</span></span>
                 <div data-i18n-attr="aria-label:ui.cc-familiarity-options.arialabel.python-experience-level" id="cc-familiarity-options" class="familiarity-options" role="radiogroup" aria-label="Python experience level"></div>
                 <div id="cc-familiarity-summary" class="familiarity-summary"></div>
               </div>
@@ -194,7 +201,7 @@
                   <div id="charcreate-code-gutter" class="code-gutter" aria-hidden="true"></div>
                   <div class="code-textarea-wrap">
                     <div id="charcreate-code-highlights" class="code-line-highlights" aria-hidden="true"></div>
-                    <textarea id="charcreate-code" class="code-editor" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" inputmode="text" placeholder="Type Python hero calls like set_name(&quot;Rowan&quot;)..."></textarea>
+                    <textarea id="charcreate-code" class="code-editor" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" inputmode="text" data-i18n-attr="placeholder:ui.charcreate.placeholderCode" placeholder="Type Python hero calls like set_name(&quot;Rowan&quot;)..."></textarea>
                   </div>
                 </div>
               </div>
@@ -206,7 +213,7 @@
 
               <div id="charcreate-output" class="pip-console">
                 <div data-i18n="ui.charcreate-output.pip-says" class="pip-console-header">🐉 Pip says:</div>
-                <div class="pip-console-body">
+                <div id="charcreate-pip-intro" class="pip-console-body">
                   Try changing the name, skin, hair, or tunic inside the quotes and press <strong data-i18n="ui.charcreate-output.run-python">Run Python</strong>!
                   Include <code>confirm_hero()</code> when you're ready to enter Whispering Meadow!
                 </div>
@@ -338,6 +345,6 @@
     </div>
   </div>
 
-  <script type="module" src="/js/main.js?v=20261130c"></script>
+  <script type="module" src="/js/main.js?v=20261130d"></script>
 </body>
 </html>

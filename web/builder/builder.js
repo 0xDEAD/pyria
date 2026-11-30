@@ -1,6 +1,13 @@
 // Pyria Parent & Builder Console — Live Progress Stream, Difficulty Tuning & Story Editor
 
 import { renderQrSvg } from '/js/qr.js?v=20261127n';
+import {
+  initI18n,
+  t,
+  applyDomTranslations,
+  populateLocaleSelect,
+  onLocaleChange,
+} from './builderI18n.js?v=20261130a';
 
 const POLL_INTERVAL_MS = 2500;
 const PASSCODE_STORAGE_KEY = 'pyria_builder_passcode';
@@ -106,17 +113,17 @@ function showToast(msg, isError = false) {
 }
 
 function formatRelativeTime(iso) {
-  if (!iso) return 'never';
+  if (!iso) return t('time.never');
   const ts = Date.parse(iso);
   if (Number.isNaN(ts)) return iso;
   const diffSec = Math.max(0, Math.floor((Date.now() - ts) / 1000));
-  if (diffSec < 5) return 'just now';
-  if (diffSec < 60) return `${diffSec}s ago`;
+  if (diffSec < 5) return t('time.justNow');
+  if (diffSec < 60) return t('time.secondsAgo', { n: diffSec });
   const min = Math.floor(diffSec / 60);
-  if (min < 60) return `${min}m ago`;
+  if (min < 60) return t('time.minutesAgo', { n: min });
   const hr = Math.floor(min / 60);
-  if (hr < 24) return `${hr}h ago`;
-  return `${Math.floor(hr / 24)}d ago`;
+  if (hr < 24) return t('time.hoursAgo', { n: hr });
+  return t('time.daysAgo', { n: Math.floor(hr / 24) });
 }
 
 function formatClockTime(iso) {
@@ -124,6 +131,14 @@ function formatClockTime(iso) {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return '';
   return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+}
+
+function formatDifficultyLabel(mode) {
+  if (mode === 'explorer') return t('common.difficulty.explorer');
+  if (mode === 'standard') return t('common.difficulty.standard');
+  if (mode === 'challenge') return t('common.difficulty.challenge');
+  const s = String(mode || 'standard');
+  return s.charAt(0).toUpperCase() + s.slice(1);
 }
 
 // ==================== API CLIENT ====================
@@ -139,12 +154,12 @@ async function apiFetch(url, options = {}) {
   const res = await fetch(url, { cache: 'no-store', ...options, headers });
   if (isLocal && (res.status === 401 || res.status === 403)) {
     $('#passcode-bar')?.classList.remove('hidden');
-    throw new Error('Builder passcode required');
+    throw new Error(t('passcode.requiredError'));
   }
   if (!isLocal && (res.status === 401 || res.status === 403)) {
     setLivePolling(false);
     showCloudflareSignInScreen();
-    throw new Error('Parent sign-in required');
+    throw new Error(t('signin.requiredError'));
   }
   if (!res.ok) {
     let detail = `${res.status} ${res.statusText}`;
@@ -214,6 +229,7 @@ function openConsoleModal(html, extraClass = '') {
 }
 
 function openOneTimeHeroCodeModal({ heroName, heroCode, playToken = '', title, note }) {
+  const safeHeroName = heroName || t('common.heroFallback');
   const playUrl = playToken
     ? `${window.location.origin}/?play=${encodeURIComponent(playToken)}`
     : '';
@@ -223,7 +239,7 @@ function openOneTimeHeroCodeModal({ heroName, heroCode, playToken = '', title, n
       qrSvg = renderQrSvg(playUrl, {
         size: 180,
         quietZone: 4,
-        label: `Scan on your child's device to play as ${heroName || 'Hero'}`,
+        label: t('modals.oneTimeCode.qrLabel', { heroName: safeHeroName }),
       });
     } catch {
       qrSvg = '';
@@ -232,22 +248,22 @@ function openOneTimeHeroCodeModal({ heroName, heroCode, playToken = '', title, n
 
   openConsoleModal(`
     <div class="console-modal-header">
-      <h2>${escapeHtml(title || '🔑 Hero Code Created')}</h2>
+      <h2>${escapeHtml(title || t('modals.oneTimeCode.defaultTitle'))}</h2>
       <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
     </div>
     <p class="muted-text" style="margin:0;">
-      Hero: <strong style="color:var(--text-main);">${escapeHtml(heroName || 'Hero')}</strong>
+      ${escapeHtml(t('modals.oneTimeCode.heroLabel'))} <strong style="color:var(--text-main);">${escapeHtml(safeHeroName)}</strong>
     </p>
     ${
       playUrl && qrSvg
         ? `
         <div style="display:flex; flex-direction:column; align-items:center; gap:8px; padding:12px; border-radius:12px; background:rgba(56,189,248,0.08); border:1.5px solid rgba(56,189,248,0.38); text-align:center;">
           <div style="font-size:12px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; color:var(--accent-sky);">
-            📱 Scan on Another Device to Play
+            ${escapeHtml(t('modals.oneTimeCode.scanHeading'))}
           </div>
           <div class="console-qr-card">${qrSvg}</div>
           <div class="muted-text" style="font-size:12px; margin:0;">
-            Quick-play QR valid for 15 minutes
+            ${escapeHtml(t('modals.oneTimeCode.qrValidNote'))}
           </div>
         </div>
         `
@@ -256,22 +272,19 @@ function openOneTimeHeroCodeModal({ heroName, heroCode, playToken = '', title, n
     <div class="console-code-box">
       <div id="console-onetime-code" class="console-code-display"></div>
       <div style="display:flex; gap:8px; flex-wrap:wrap; justify-content:center;">
-        <button id="btn-console-copy-code" type="button" class="btn btn-sm btn-gold">📋 Copy Code</button>
+        <button id="btn-console-copy-code" type="button" class="btn btn-sm btn-gold">${escapeHtml(t('modals.oneTimeCode.copyCodeBtn'))}</button>
         ${
           playUrl
-            ? '<button id="btn-console-copy-play-link" type="button" class="btn btn-sm btn-sky">🔗 Copy Play Link</button>'
+            ? `<button id="btn-console-copy-play-link" type="button" class="btn btn-sm btn-sky">${escapeHtml(t('modals.oneTimeCode.copyLinkBtn'))}</button>`
             : ''
         }
       </div>
     </div>
     <p class="muted-text" style="margin:0;">
-      ${escapeHtml(
-        note ||
-          'Shown once — scan on another device or save the code to type under "Enter Hero Code". You can generate a new code anytime.'
-      )}
+      ${escapeHtml(note || t('modals.oneTimeCode.defaultNote'))}
     </p>
     <div class="console-modal-footer">
-      <button type="button" class="btn btn-primary" data-close-modal>Done</button>
+      <button type="button" class="btn btn-primary" data-close-modal>${escapeHtml(t('common.done'))}</button>
     </div>
   `);
 
@@ -293,7 +306,7 @@ function openOneTimeHeroCodeModal({ heroName, heroCode, playToken = '', title, n
         document.execCommand('copy');
         btn.textContent = successLabel;
       } catch {
-        btn.textContent = 'Select & Copy Above';
+        btn.textContent = t('modals.oneTimeCode.selectAndCopy');
       }
       ta.remove();
     }
@@ -301,56 +314,56 @@ function openOneTimeHeroCodeModal({ heroName, heroCode, playToken = '', title, n
 
   const copyBtn = $('#btn-console-copy-code');
   copyBtn?.addEventListener('click', () => {
-    copyTextWithFeedback(copyBtn, String(heroCode || ''), '✓ Code Copied!');
+    copyTextWithFeedback(copyBtn, String(heroCode || ''), t('modals.oneTimeCode.codeCopied'));
   });
 
   const copyLinkBtn = $('#btn-console-copy-play-link');
   copyLinkBtn?.addEventListener('click', () => {
-    copyTextWithFeedback(copyLinkBtn, playUrl, '✓ Link Copied!');
+    copyTextWithFeedback(copyLinkBtn, playUrl, t('modals.oneTimeCode.linkCopied'));
   });
 }
 
 function openAddChildHeroModal() {
   openConsoleModal(`
     <div class="console-modal-header">
-      <h2>✨ Add Hero</h2>
+      <h2>${escapeHtml(t('modals.addHero.title'))}</h2>
       <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
     </div>
     <div class="field">
-      <label for="add-hero-name">Hero Name (2–24 characters)</label>
-      <input id="add-hero-name" type="text" class="input" maxlength="24" placeholder="e.g. Rowan" autocomplete="off" />
+      <label for="add-hero-name">${escapeHtml(t('modals.addHero.nameLabel'))}</label>
+      <input id="add-hero-name" type="text" class="input" maxlength="24" placeholder="${escapeHtml(t('modals.addHero.namePlaceholder'))}" autocomplete="off" />
     </div>
     <div class="form-grid">
       <div class="field">
-        <label for="add-hero-diff">Difficulty</label>
+        <label for="add-hero-diff">${escapeHtml(t('modals.addHero.difficultyLabel'))}</label>
         <select id="add-hero-diff" class="input">
-          <option value="explorer">Explorer</option>
-          <option value="standard" selected>Standard</option>
-          <option value="challenge">Challenge</option>
+          <option value="explorer">${escapeHtml(t('common.difficulty.explorer'))}</option>
+          <option value="standard" selected>${escapeHtml(t('common.difficulty.standard'))}</option>
+          <option value="challenge">${escapeHtml(t('common.difficulty.challenge'))}</option>
         </select>
       </div>
       <div class="field">
-        <label for="add-hero-hints">Max Pip Hints</label>
+        <label for="add-hero-hints">${escapeHtml(t('modals.addHero.maxHintsLabel'))}</label>
         <select id="add-hero-hints" class="input">
-          <option value="0">0 (No hints)</option>
-          <option value="1">1 (Nudge)</option>
-          <option value="2">2 (Pattern)</option>
-          <option value="3" selected>3 (Full)</option>
+          <option value="0">${escapeHtml(t('common.hints.none'))}</option>
+          <option value="1">${escapeHtml(t('common.hints.nudge'))}</option>
+          <option value="2">${escapeHtml(t('common.hints.pattern'))}</option>
+          <option value="3" selected>${escapeHtml(t('common.hints.full'))}</option>
         </select>
       </div>
     </div>
     <div class="field">
-      <label for="add-hero-tracebacks">Python Tracebacks</label>
+      <label for="add-hero-tracebacks">${escapeHtml(t('modals.addHero.tracebacksLabel'))}</label>
       <select id="add-hero-tracebacks" class="input">
-        <option value="" selected>Auto (On in Realm 7+)</option>
-        <option value="true">Always Show</option>
-        <option value="false">Always Hide</option>
+        <option value="" selected>${escapeHtml(t('common.tracebacks.auto'))}</option>
+        <option value="true">${escapeHtml(t('common.tracebacks.alwaysShow'))}</option>
+        <option value="false">${escapeHtml(t('common.tracebacks.alwaysHide'))}</option>
       </select>
     </div>
     <div id="add-hero-error" class="console-error-msg hidden"></div>
     <div class="console-modal-footer">
-      <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
-      <button id="btn-submit-add-hero" type="button" class="btn btn-primary">Create Hero &amp; Code</button>
+      <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('common.cancel'))}</button>
+      <button id="btn-submit-add-hero" type="button" class="btn btn-primary">${escapeHtml(t('modals.addHero.submitBtn'))}</button>
     </div>
   `);
 
@@ -363,14 +376,14 @@ function openAddChildHeroModal() {
     const heroName = String(nameEl?.value || '').trim();
     if (heroName.length < 2 || heroName.length > 24) {
       if (errEl) {
-        errEl.textContent = 'Hero name must be between 2 and 24 characters.';
+        errEl.textContent = t('modals.addHero.nameLengthError');
         errEl.classList.remove('hidden');
       }
       return;
     }
     if (errEl) errEl.classList.add('hidden');
     submitBtn.disabled = true;
-    submitBtn.textContent = 'Creating...';
+    submitBtn.textContent = t('modals.addHero.creating');
     try {
       const tbChoice = $('#add-hero-tracebacks')?.value ?? '';
       const heroPrefs = {
@@ -392,15 +405,15 @@ function openAddChildHeroModal() {
         heroName: res.save?.heroName || heroName,
         heroCode: res.heroCode,
         playToken: res.playToken || '',
-        title: '🔑 Hero Created!',
+        title: t('modals.oneTimeCode.createdTitle'),
       });
     } catch (err) {
       if (errEl) {
-        errEl.textContent = err.message || 'Could not create hero.';
+        errEl.textContent = err.message || t('modals.addHero.createError');
         errEl.classList.remove('hidden');
       }
       submitBtn.disabled = false;
-      submitBtn.textContent = 'Create Hero & Code';
+      submitBtn.textContent = t('modals.addHero.submitBtn');
     }
   };
 
@@ -416,21 +429,21 @@ function openAddChildHeroModal() {
 function openClaimHeroModal() {
   openConsoleModal(`
     <div class="console-modal-header">
-      <h2>🔗 Link Existing Hero Code</h2>
+      <h2>${escapeHtml(t('modals.claimHero.title'))}</h2>
       <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
     </div>
     <p class="muted-text" style="margin:0;">
-      Enter a Hero Code to link that hero to your account.
+      ${escapeHtml(t('modals.claimHero.description'))}
     </p>
     <div class="field">
-      <label for="claim-hero-code">Hero Code</label>
-      <input id="claim-hero-code" type="text" class="input input-mono" maxlength="40" placeholder="EMBER-DRAGON-482103" autocomplete="off" />
-      <div class="muted-text" style="font-size:12px; margin-top:4px;">Dashes optional — spaces or no dashes work too.</div>
+      <label for="claim-hero-code">${escapeHtml(t('modals.claimHero.codeLabel'))}</label>
+      <input id="claim-hero-code" type="text" class="input input-mono" maxlength="40" placeholder="${escapeHtml(t('modals.claimHero.codePlaceholder'))}" autocomplete="off" />
+      <div class="muted-text" style="font-size:12px; margin-top:4px;">${escapeHtml(t('modals.claimHero.dashesNote'))}</div>
     </div>
     <div id="claim-hero-error" class="console-error-msg hidden"></div>
     <div class="console-modal-footer">
-      <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
-      <button id="btn-submit-claim-hero" type="button" class="btn btn-sky">Link Hero</button>
+      <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('common.cancel'))}</button>
+      <button id="btn-submit-claim-hero" type="button" class="btn btn-sky">${escapeHtml(t('modals.claimHero.submitBtn'))}</button>
     </div>
   `);
 
@@ -443,29 +456,33 @@ function openClaimHeroModal() {
     const heroCode = String(codeEl?.value || '').trim().toUpperCase();
     if (!heroCode) {
       if (errEl) {
-        errEl.textContent = 'Please enter a Hero Code.';
+        errEl.textContent = t('modals.claimHero.enterCodeError');
         errEl.classList.remove('hidden');
       }
       return;
     }
     if (errEl) errEl.classList.add('hidden');
     submitBtn.disabled = true;
-    submitBtn.textContent = 'Linking...';
+    submitBtn.textContent = t('modals.claimHero.linking');
     try {
       const res = await apiFetch('/api/console/claim-hero', {
         method: 'POST',
         body: JSON.stringify({ heroCode }),
       });
       closeConsoleModal();
-      showToast(`Linked hero "${res.save?.heroName || 'Hero'}" to your console!`);
+      showToast(
+        t('modals.claimHero.linkedToast', {
+          name: res.save?.heroName || t('common.heroFallback'),
+        })
+      );
       await loadProgressFull();
     } catch (err) {
       if (errEl) {
-        errEl.textContent = err.message || 'Could not link Hero Code.';
+        errEl.textContent = err.message || t('modals.claimHero.claimError');
         errEl.classList.remove('hidden');
       }
       submitBtn.disabled = false;
-      submitBtn.textContent = 'Link Hero';
+      submitBtn.textContent = t('modals.claimHero.submitBtn');
     }
   };
 
@@ -487,43 +504,43 @@ function openHeroPreferencesModal(save) {
 
   openConsoleModal(`
     <div class="console-modal-header">
-      <h2>⚙️ Learning Settings</h2>
+      <h2>${escapeHtml(t('modals.heroPrefs.title'))}</h2>
       <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
     </div>
     <p class="muted-text" style="margin:0;">
-      Customize Python difficulty and Pip hints for <strong style="color:var(--text-main);">${escapeHtml(save.heroName || 'Hero')}</strong>.
+      ${t('modals.heroPrefs.description', { heroName: escapeHtml(save.heroName || t('common.heroFallback')) })}
     </p>
     <div class="form-grid">
       <div class="field">
-        <label for="pref-modal-diff">Difficulty</label>
+        <label for="pref-modal-diff">${escapeHtml(t('modals.heroPrefs.difficultyLabel'))}</label>
         <select id="pref-modal-diff" class="input">
-          <option value="explorer" ${prefDiff === 'explorer' ? 'selected' : ''}>Explorer</option>
-          <option value="standard" ${prefDiff === 'standard' ? 'selected' : ''}>Standard</option>
-          <option value="challenge" ${prefDiff === 'challenge' ? 'selected' : ''}>Challenge</option>
+          <option value="explorer" ${prefDiff === 'explorer' ? 'selected' : ''}>${escapeHtml(t('common.difficulty.explorer'))}</option>
+          <option value="standard" ${prefDiff === 'standard' ? 'selected' : ''}>${escapeHtml(t('common.difficulty.standard'))}</option>
+          <option value="challenge" ${prefDiff === 'challenge' ? 'selected' : ''}>${escapeHtml(t('common.difficulty.challenge'))}</option>
         </select>
       </div>
       <div class="field">
-        <label for="pref-modal-hints">Max Pip Hints</label>
+        <label for="pref-modal-hints">${escapeHtml(t('modals.heroPrefs.maxHintsLabel'))}</label>
         <select id="pref-modal-hints" class="input">
-          <option value="0" ${prefHints === 0 ? 'selected' : ''}>0 (No hints)</option>
-          <option value="1" ${prefHints === 1 ? 'selected' : ''}>1 (Nudge)</option>
-          <option value="2" ${prefHints === 2 ? 'selected' : ''}>2 (Pattern)</option>
-          <option value="3" ${prefHints === 3 ? 'selected' : ''}>3 (Full)</option>
+          <option value="0" ${prefHints === 0 ? 'selected' : ''}>${escapeHtml(t('common.hints.none'))}</option>
+          <option value="1" ${prefHints === 1 ? 'selected' : ''}>${escapeHtml(t('common.hints.nudge'))}</option>
+          <option value="2" ${prefHints === 2 ? 'selected' : ''}>${escapeHtml(t('common.hints.pattern'))}</option>
+          <option value="3" ${prefHints === 3 ? 'selected' : ''}>${escapeHtml(t('common.hints.full'))}</option>
         </select>
       </div>
     </div>
     <div class="field">
-      <label for="pref-modal-tracebacks">Python Tracebacks</label>
+      <label for="pref-modal-tracebacks">${escapeHtml(t('modals.heroPrefs.tracebacksLabel'))}</label>
       <select id="pref-modal-tracebacks" class="input">
-        <option value="" ${prefTbVal === '' ? 'selected' : ''}>Auto (On in Realm 7+)</option>
-        <option value="true" ${prefTbVal === 'true' ? 'selected' : ''}>Always Show</option>
-        <option value="false" ${prefTbVal === 'false' ? 'selected' : ''}>Always Hide</option>
+        <option value="" ${prefTbVal === '' ? 'selected' : ''}>${escapeHtml(t('common.tracebacks.auto'))}</option>
+        <option value="true" ${prefTbVal === 'true' ? 'selected' : ''}>${escapeHtml(t('common.tracebacks.alwaysShow'))}</option>
+        <option value="false" ${prefTbVal === 'false' ? 'selected' : ''}>${escapeHtml(t('common.tracebacks.alwaysHide'))}</option>
       </select>
     </div>
     <div id="pref-modal-error" class="console-error-msg hidden"></div>
     <div class="console-modal-footer">
-      <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
-      <button id="btn-submit-hero-prefs" type="button" class="btn btn-primary">Save Settings</button>
+      <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('common.cancel'))}</button>
+      <button id="btn-submit-hero-prefs" type="button" class="btn btn-primary">${escapeHtml(t('modals.heroPrefs.submitBtn'))}</button>
     </div>
   `);
 
@@ -539,22 +556,22 @@ function openHeroPreferencesModal(save) {
     }
     if (errEl) errEl.classList.add('hidden');
     submitBtn.disabled = true;
-    submitBtn.textContent = 'Saving...';
+    submitBtn.textContent = t('common.saving');
     try {
       await apiFetch(`/api/console/saves/${encodeURIComponent(save.id)}/preferences`, {
         method: 'PUT',
         body: JSON.stringify(prefPayload),
       });
       closeConsoleModal();
-      showToast(`Saved settings for "${save.heroName}"!`);
+      showToast(t('modals.heroPrefs.savedToast', { name: save.heroName }));
       await loadProgressFull();
     } catch (err) {
       if (errEl) {
-        errEl.textContent = err.message || 'Could not save settings.';
+        errEl.textContent = err.message || t('modals.heroPrefs.saveError');
         errEl.classList.remove('hidden');
       }
       submitBtn.disabled = false;
-      submitBtn.textContent = 'Save Settings';
+      submitBtn.textContent = t('modals.heroPrefs.submitBtn');
     }
   });
 }
@@ -563,20 +580,20 @@ function openRenameHeroModal(save) {
   const initialName = String(save?.heroName || '').trim();
   openConsoleModal(`
     <div class="console-modal-header">
-      <h2>✏️ Rename Hero</h2>
+      <h2>${escapeHtml(t('modals.renameHero.title'))}</h2>
       <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
     </div>
     <p class="muted-text" style="margin:0;">
-      Enter a new name for <strong style="color:var(--text-main);">${escapeHtml(initialName || 'Hero')}</strong> (2–24 characters):
+      ${t('modals.renameHero.description', { heroName: escapeHtml(initialName || t('common.heroFallback')) })}
     </p>
     <div class="field">
-      <label for="rename-hero-name">Hero Name</label>
-      <input id="rename-hero-name" type="text" class="input" value="${escapeHtml(initialName)}" minlength="2" maxlength="24" placeholder="Hero name..." autocomplete="off" />
+      <label for="rename-hero-name">${escapeHtml(t('modals.renameHero.nameLabel'))}</label>
+      <input id="rename-hero-name" type="text" class="input" value="${escapeHtml(initialName)}" minlength="2" maxlength="24" placeholder="${escapeHtml(t('modals.renameHero.namePlaceholder'))}" autocomplete="off" />
     </div>
     <div id="rename-hero-error" class="console-error-msg hidden"></div>
     <div class="console-modal-footer">
-      <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
-      <button id="btn-submit-rename-hero" type="button" class="btn btn-primary">Save Name</button>
+      <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('common.cancel'))}</button>
+      <button id="btn-submit-rename-hero" type="button" class="btn btn-primary">${escapeHtml(t('modals.renameHero.submitBtn'))}</button>
     </div>
   `);
 
@@ -593,7 +610,7 @@ function openRenameHeroModal(save) {
     const charCount = Array.from(heroName).length;
     if (charCount < 2 || charCount > 24) {
       if (errEl) {
-        errEl.textContent = 'Hero name must be between 2 and 24 characters.';
+        errEl.textContent = t('modals.renameHero.nameLengthError');
         errEl.classList.remove('hidden');
       }
       return;
@@ -604,7 +621,7 @@ function openRenameHeroModal(save) {
     }
     if (errEl) errEl.classList.add('hidden');
     submitBtn.disabled = true;
-    submitBtn.textContent = 'Saving...';
+    submitBtn.textContent = t('common.saving');
     try {
       if (state.mode === 'cloudflare') {
         await apiFetch(`/api/console/saves/${encodeURIComponent(save.id)}/rename`, {
@@ -629,15 +646,15 @@ function openRenameHeroModal(save) {
         });
       }
       closeConsoleModal();
-      showToast(`Renamed hero to "${heroName}"!`);
+      showToast(t('modals.renameHero.renamedToast', { name: heroName }));
       await loadProgressFull();
     } catch (err) {
       if (errEl) {
-        errEl.textContent = err.message || 'Could not rename hero.';
+        errEl.textContent = err.message || t('modals.renameHero.renameError');
         errEl.classList.remove('hidden');
       }
       submitBtn.disabled = false;
-      submitBtn.textContent = 'Save Name';
+      submitBtn.textContent = t('modals.renameHero.submitBtn');
     }
   };
 
@@ -653,20 +670,20 @@ function openRenameHeroModal(save) {
 function openAssignOwnerModal(save) {
   openConsoleModal(`
     <div class="console-modal-header">
-      <h2>👤 Assign Owner (Admin)</h2>
+      <h2>${escapeHtml(t('modals.assignOwner.title'))}</h2>
       <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
     </div>
     <p class="muted-text" style="margin:0;">
-      Reassign <strong style="color:var(--text-main);">${escapeHtml(save.heroName || 'Hero')}</strong> to a parent account email:
+      ${t('modals.assignOwner.description', { heroName: escapeHtml(save.heroName || t('common.heroFallback')) })}
     </p>
     <div class="field">
-      <label for="assign-owner-email">Owner Email</label>
-      <input id="assign-owner-email" type="email" class="input" value="${escapeHtml(save.ownerEmail || '')}" placeholder="parent@example.com" autocomplete="off" />
+      <label for="assign-owner-email">${escapeHtml(t('modals.assignOwner.emailLabel'))}</label>
+      <input id="assign-owner-email" type="email" class="input" value="${escapeHtml(save.ownerEmail || '')}" placeholder="${escapeHtml(t('modals.assignOwner.emailPlaceholder'))}" autocomplete="off" />
     </div>
     <div id="assign-owner-error" class="console-error-msg hidden"></div>
     <div class="console-modal-footer">
-      <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
-      <button id="btn-submit-assign-owner" type="button" class="btn btn-gold">Save Owner</button>
+      <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('common.cancel'))}</button>
+      <button id="btn-submit-assign-owner" type="button" class="btn btn-gold">${escapeHtml(t('modals.assignOwner.submitBtn'))}</button>
     </div>
   `);
 
@@ -679,29 +696,29 @@ function openAssignOwnerModal(save) {
     const ownerEmail = String(emailEl?.value || '').trim().toLowerCase();
     if (!ownerEmail) {
       if (errEl) {
-        errEl.textContent = 'Please enter a valid owner email.';
+        errEl.textContent = t('modals.assignOwner.invalidEmailError');
         errEl.classList.remove('hidden');
       }
       return;
     }
     if (errEl) errEl.classList.add('hidden');
     submitBtn.disabled = true;
-    submitBtn.textContent = 'Saving...';
+    submitBtn.textContent = t('common.saving');
     try {
       await apiFetch(`/api/console/saves/${encodeURIComponent(save.id)}/assign-owner`, {
         method: 'POST',
         body: JSON.stringify({ ownerEmail }),
       });
       closeConsoleModal();
-      showToast(`Assigned "${save.heroName}" to ${ownerEmail}`);
+      showToast(t('modals.assignOwner.assignedToast', { name: save.heroName, email: ownerEmail }));
       await loadProgressFull();
     } catch (err) {
       if (errEl) {
-        errEl.textContent = err.message || 'Could not assign owner.';
+        errEl.textContent = err.message || t('modals.assignOwner.assignError');
         errEl.classList.remove('hidden');
       }
       submitBtn.disabled = false;
-      submitBtn.textContent = 'Save Owner';
+      submitBtn.textContent = t('modals.assignOwner.submitBtn');
     }
   });
 }
@@ -741,7 +758,7 @@ function renderSummaryStrip() {
   $('#kpi-attempts').textContent = String(s.totalAttempts ?? 0);
   const passRate = s.totalAttempts > 0 && Number.isFinite(s.passRate)
     ? `${Math.round(s.passRate)}%`
-    : '—';
+    : t('common.dash');
   $('#kpi-passrate').textContent = passRate;
   $('#kpi-hints').textContent = String(s.totalHintsUsed ?? 0);
   $('#kpi-dragons').textContent = String(s.totalDragonsRescued ?? 0);
@@ -762,7 +779,7 @@ function populateAccountFilter() {
     if (s.ownerEmail) set.add(s.ownerEmail);
   }
   const sorted = [...set].filter(Boolean).sort();
-  const opts = ['<option value="all">All Accounts</option>'];
+  const opts = [`<option value="all">${escapeHtml(t('controls.allAccounts'))}</option>`];
   for (const email of sorted) {
     opts.push(`<option value="${escapeHtml(email)}">${escapeHtml(email)}</option>`);
   }
@@ -781,8 +798,8 @@ function renderHeroCards() {
   if (!visibleSaves.length) {
     listEl.innerHTML =
       state.mode === 'cloudflare'
-        ? '<div class="empty-state">No heroes linked yet. Click <strong>+ Add Child Hero</strong> to create a Hero Code, or <strong>🔗 Link Hero Code</strong> to claim a child\'s existing hero!</div>'
-        : '<div class="empty-state">No saved heroes yet for this account. Launch <a href="/" style="color:var(--accent-sky);">Pyria</a> and forge a hero to see live progress here!</div>';
+        ? `<div class="empty-state">${t('live.noHeroesCloudflare')}</div>`
+        : `<div class="empty-state">${t('live.noHeroesLocal')}</div>`;
     return;
   }
 
@@ -808,24 +825,30 @@ function renderHeroCards() {
       const dragons = Array.isArray(st.rescuedDragons) ? st.rescuedDragons : [];
       const attemptCount = Number(stats.attemptCount) || 0;
       const passCount = Number(stats.passCount) || 0;
-      const passPct = attemptCount > 0 ? `${Math.round((passCount / attemptCount) * 100)}%` : '—';
+      const passPct = attemptCount > 0 ? `${Math.round((passCount / attemptCount) * 100)}%` : t('common.dash');
       const hintsUsed = Number(stats.totalHintsUsed) || 0;
       const lastActive = stats.lastActive || save.updatedAt;
       const isSelected = state.selectedHeroId === save.id;
 
-      const diffLabel = prefDiff.charAt(0).toUpperCase() + prefDiff.slice(1);
+      const diffLabel = formatDifficultyLabel(prefDiff);
+      const heroSettingsSummary = t('live.heroSettingsPill', {
+        difficulty: diffLabel,
+        count: prefHints,
+        hintWord: prefHints === 1 ? t('live.hintSingular') : t('live.hintPlural'),
+        tracebacks: prefTracebacks ? t('live.tracebacksSuffix') : '',
+      });
       const consoleControlsHtml =
         state.mode === 'cloudflare'
           ? `
             <div class="hero-card-console-controls" data-stop-card-click>
               <div class="hero-console-actions-row">
-                <span class="pill pill-muted">⚙️ ${escapeHtml(diffLabel)} · ${prefHints} ${prefHints === 1 ? 'Hint' : 'Hints'}${prefTracebacks ? ' · Tracebacks' : ''}</span>
-                <button type="button" class="btn btn-sm btn-ghost btn-rename-hero" data-save-id="${escapeHtml(save.id)}">✏️ Rename</button>
-                <button type="button" class="btn btn-sm btn-primary btn-edit-hero-prefs" data-save-id="${escapeHtml(save.id)}">⚙️ Settings</button>
-                <button type="button" class="btn btn-sm btn-gold btn-rotate-hero-code" data-save-id="${escapeHtml(save.id)}">🔄 Rotate / Revoke Code</button>
+                <span class="pill pill-muted">${escapeHtml(heroSettingsSummary)}</span>
+                <button type="button" class="btn btn-sm btn-ghost btn-rename-hero" data-save-id="${escapeHtml(save.id)}">${escapeHtml(t('live.renameBtn'))}</button>
+                <button type="button" class="btn btn-sm btn-primary btn-edit-hero-prefs" data-save-id="${escapeHtml(save.id)}">${escapeHtml(t('live.settingsBtn'))}</button>
+                <button type="button" class="btn btn-sm btn-gold btn-rotate-hero-code" data-save-id="${escapeHtml(save.id)}">${escapeHtml(t('live.rotateCodeBtn'))}</button>
                 ${
                   state.isAdmin
-                    ? `<button type="button" class="btn btn-sm btn-ghost btn-assign-hero-owner" data-save-id="${escapeHtml(save.id)}">👤 Assign Owner</button>`
+                    ? `<button type="button" class="btn btn-sm btn-ghost btn-assign-hero-owner" data-save-id="${escapeHtml(save.id)}">${escapeHtml(t('live.assignOwnerBtn'))}</button>`
                     : ''
                 }
               </div>
@@ -834,7 +857,7 @@ function renderHeroCards() {
           : `
             <div class="hero-card-console-controls" data-stop-card-click>
               <div class="hero-console-actions-row">
-                <button type="button" class="btn btn-sm btn-ghost btn-rename-hero" data-save-id="${escapeHtml(save.id)}">✏️ Rename</button>
+                <button type="button" class="btn btn-sm btn-ghost btn-rename-hero" data-save-id="${escapeHtml(save.id)}">${escapeHtml(t('live.renameBtn'))}</button>
               </div>
             </div>
           `;
@@ -843,8 +866,8 @@ function renderHeroCards() {
         <div class="hero-card ${isSelected ? 'selected' : ''}" data-save-id="${escapeHtml(save.id)}">
           <div class="hero-card-top">
             <div>
-              <div class="hero-card-name">${escapeHtml(save.heroName || st.heroName || 'Hero')}</div>
-              <div class="hint-sub">${escapeHtml(era?.name || '8-Bit Era')} · ${escapeHtml(realm?.name || realmId)}</div>
+              <div class="hero-card-name">${escapeHtml(save.heroName || st.heroName || t('common.heroFallback'))}</div>
+              <div class="hint-sub">${escapeHtml(era?.name || t('live.eraFallback'))} · ${escapeHtml(realm?.name || realmId)}</div>
               ${save.ownerEmail ? `<span class="pill pill-blue" style="margin-top:4px;">👤 ${escapeHtml(save.ownerEmail)}</span>` : ''}
             </div>
             <span class="pill pill-muted">${escapeHtml(formatRelativeTime(lastActive))}</span>
@@ -852,7 +875,7 @@ function renderHeroCards() {
 
           <div>
             <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:4px;">
-              <span>Trials Solved</span>
+              <span>${escapeHtml(t('live.trialsSolved'))}</span>
               <strong>${solvedCount} / ${totalRealmTrials}</strong>
             </div>
             <div class="progress-bar-track">
@@ -861,10 +884,10 @@ function renderHeroCards() {
           </div>
 
           <div class="hero-card-stats">
-            <span class="pill pill-gold">✦ ${shards} Shards</span>
-            <span class="pill pill-green">🐉 ${dragons.length} Dragons</span>
-            <span class="pill pill-blue">Pass: ${passPct} (${passCount}/${attemptCount})</span>
-            <span class="pill pill-violet">💡 Hints: ${hintsUsed}</span>
+            <span class="pill pill-gold">${escapeHtml(t('live.shardsPill', { count: shards }))}</span>
+            <span class="pill pill-green">${escapeHtml(t('live.dragonsPill', { count: dragons.length }))}</span>
+            <span class="pill pill-blue">${escapeHtml(t('live.passPill', { pct: passPct, passed: passCount, attempts: attemptCount }))}</span>
+            <span class="pill pill-violet">${escapeHtml(t('live.hintsPill', { count: hintsUsed }))}</span>
           </div>
           ${consoleControlsHtml}
         </div>
@@ -900,26 +923,26 @@ function renderHeroCards() {
       if (!save) return;
       openConsoleModal(`
         <div class="console-modal-header">
-          <h2>🔄 Rotate Hero Code?</h2>
+          <h2>${escapeHtml(t('modals.rotateCode.title'))}</h2>
           <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
         </div>
         <p class="muted-text" style="margin:0;">
-          Generate a new Hero Code for <strong style="color:var(--text-main);">${escapeHtml(save.heroName)}</strong>?
+          ${t('modals.rotateCode.prompt', { heroName: escapeHtml(save.heroName) })}
         </p>
         <p class="muted-text" style="margin:0;">
-          This will immediately sign out any device using the old code. Progress stays safe in the cloud.
+          ${escapeHtml(t('modals.rotateCode.warning'))}
         </p>
         <div id="rotate-code-error" class="console-error-msg hidden"></div>
         <div class="console-modal-footer">
-          <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
-          <button id="btn-confirm-rotate-code" type="button" class="btn btn-primary">Generate New Code</button>
+          <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('common.cancel'))}</button>
+          <button id="btn-confirm-rotate-code" type="button" class="btn btn-primary">${escapeHtml(t('modals.rotateCode.submitBtn'))}</button>
         </div>
       `);
       const confirmBtn = $('#btn-confirm-rotate-code');
       const errEl = $('#rotate-code-error');
       confirmBtn?.addEventListener('click', async () => {
         confirmBtn.disabled = true;
-        confirmBtn.textContent = 'Generating...';
+        confirmBtn.textContent = t('modals.rotateCode.generating');
         if (errEl) errEl.classList.add('hidden');
         try {
           const res = await apiFetch(`/api/console/saves/${encodeURIComponent(saveId)}/rotate-code`, {
@@ -930,16 +953,16 @@ function renderHeroCards() {
             heroName: save.heroName,
             heroCode: res.heroCode,
             playToken: res.playToken,
-            title: '🔄 New Hero Code Generated',
-            note: 'Old device sessions have been signed out. Scan on another device or share this code — you can generate a new one anytime.',
+            title: t('modals.oneTimeCode.rotatedTitle'),
+            note: t('modals.oneTimeCode.rotatedNote'),
           });
         } catch (err) {
           if (errEl) {
-            errEl.textContent = err.message || 'Could not rotate code.';
+            errEl.textContent = err.message || t('modals.rotateCode.error');
             errEl.classList.remove('hidden');
           }
           confirmBtn.disabled = false;
-          confirmBtn.textContent = 'Generate New Code';
+          confirmBtn.textContent = t('modals.rotateCode.submitBtn');
         }
       });
     });
@@ -969,27 +992,27 @@ function renderHeroCards() {
 function getEventBadge(eventType) {
   switch (eventType) {
     case 'trial_passed':
-      return { cls: 'pill-green', text: '✓ Trial Passed' };
+      return { cls: 'pill-green', text: t('events.trialPassed') };
     case 'trial_failed':
-      return { cls: 'pill-rose', text: '✗ Trial Attempt' };
+      return { cls: 'pill-rose', text: t('events.trialFailed') };
     case 'chest_opened':
-      return { cls: 'pill-gold', text: '📦 Chest' };
+      return { cls: 'pill-gold', text: t('events.chestOpened') };
     case 'workshop_purchase':
-      return { cls: 'pill-violet', text: '⚒️ Workshop' };
+      return { cls: 'pill-violet', text: t('events.workshopPurchase') };
     case 'dragon_rescued':
-      return { cls: 'pill-gold', text: '🐉 Dragon Rescued' };
+      return { cls: 'pill-gold', text: t('events.dragonRescued') };
     case 'hero_created':
-      return { cls: 'pill-blue', text: '✨ New Hero' };
+      return { cls: 'pill-blue', text: t('events.heroCreated') };
     case 'hero_renamed':
-      return { cls: 'pill-blue', text: '✏️ Renamed' };
+      return { cls: 'pill-blue', text: t('events.heroRenamed') };
     case 'realm_entered':
-      return { cls: 'pill-blue', text: '🚪 Entered Realm' };
+      return { cls: 'pill-blue', text: t('events.realmEntered') };
     case 'parent_override':
-      return { cls: 'pill-violet', text: '🛡️ Parent Override' };
+      return { cls: 'pill-violet', text: t('events.parentOverride') };
     case 'easter_egg_found':
-      return { cls: 'pill-gold', text: '✨ Easter Egg' };
+      return { cls: 'pill-gold', text: t('events.easterEggFound') };
     default:
-      return { cls: 'pill-muted', text: eventType || 'Event' };
+      return { cls: 'pill-muted', text: eventType || t('events.fallback') };
   }
 }
 
@@ -1008,19 +1031,21 @@ function renderActivityStream(newlyArrivedIds = new Set()) {
   if (state.selectedHeroId) {
     const hero = state.saves.find((s) => s.id === state.selectedHeroId);
     filterChip?.classList.remove('hidden');
-    if (filterName) filterName.textContent = hero?.heroName || 'Hero';
+    if (filterName) filterName.textContent = hero?.heroName || t('common.heroFallback');
     filtered = filtered.filter((ev) => ev.saveId === state.selectedHeroId);
   } else {
     filterChip?.classList.add('hidden');
   }
 
   if (countPill) {
-    countPill.textContent = `${filtered.length} ${filtered.length === 1 ? 'event' : 'events'}`;
+    countPill.textContent =
+      filtered.length === 1
+        ? t('live.eventCountOne', { count: filtered.length })
+        : t('live.eventCountMany', { count: filtered.length });
   }
 
   if (!filtered.length) {
-    streamEl.innerHTML =
-      '<div class="empty-state">No activity events yet for this view. Play Pyria to watch live updates stream in!</div>';
+    streamEl.innerHTML = `<div class="empty-state">${escapeHtml(t('live.noActivityEvents'))}</div>`;
     return;
   }
 
@@ -1038,9 +1063,17 @@ function renderActivityStream(newlyArrivedIds = new Set()) {
           <div class="event-top">
             <div class="event-badges">
               <span class="pill ${escapeHtml(badge.cls)}">${escapeHtml(badge.text)}</span>
-              <strong>${escapeHtml(ev.heroName || 'Hero')}</strong>
+              <strong>${escapeHtml(ev.heroName || t('common.heroFallback'))}</strong>
               ${ev.trialId ? `<span class="pill pill-muted">${escapeHtml(ev.trialId)}</span>` : ''}
-              ${hintsUsed > 0 ? `<span class="pill pill-gold">💡 ${hintsUsed} ${hintsUsed === 1 ? 'hint' : 'hints'}</span>` : ''}
+              ${
+                hintsUsed > 0
+                  ? `<span class="pill pill-gold">${escapeHtml(
+                      hintsUsed === 1
+                        ? t('live.hintUsedOne', { count: hintsUsed })
+                        : t('live.hintUsedMany', { count: hintsUsed })
+                    )}</span>`
+                  : ''
+              }
             </div>
             <span class="event-time" title="${escapeHtml(ev.createdAt || '')}">
               ${escapeHtml(formatRelativeTime(ev.createdAt))} · ${escapeHtml(formatClockTime(ev.createdAt))}
@@ -1052,7 +1085,7 @@ function renderActivityStream(newlyArrivedIds = new Set()) {
               ? `
                 <div>
                   <button class="btn btn-sm btn-ghost btn-toggle-code" data-event-id="${escapeHtml(ev.id)}">
-                    ${isExpanded ? '▾ Hide Python Code' : '▸ View Python Code'}
+                    ${escapeHtml(isExpanded ? t('live.hidePythonCode') : t('live.viewPythonCode'))}
                   </button>
                   <pre class="event-code-pre ${isExpanded ? '' : 'hidden'}">${escapeHtml(details.code)}</pre>
                 </div>
@@ -1143,26 +1176,33 @@ async function pollLiveUpdates() {
   }
 }
 
-function setLivePolling(enabled) {
-  state.liveEnabled = Boolean(enabled);
+function updateLiveIndicator() {
   const pill = $('#live-indicator');
   const text = $('#live-indicator-text');
   const btn = $('#btn-toggle-live');
+  if (state.liveEnabled) {
+    pill?.classList.add('active');
+    if (text) text.textContent = t('topbar.live');
+    if (btn) btn.textContent = t('topbar.pause');
+  } else {
+    pill?.classList.remove('active');
+    if (text) text.textContent = t('topbar.paused');
+    if (btn) btn.textContent = t('topbar.resume');
+  }
+}
+
+function setLivePolling(enabled) {
+  state.liveEnabled = Boolean(enabled);
 
   if (state.pollTimer) {
     clearInterval(state.pollTimer);
     state.pollTimer = null;
   }
 
+  updateLiveIndicator();
+
   if (state.liveEnabled) {
-    pill?.classList.add('active');
-    if (text) text.textContent = 'LIVE';
-    if (btn) btn.textContent = '⏸ Pause';
     state.pollTimer = setInterval(pollLiveUpdates, POLL_INTERVAL_MS);
-  } else {
-    pill?.classList.remove('active');
-    if (text) text.textContent = 'PAUSED';
-    if (btn) btn.textContent = '▶ Resume';
   }
 }
 
@@ -1181,10 +1221,15 @@ async function pushGlobalDifficulty(patch) {
     });
     state.globalDifficulty = next;
     renderGlobalControls();
-    showToast(`Global difficulty saved: ${next.mode} (hints: ${next.maxHintsAllowed})`);
+    showToast(
+      t('controls.globalDifficultySaved', {
+        mode: formatDifficultyLabel(next.mode),
+        hints: next.maxHintsAllowed,
+      })
+    );
     await loadOverview();
   } catch (err) {
-    showToast(`Failed to update difficulty: ${err.message}`, true);
+    showToast(t('controls.globalDifficultyFailed', { error: err.message }), true);
   }
 }
 
@@ -1279,11 +1324,26 @@ function renderEraRealmTree() {
   });
 }
 
+function updateRealmEditorHeading() {
+  const headingEl = $('#realm-editor-heading');
+  if (!headingEl) return;
+  const { era, realm } = getSelectedRealmObj();
+  if (!era || !realm) {
+    headingEl.textContent = t('story.selectRealm');
+    return;
+  }
+  headingEl.textContent = t('story.realmHeading', {
+    eraName: era.name,
+    number: realm.number,
+    realmName: realm.name,
+  });
+}
+
 function renderRealmEditor() {
   const { era, realm } = getSelectedRealmObj();
   if (!realm) return;
 
-  $('#realm-editor-heading').textContent = `${era.name} — Realm ${realm.number}: ${realm.name}`;
+  updateRealmEditorHeading();
   $('#re-name').value = realm.name || '';
   $('#re-concepts').value = (realm.primaryConcepts || []).join(', ');
   $('#re-story-intro').value = realm.storyIntro || '';
@@ -1387,10 +1447,10 @@ async function saveCurrentRealm() {
       method: 'PUT',
       body: JSON.stringify(payload),
     });
-    showToast(`Saved Realm "${payload.name}"!`);
+    showToast(t('story.savedRealmToast', { name: payload.name }));
     await loadOverview();
   } catch (err) {
-    showToast(`Save failed: ${err.message}`, true);
+    showToast(t('story.saveFailedToast', { error: err.message }), true);
   }
 }
 
@@ -1399,7 +1459,7 @@ async function saveCurrentTrial() {
   if (!era || !realm) return;
   const trialId = $('#te-id').value.trim();
   if (!trialId) {
-    showToast('Trial ID is required', true);
+    showToast(t('story.trialIdRequired'), true);
     return;
   }
 
@@ -1440,28 +1500,28 @@ async function saveCurrentTrial() {
       }
     );
     state.selectedTrialId = trialId;
-    showToast(`Saved Trial "${payload.title}"!`);
+    showToast(t('story.savedTrialToast', { title: payload.title }));
     await loadOverview();
   } catch (err) {
-    showToast(`Failed to save trial: ${err.message}`, true);
+    showToast(t('story.saveTrialFailedToast', { error: err.message }), true);
   }
 }
 
 async function deleteCurrentTrial() {
   const { era, realm } = getSelectedRealmObj();
   if (!era || !realm || !state.selectedTrialId) return;
-  if (!confirm(`Delete Trial "${state.selectedTrialId}" from ${realm.name}?`)) return;
+  if (!confirm(t('story.deleteTrialConfirm', { id: state.selectedTrialId, realmName: realm.name }))) return;
 
   try {
     await apiFetch(
       `/api/builder/realms/${encodeURIComponent(era.id)}/${encodeURIComponent(realm.id)}/trials/${encodeURIComponent(state.selectedTrialId)}`,
       { method: 'DELETE' }
     );
-    showToast(`Deleted Trial ${state.selectedTrialId}`);
+    showToast(t('story.deletedTrialToast', { id: state.selectedTrialId }));
     state.selectedTrialId = null;
     await loadOverview();
   } catch (err) {
-    showToast(`Delete failed: ${err.message}`, true);
+    showToast(t('story.deleteFailedToast', { error: err.message }), true);
   }
 }
 
@@ -1496,7 +1556,7 @@ function addNewTrialDraft() {
   realm.trials = [...(realm.trials || []), draft];
   state.selectedTrialId = newId;
   renderTrialTabsAndEditor(realm);
-  showToast(`Created draft ${newId} — click Save Trial to persist!`);
+  showToast(t('story.draftCreatedToast', { id: newId }));
 }
 
 async function testCurrentTrialSolution() {
@@ -1508,7 +1568,7 @@ async function testCurrentTrialSolution() {
   const { realm } = getSelectedRealmObj();
   const existing = (realm?.trials || []).find((t) => t.id === state.selectedTrialId);
   btn.disabled = true;
-  btn.textContent = 'Testing in Pyodide...';
+  btn.textContent = t('story.testingInPyodide');
   try {
     const { pyRunner } = await import('/js/pyRunner.js?v=20261130a');
     const res = await pyRunner.runTrial(code, testCode, true, {
@@ -1525,17 +1585,17 @@ async function testCurrentTrialSolution() {
     box.classList.remove('hidden');
     box.innerHTML = `
       <div style="font-weight:800; margin-bottom:6px; color:${res.passed ? 'var(--accent-emerald)' : 'var(--accent-rose)'};">
-        ${res.passed ? '✓ Reference Solution PASSED!' : res.timedOut ? '⏱ Timed Out (3s limit)' : '✗ Test Failed'}
+        ${escapeHtml(res.passed ? t('story.testPassed') : res.timedOut ? t('story.testTimedOut') : t('story.testFailed'))}
       </div>
-      ${res.pipMessage ? `<div style="margin-bottom:6px;">🐉 <strong>Pip:</strong> ${escapeHtml(res.pipMessage)}</div>` : ''}
-      ${res.stdout ? `<pre class="event-code-pre">stdout:\n${escapeHtml(res.stdout)}</pre>` : ''}
-      ${stderrText ? `<pre class="event-code-pre" style="color:#fecdd3;">stderr:\n${escapeHtml(stderrText)}</pre>` : ''}
+      ${res.pipMessage ? `<div style="margin-bottom:6px;">${t('story.testPipPrefix')} ${escapeHtml(res.pipMessage)}</div>` : ''}
+      ${res.stdout ? `<pre class="event-code-pre">${escapeHtml(t('story.testStdoutLabel'))}\n${escapeHtml(res.stdout)}</pre>` : ''}
+      ${stderrText ? `<pre class="event-code-pre" style="color:#fecdd3;">${escapeHtml(t('story.testStderrLabel'))}\n${escapeHtml(stderrText)}</pre>` : ''}
     `;
   } catch (err) {
-    showToast(`Test error: ${err.message}`, true);
+    showToast(t('story.testErrorToast', { error: err.message }), true);
   } finally {
     btn.disabled = false;
-    btn.textContent = '▶ Test Solution';
+    btn.textContent = t('story.testSolutionBtn');
   }
 }
 
@@ -1547,17 +1607,19 @@ function renderConceptHealth() {
 
   if (warnings.length === 0) {
     pill.className = 'pill pill-green';
-    pill.textContent = '✓ All Clear';
-    listEl.innerHTML =
-      '<div class="empty-state">No concept repetition warnings! Every Realm introduces fresh Python skills cleanly.</div>';
+    pill.textContent = t('health.allClear');
+    listEl.innerHTML = `<div class="empty-state">${escapeHtml(t('health.noWarnings'))}</div>`;
   } else {
     pill.className = 'pill pill-gold';
-    pill.textContent = `${warnings.length} ${warnings.length === 1 ? 'Warning' : 'Warnings'}`;
+    pill.textContent =
+      warnings.length === 1
+        ? t('health.warningCountOne', { count: warnings.length })
+        : t('health.warningCountMany', { count: warnings.length });
     listEl.innerHTML = warnings
       .map(
         (w) => `
         <div class="warning-card">
-          <strong>${escapeHtml(w.concept || w.conceptId || 'Concept')}</strong>
+          <strong>${escapeHtml(w.concept || w.conceptId || t('health.conceptFallback'))}</strong>
           <span class="pill pill-muted" style="margin-left:6px;">${escapeHtml(w.realmName || w.realmId || '')}</span>
           <div class="muted-text" style="margin-top:4px;">${escapeHtml(w.message || w.reason || JSON.stringify(w))}</div>
         </div>
@@ -1579,17 +1641,17 @@ function renderConceptHealth() {
           <td>${(realm.trials || []).length}</td>
           <td>
             <select class="input input-sm realm-diff-select" data-era="${escapeHtml(era.id)}" data-realm="${escapeHtml(realm.id)}" data-field="mode">
-              <option value="" ${!ov.mode ? 'selected' : ''}>Inherit Global</option>
-              <option value="explorer" ${ov.mode === 'explorer' ? 'selected' : ''}>Explorer</option>
-              <option value="standard" ${ov.mode === 'standard' ? 'selected' : ''}>Standard</option>
-              <option value="challenge" ${ov.mode === 'challenge' ? 'selected' : ''}>Challenge</option>
+              <option value="" ${!ov.mode ? 'selected' : ''}>${escapeHtml(t('common.tracebacks.inheritGlobal'))}</option>
+              <option value="explorer" ${ov.mode === 'explorer' ? 'selected' : ''}>${escapeHtml(t('common.difficulty.explorer'))}</option>
+              <option value="standard" ${ov.mode === 'standard' ? 'selected' : ''}>${escapeHtml(t('common.difficulty.standard'))}</option>
+              <option value="challenge" ${ov.mode === 'challenge' ? 'selected' : ''}>${escapeHtml(t('common.difficulty.challenge'))}</option>
             </select>
           </td>
           <td>
             <select class="input input-sm realm-diff-select" data-era="${escapeHtml(era.id)}" data-realm="${escapeHtml(realm.id)}" data-field="showRawTracebacks">
-              <option value="" ${typeof ov.showRawTracebacks !== 'boolean' ? 'selected' : ''}>Inherit Global</option>
-              <option value="true" ${ov.showRawTracebacks === true ? 'selected' : ''}>Show</option>
-              <option value="false" ${ov.showRawTracebacks === false ? 'selected' : ''}>Hide</option>
+              <option value="" ${typeof ov.showRawTracebacks !== 'boolean' ? 'selected' : ''}>${escapeHtml(t('common.tracebacks.inheritGlobal'))}</option>
+              <option value="true" ${ov.showRawTracebacks === true ? 'selected' : ''}>${escapeHtml(t('common.tracebacks.show'))}</option>
+              <option value="false" ${ov.showRawTracebacks === false ? 'selected' : ''}>${escapeHtml(t('common.tracebacks.hide'))}</option>
             </select>
           </td>
         </tr>
@@ -1616,10 +1678,10 @@ function renderConceptHealth() {
           method: 'PUT',
           body: JSON.stringify({ scope: 'realm', eraId, realmId, override }),
         });
-        showToast(`Updated difficulty override for ${realmId}`);
+        showToast(t('health.overrideUpdatedToast', { realmId }));
         await loadOverview();
       } catch (err) {
-        showToast(`Failed to update override: ${err.message}`, true);
+        showToast(t('health.overrideFailedToast', { error: err.message }), true);
       }
     });
   });
@@ -1690,7 +1752,7 @@ function findRegionNameForTile(mapData, x, y) {
       return r.name;
     }
   }
-  return mapData?.name || 'Overworld';
+  return mapData?.name || t('tracker.overworldFallback');
 }
 
 function buildTrackerItems(mapData, realmMeta, save) {
@@ -1719,7 +1781,8 @@ function buildTrackerItems(mapData, realmMeta, save) {
         x: ent.x,
         y: ent.y,
         done: isDone,
-        statusLabel: isDone ? 'Solved' : 'Remaining',
+        statusCode: isDone ? 'solved' : 'remaining',
+        statusLabel: isDone ? t('tracker.status.solved') : t('tracker.status.remaining'),
       });
     } else if (ent.type === 'chest') {
       const isDone = openedChests.has(ent.id);
@@ -1728,12 +1791,13 @@ function buildTrackerItems(mapData, realmMeta, save) {
         entity: ent,
         kind: 'chest',
         title: ent.label,
-        subtitle: `+${ent.shardReward ?? 15} 💎 Byte Shards`,
+        subtitle: t('tracker.chestSubtitle', { shards: ent.shardReward ?? 15 }),
         regionName,
         x: ent.x,
         y: ent.y,
         done: isDone,
-        statusLabel: isDone ? 'Opened' : 'Unopened',
+        statusCode: isDone ? 'opened' : 'unopened',
+        statusLabel: isDone ? t('tracker.status.opened') : t('tracker.status.unopened'),
       });
     } else if (ent.type === 'vault') {
       const isRescued = rescuedDragons.has(ent.refId);
@@ -1743,13 +1807,20 @@ function buildTrackerItems(mapData, realmMeta, save) {
         entity: ent,
         kind: 'vault',
         title: ent.label,
-        subtitle: realmMeta?.dragon?.name ? `Dragon: ${realmMeta.dragon.name}` : 'Dragon Vault',
+        subtitle: realmMeta?.dragon?.name
+          ? t('tracker.vaultDragonSubtitle', { name: realmMeta.dragon.name })
+          : t('tracker.vaultDefaultSubtitle'),
         regionName,
         x: ent.x,
         y: ent.y,
         done: isRescued,
         locked: !isRescued && !isUnlocked,
-        statusLabel: isRescued ? 'Rescued' : isUnlocked ? 'Ready to Rescue!' : 'Locked',
+        statusCode: isRescued ? 'rescued' : isUnlocked ? 'ready' : 'locked',
+        statusLabel: isRescued
+          ? t('tracker.status.rescued')
+          : isUnlocked
+            ? t('tracker.status.readyToRescue')
+            : t('tracker.status.locked'),
       });
     } else if (ent.type === 'portal') {
       const isUnlocked = !ent.requiredTrialId || solved.has(ent.requiredTrialId);
@@ -1758,13 +1829,14 @@ function buildTrackerItems(mapData, realmMeta, save) {
         entity: ent,
         kind: 'portal',
         title: ent.label,
-        subtitle: `Destination: ${ent.refId || 'Next Realm'}`,
+        subtitle: t('tracker.portalDestination', { dest: ent.refId || t('tracker.nextRealmFallback') }),
         regionName,
         x: ent.x,
         y: ent.y,
         done: false,
         locked: !isUnlocked,
-        statusLabel: isUnlocked ? 'Active' : 'Locked',
+        statusCode: isUnlocked ? 'active' : 'locked',
+        statusLabel: isUnlocked ? t('tracker.status.active') : t('tracker.status.locked'),
       });
     }
   }
@@ -1781,7 +1853,7 @@ function updateTrackerCallout(mapData, items) {
   if (!calloutEl) return;
   const targetId = getActiveHighlightId();
   if (!targetId || !mapData) {
-    calloutEl.innerHTML = 'Hover or click any checklist item or map pin to locate it!';
+    calloutEl.textContent = t('tracker.calloutDefault');
     return;
   }
   const item = items.all.find((i) => i.id === targetId);
@@ -1812,23 +1884,32 @@ function renderTrackerChecklist(mapData, realmMeta, save, items) {
   const trialsLeft = items.trials.filter((t) => !t.done).length;
   const chestsLeft = items.chests.filter((c) => !c.done).length;
   const vaultItem = items.milestones.find((m) => m.kind === 'vault');
-  const dragonName = realmMeta?.dragon?.name || 'Dragon';
-  const dragonStatus = vaultItem ? vaultItem.statusLabel : 'Unknown';
+  const dragonName = realmMeta?.dragon?.name || t('tracker.dragonFallback');
+  const dragonStatusCode = vaultItem ? vaultItem.statusCode : 'unknown';
+  const dragonStatus = vaultItem ? vaultItem.statusLabel : t('tracker.status.unknown');
 
   summaryEl.innerHTML = `
     <span class="pill ${trialsLeft === 0 ? 'pill-green' : 'pill-gold'}">
-      ${trialsLeft === 0 ? `✓ All ${items.trials.length} Trials Solved` : `Trials: ${trialsLeft}/${items.trials.length} left`}
+      ${escapeHtml(
+        trialsLeft === 0
+          ? t('tracker.summaryAllTrialsSolved', { total: items.trials.length })
+          : t('tracker.summaryTrialsLeft', { left: trialsLeft, total: items.trials.length })
+      )}
     </span>
     <span class="pill ${chestsLeft === 0 ? 'pill-green' : 'pill-gold'}">
-      ${chestsLeft === 0 ? `✓ All ${items.chests.length} Chests Opened` : `Chests: ${chestsLeft}/${items.chests.length} left`}
+      ${escapeHtml(
+        chestsLeft === 0
+          ? t('tracker.summaryAllChestsOpened', { total: items.chests.length })
+          : t('tracker.summaryChestsLeft', { left: chestsLeft, total: items.chests.length })
+      )}
     </span>
-    <span class="pill ${dragonStatus === 'Rescued' ? 'pill-green' : dragonStatus === 'Locked' ? 'pill-rose' : 'pill-blue'}">
+    <span class="pill ${dragonStatusCode === 'rescued' ? 'pill-green' : dragonStatusCode === 'locked' ? 'pill-rose' : 'pill-blue'}">
       🐉 ${escapeHtml(dragonName)}: ${escapeHtml(dragonStatus)}
     </span>
   `;
 
   if (!mapData) {
-    listEl.innerHTML = '<div class="empty-state">This Realm does not have a playable overworld map yet.</div>';
+    listEl.innerHTML = `<div class="empty-state">${escapeHtml(t('tracker.noPlayableMap'))}</div>`;
     return;
   }
 
@@ -1854,8 +1935,8 @@ function renderTrackerChecklist(mapData, realmMeta, save, items) {
               const overrideBtnHtml =
                 it.kind === 'trial' && save && save.id
                   ? it.done
-                    ? `<button type="button" class="btn-override-reset" data-override-trial="${escapeHtml(it.entity.refId)}" data-override-title="${escapeHtml(it.title)}" data-override-solved="false" title="Reset Trial to unsolved">↺ Reset</button>`
-                    : `<button type="button" class="btn-override-done" data-override-trial="${escapeHtml(it.entity.refId)}" data-override-title="${escapeHtml(it.title)}" data-override-solved="true" title="Mark Trial complete and award Byte Shards">✓ Mark Done</button>`
+                    ? `<button type="button" class="btn-override-reset" data-override-trial="${escapeHtml(it.entity.refId)}" data-override-title="${escapeHtml(it.title)}" data-override-solved="false" title="${escapeHtml(t('tracker.resetTitle'))}">${escapeHtml(t('tracker.resetBtn'))}</button>`
+                    : `<button type="button" class="btn-override-done" data-override-trial="${escapeHtml(it.entity.refId)}" data-override-title="${escapeHtml(it.title)}" data-override-solved="true" title="${escapeHtml(t('tracker.markDoneTitle'))}">${escapeHtml(t('tracker.markDoneBtn'))}</button>`
                   : '';
               return `
                 <div class="tracker-row ${it.done ? 'done' : ''} ${highlightId === it.id ? 'highlighted' : ''}" data-entity-id="${escapeHtml(it.id)}">
@@ -1880,16 +1961,16 @@ function renderTrackerChecklist(mapData, realmMeta, save, items) {
   };
 
   const html = [
-    renderGroup('Python Trials', items.trials),
-    renderGroup('Byte Shard Chests', items.chests),
-    renderGroup('Dragon Vault & Portal', items.milestones),
+    renderGroup(t('tracker.groupTrials'), items.trials),
+    renderGroup(t('tracker.groupChests'), items.chests),
+    renderGroup(t('tracker.groupVaultPortal'), items.milestones),
   ]
     .filter(Boolean)
     .join('');
 
   listEl.innerHTML =
     html ||
-    '<div class="empty-state">🎉 Everything in this Realm is complete! Switch to <strong>All Items</strong> to review.</div>';
+    `<div class="empty-state">${t('tracker.allComplete')}</div>`;
 
   listEl.querySelectorAll('.tracker-row').forEach((row) => {
     const eid = row.dataset.entityId;
@@ -1936,15 +2017,15 @@ function renderTrackerChecklist(mapData, realmMeta, save, items) {
         if (solved) {
           showToast(
             delta > 0
-              ? `Marked "${title}" complete (+${delta} Shards)`
-              : `Marked "${title}" complete`
+              ? t('tracker.overrideMarkedWithShards', { title, delta })
+              : t('tracker.overrideMarked', { title })
           );
         } else {
-          showToast(`Reset "${title}" to unsolved`);
+          showToast(t('tracker.overrideReset', { title }));
         }
         await loadProgressFull();
       } catch (err) {
-        showToast(`Override failed: ${err.message}`, true);
+        showToast(t('tracker.overrideFailed', { error: err.message }), true);
         btn.disabled = false;
       }
     });
@@ -2130,7 +2211,9 @@ async function refreshRealmTracker() {
   const st = getSaveStateObj(save);
 
   if (heroPill) {
-    heroPill.textContent = save ? `Hero: ${save.heroName || st.heroName || 'Hero'}` : 'Hero: None';
+    heroPill.textContent = save
+      ? t('tracker.heroLabel', { name: save.heroName || st.heroName || t('common.heroFallback') })
+      : t('tracker.heroNone');
   }
 
   if (!state.trackerManualRealm && st.realmId) {
@@ -2259,38 +2342,38 @@ function getCalibrationEndpoint(format = 'json') {
 }
 
 function formatCalPct(val) {
-  if (val === null || val === undefined || !Number.isFinite(Number(val))) return '—';
+  if (val === null || val === undefined || !Number.isFinite(Number(val))) return t('common.dash');
   const rounded = Math.round(Number(val) * 10) / 10;
   return `${rounded}%`;
 }
 
 function formatCalNum(val, decimals = 1) {
-  if (val === null || val === undefined || !Number.isFinite(Number(val))) return '—';
+  if (val === null || val === undefined || !Number.isFinite(Number(val))) return t('common.dash');
   const n = Number(val);
   if (decimals <= 0) return String(Math.round(n));
   return n.toFixed(decimals).replace(/\.0$/, '');
 }
 
 function formatTrialTypeLabel(trialType) {
-  if (trialType === 'multiple_choice') return 'Multiple Choice';
-  if (trialType === 'fix_bug') return 'Fix the Bug';
-  if (!trialType || trialType === 'code') return 'Coding';
+  if (trialType === 'multiple_choice') return t('calibration.trialType.multipleChoice');
+  if (trialType === 'fix_bug') return t('calibration.trialType.fixBug');
+  if (!trialType || trialType === 'code') return t('calibration.trialType.code');
   return String(trialType);
 }
 
 function getCalibrationFlagMeta(flag) {
   switch (flag) {
     case 'possible_bug':
-      return { order: 0, cls: 'pill-violet', label: '🟣 Possible Bug' };
+      return { order: 0, cls: 'pill-violet', label: t('calibration.flag.possibleBug') };
     case 'too_hard':
-      return { order: 1, cls: 'pill-rose', label: '🔴 Too Hard' };
+      return { order: 1, cls: 'pill-rose', label: t('calibration.flag.tooHard') };
     case 'too_easy':
-      return { order: 2, cls: 'pill-amber', label: '🟡 Too Easy' };
+      return { order: 2, cls: 'pill-amber', label: t('calibration.flag.tooEasy') };
     case 'low_data':
-      return { order: 3, cls: 'pill-muted', label: '⚪ Low Data' };
+      return { order: 3, cls: 'pill-muted', label: t('calibration.flag.lowData') };
     case 'ok':
     default:
-      return { order: 4, cls: 'pill-green', label: '🟢 OK' };
+      return { order: 4, cls: 'pill-green', label: t('calibration.flag.ok') };
   }
 }
 
@@ -2300,7 +2383,7 @@ function populateCalibrationEraRealmFilters() {
   if (!eraSel || !realmSel || !state.overview) return;
 
   const eras = state.overview.eras || [];
-  const eraOpts = ['<option value="">All Eras</option>'];
+  const eraOpts = [`<option value="">${escapeHtml(t('calibration.filters.allEras'))}</option>`];
   for (const era of eras) {
     eraOpts.push(`<option value="${escapeHtml(era.id)}">${escapeHtml(era.name || era.id)}</option>`);
   }
@@ -2313,7 +2396,7 @@ function populateCalibrationEraRealmFilters() {
   const filteredEras = state.calFilters.eraId
     ? eras.filter((e) => e.id === state.calFilters.eraId)
     : eras;
-  const realmOpts = ['<option value="">All Realms</option>'];
+  const realmOpts = [`<option value="">${escapeHtml(t('calibration.filters.allRealms'))}</option>`];
   const validRealmIds = new Set();
   for (const era of filteredEras) {
     for (const r of era.realms || []) {
@@ -2353,19 +2436,19 @@ function renderCalibrationKpis() {
   const presetEntries = Object.entries(u.onboardingPresets || {}).sort((a, b) => Number(b[1]) - Number(a[1]));
   setText(
     '#cal-usage-top-preset',
-    presetEntries.length > 0 ? `${presetEntries[0][0]} (${presetEntries[0][1]})` : '—'
+    presetEntries.length > 0 ? `${presetEntries[0][0]} (${presetEntries[0][1]})` : t('common.dash')
   );
 }
 
 function getFilteredSortedCalibrationTrials() {
   const all = Array.isArray(state.calData?.trials) ? state.calData.trials : [];
   const flagFilter = state.calFilters.flag || 'all';
-  const filtered = all.filter((t) => {
+  const filtered = all.filter((tr) => {
     if (flagFilter === 'all') return true;
     if (flagFilter === 'flagged') {
-      return t.flag === 'too_hard' || t.flag === 'too_easy' || t.flag === 'possible_bug';
+      return tr.flag === 'too_hard' || tr.flag === 'too_easy' || tr.flag === 'possible_bug';
     }
-    return t.flag === flagFilter;
+    return tr.flag === flagFilter;
   });
 
   const sortBy = state.calSortBy || 'flag';
@@ -2415,43 +2498,47 @@ function renderCalibrationTable() {
   });
 
   if (state.calLoading && !state.calData) {
-    tbody.innerHTML = '<tr><td colspan="8"><div class="empty-state">Loading Trial Calibration metrics...</div></td></tr>';
+    tbody.innerHTML = `<tr><td colspan="8"><div class="empty-state">${escapeHtml(t('calibration.loading'))}</div></td></tr>`;
     return;
   }
 
   const rows = getFilteredSortedCalibrationTrials();
   if (countPill) {
-    countPill.textContent = `${rows.length} ${rows.length === 1 ? 'trial' : 'trials'}`;
+    countPill.textContent =
+      rows.length === 1
+        ? t('calibration.trialCountOne', { count: rows.length })
+        : t('calibration.trialCountMany', { count: rows.length });
   }
 
   if (!rows.length) {
-    tbody.innerHTML =
-      '<tr><td colspan="8"><div class="empty-state">No trials match the current calibration filters.</div></td></tr>';
+    tbody.innerHTML = `<tr><td colspan="8"><div class="empty-state">${escapeHtml(
+      state.calLoadedOnce ? t('calibration.noMatches') : t('calibration.openTabPrompt')
+    )}</div></td></tr>`;
     return;
   }
 
   tbody.innerHTML = rows
-    .map((t) => {
-      const flagMeta = getCalibrationFlagMeta(t.flag);
-      const { era, realm } = getRealmMeta(t.realmId);
-      const realmLabel = t.realmName || realm?.name || t.realmId || '';
-      const eraLabel = t.eraName || era?.name || t.eraId || '';
-      const typeLabel = formatTrialTypeLabel(t.trialType);
+    .map((tr) => {
+      const flagMeta = getCalibrationFlagMeta(tr.flag);
+      const { era, realm } = getRealmMeta(tr.realmId);
+      const realmLabel = tr.realmName || realm?.name || tr.realmId || '';
+      const eraLabel = tr.eraName || era?.name || tr.eraId || '';
+      const typeLabel = formatTrialTypeLabel(tr.trialType);
 
       return `
-        <tr class="cal-row" tabindex="0" data-cal-trial-id="${escapeHtml(t.trialId)}">
+        <tr class="cal-row" tabindex="0" data-cal-trial-id="${escapeHtml(tr.trialId)}">
           <td>
-            <div class="cal-trial-title">${escapeHtml(t.title || t.trialId)}</div>
+            <div class="cal-trial-title">${escapeHtml(tr.title || tr.trialId)}</div>
             <div class="cal-trial-meta">
-              <code>${escapeHtml(t.trialId)}</code> · ${escapeHtml(realmLabel)}${eraLabel ? ` (${escapeHtml(eraLabel)})` : ''} · ${escapeHtml(typeLabel)}
+              <code>${escapeHtml(tr.trialId)}</code> · ${escapeHtml(realmLabel)}${eraLabel ? ` (${escapeHtml(eraLabel)})` : ''} · ${escapeHtml(typeLabel)}
             </div>
           </td>
-          <td><strong>${Number(t.uniqueHeroes) || 0}</strong></td>
-          <td>${escapeHtml(formatCalPct(t.completionRate))}</td>
-          <td>${escapeHtml(formatCalPct(t.firstTryPassRate))}</td>
-          <td>${escapeHtml(formatCalNum(t.medianAttemptsToSolve, 1))}</td>
-          <td>${escapeHtml(formatCalPct(t.hintUsageRate))}</td>
-          <td>${Number(t.parentOverrides) || 0}</td>
+          <td><strong>${Number(tr.uniqueHeroes) || 0}</strong></td>
+          <td>${escapeHtml(formatCalPct(tr.completionRate))}</td>
+          <td>${escapeHtml(formatCalPct(tr.firstTryPassRate))}</td>
+          <td>${escapeHtml(formatCalNum(tr.medianAttemptsToSolve, 1))}</td>
+          <td>${escapeHtml(formatCalPct(tr.hintUsageRate))}</td>
+          <td>${Number(tr.parentOverrides) || 0}</td>
           <td><span class="pill ${escapeHtml(flagMeta.cls)}">${escapeHtml(flagMeta.label)}</span></td>
         </tr>
       `;
@@ -2477,7 +2564,7 @@ function renderCalibrationTable() {
 function renderBeforeAfterSummary(dailyTrend, cutoffDay) {
   const trend = Array.isArray(dailyTrend) ? dailyTrend : [];
   if (!cutoffDay || !/^\d{4}-\d{2}-\d{2}$/.test(cutoffDay)) {
-    return '<div class="hint-sub">Pick a cutoff date above to compare pass rates before vs. on/after a calibration edit.</div>';
+    return `<div class="hint-sub">${escapeHtml(t('calibration.drill.pickCutoff'))}</div>`;
   }
   const agg = (items) => {
     let attempts = 0;
@@ -2494,14 +2581,14 @@ function renderBeforeAfterSummary(dailyTrend, cutoffDay) {
   return `
     <div class="cal-before-after-grid">
       <div class="cal-before-after-card">
-        <span class="cal-drill-stat-label">Before ${escapeHtml(cutoffDay)}</span>
-        <strong>Pass Rate: ${escapeHtml(formatCalPct(before.rate))}</strong>
-        <span class="hint-sub">${before.passes} passes / ${before.attempts} attempts</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.beforeDate', { date: cutoffDay }))}</span>
+        <strong>${escapeHtml(t('calibration.drill.passRate', { rate: formatCalPct(before.rate) }))}</strong>
+        <span class="hint-sub">${escapeHtml(t('calibration.drill.passesAttempts', { passes: before.passes, attempts: before.attempts }))}</span>
       </div>
       <div class="cal-before-after-card">
-        <span class="cal-drill-stat-label">On / After ${escapeHtml(cutoffDay)}</span>
-        <strong>Pass Rate: ${escapeHtml(formatCalPct(after.rate))}</strong>
-        <span class="hint-sub">${after.passes} passes / ${after.attempts} attempts</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.onAfterDate', { date: cutoffDay }))}</span>
+        <strong>${escapeHtml(t('calibration.drill.passRate', { rate: formatCalPct(after.rate) }))}</strong>
+        <span class="hint-sub">${escapeHtml(t('calibration.drill.passesAttempts', { passes: after.passes, attempts: after.attempts }))}</span>
       </div>
     </div>
   `;
@@ -2518,10 +2605,10 @@ function openTrialCalibrationDrillDown(trial) {
     ? trial.hintTierBreakdown
     : { tier0: 0, tier1: 0, tier2: 0, tier3: 0 };
   const hintTiers = [
-    { label: 'Tier 0 (No Hints)', count: Number(hints.tier0) || 0 },
-    { label: 'Tier 1 (Nudge)', count: Number(hints.tier1) || 0 },
-    { label: 'Tier 2 (Pattern)', count: Number(hints.tier2) || 0 },
-    { label: 'Tier 3+ (Walkthrough)', count: Number(hints.tier3) || 0 },
+    { label: t('calibration.drill.tier0'), count: Number(hints.tier0) || 0 },
+    { label: t('calibration.drill.tier1'), count: Number(hints.tier1) || 0 },
+    { label: t('calibration.drill.tier2'), count: Number(hints.tier2) || 0 },
+    { label: t('calibration.drill.tier3'), count: Number(hints.tier3) || 0 },
   ];
   const totalHintRows = Math.max(1, hintTiers.reduce((acc, h) => acc + h.count, 0));
 
@@ -2554,7 +2641,7 @@ function openTrialCalibrationDrillDown(trial) {
       reasons.length
         ? `
           <div class="cal-drill-section">
-            <h3>🚩 Calibration Flag Reasons</h3>
+            <h3>${escapeHtml(t('calibration.drill.flagReasons'))}</h3>
             <ul class="cal-flag-reasons">
               ${reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join('')}
             </ul>
@@ -2565,41 +2652,41 @@ function openTrialCalibrationDrillDown(trial) {
 
     <div class="cal-drill-stats">
       <div class="cal-drill-stat">
-        <span class="cal-drill-stat-label">Unique Heroes</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.uniqueHeroes'))}</span>
         <span class="cal-drill-stat-val">${Number(trial.uniqueHeroes) || 0}</span>
       </div>
       <div class="cal-drill-stat">
-        <span class="cal-drill-stat-label">Unique Solvers</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.uniqueSolvers'))}</span>
         <span class="cal-drill-stat-val">${Number(trial.uniqueSolvers) || 0}</span>
       </div>
       <div class="cal-drill-stat">
-        <span class="cal-drill-stat-label">Completion %</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.completion'))}</span>
         <span class="cal-drill-stat-val">${escapeHtml(formatCalPct(trial.completionRate))}</span>
       </div>
       <div class="cal-drill-stat">
-        <span class="cal-drill-stat-label">First-Try %</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.firstTry'))}</span>
         <span class="cal-drill-stat-val">${escapeHtml(formatCalPct(trial.firstTryPassRate))}</span>
       </div>
       <div class="cal-drill-stat">
-        <span class="cal-drill-stat-label">Median / P75</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.medianP75'))}</span>
         <span class="cal-drill-stat-val">${escapeHtml(formatCalNum(trial.medianAttemptsToSolve, 1))} / ${escapeHtml(formatCalNum(trial.p75AttemptsToSolve, 1))}</span>
       </div>
       <div class="cal-drill-stat">
-        <span class="cal-drill-stat-label">Attempts / Passes</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.attemptsPasses'))}</span>
         <span class="cal-drill-stat-val">${Number(trial.attempts) || 0} / ${Number(trial.passes) || 0}</span>
       </div>
       <div class="cal-drill-stat">
-        <span class="cal-drill-stat-label">Hint / Tier-3 %</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.hintTier3'))}</span>
         <span class="cal-drill-stat-val">${escapeHtml(formatCalPct(trial.hintUsageRate))} / ${escapeHtml(formatCalPct(trial.tier3HintRate))}</span>
       </div>
       <div class="cal-drill-stat">
-        <span class="cal-drill-stat-label">Overrides</span>
+        <span class="cal-drill-stat-label">${escapeHtml(t('calibration.drill.overrides'))}</span>
         <span class="cal-drill-stat-val">${Number(trial.parentOverrides) || 0} (${escapeHtml(formatCalPct(trial.parentOverrideRate))})</span>
       </div>
     </div>
 
     <div class="cal-drill-section">
-      <h3>💡 Hint-Tier Breakdown</h3>
+      <h3>${escapeHtml(t('calibration.drill.hintBreakdown'))}</h3>
       <div class="cal-bar-list">
         ${hintTiers
           .map((h) => {
@@ -2617,7 +2704,7 @@ function openTrialCalibrationDrillDown(trial) {
     </div>
 
     <div class="cal-drill-section">
-      <h3>⚠️ Top Failure Modes</h3>
+      <h3>${escapeHtml(t('calibration.drill.topFailureModes'))}</h3>
       ${
         topErrors.length
           ? `
@@ -2637,21 +2724,21 @@ function openTrialCalibrationDrillDown(trial) {
                 .join('')}
             </div>
           `
-          : '<div class="hint-sub">No recorded failure error types in this window.</div>'
+          : `<div class="hint-sub">${escapeHtml(t('calibration.drill.noErrors'))}</div>`
       }
     </div>
 
     <div class="cal-drill-section">
       <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
-        <h3>📈 Daily Trend &amp; Before/After Check</h3>
+        <h3>${escapeHtml(t('calibration.drill.dailyTrend'))}</h3>
         <label class="control-group" style="font-size:12px;">
-          <span class="control-label">Cutoff Date:</span>
+          <span class="control-label">${escapeHtml(t('calibration.drill.cutoffDate'))}</span>
           <input id="cal-drill-cutoff" type="date" class="input input-sm" value="${escapeHtml(initialCutoff)}" />
         </label>
       </div>
       ${
         activeSince
-          ? `<div class="hint-sub" style="color:var(--accent-amber);">Note: active <strong>Since (${escapeHtml(activeSince)})</strong> filter excludes earlier days. Clear <strong>Since</strong> and widen the Time Window to compare before vs. after.</div>`
+          ? `<div class="hint-sub" style="color:var(--accent-amber);">${t('calibration.drill.sinceNote', { since: escapeHtml(activeSince) })}</div>`
           : ''
       }
       <div id="cal-drill-before-after">${renderBeforeAfterSummary(dailyTrend, initialCutoff)}</div>
@@ -2676,17 +2763,17 @@ function openTrialCalibrationDrillDown(trial) {
                 .join('')}
             </div>
           `
-          : '<div class="hint-sub">No daily trend points in this window.</div>'
+          : `<div class="hint-sub">${escapeHtml(t('calibration.drill.noTrend'))}</div>`
       }
     </div>
 
     <div class="console-modal-footer">
       ${
         canEditInBuilder
-          ? '<button id="btn-cal-edit-trial" type="button" class="btn btn-primary">✏️ Edit Trial in Story &amp; Trials</button>'
+          ? `<button id="btn-cal-edit-trial" type="button" class="btn btn-primary">${escapeHtml(t('calibration.drill.editTrialBtn'))}</button>`
           : ''
       }
-      <button type="button" class="btn btn-ghost" data-close-modal>Close</button>
+      <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('common.close'))}</button>
     </div>
     `,
     'console-modal-wide'
@@ -2739,11 +2826,11 @@ async function loadTrialCalibration() {
     renderCalibrationKpis();
     const tbody = $('#cal-metrics-tbody');
     if (tbody) {
-      tbody.innerHTML = `<tr><td colspan="8"><div class="empty-state">Could not load calibration metrics: ${escapeHtml(err.message)}</div></td></tr>`;
+      tbody.innerHTML = `<tr><td colspan="8"><div class="empty-state">${escapeHtml(t('calibration.loadErrorRow', { error: err.message }))}</div></td></tr>`;
     }
     const countPill = $('#cal-table-count-pill');
-    if (countPill) countPill.textContent = '0 trials';
-    showToast(`Calibration load failed: ${err.message}`, true);
+    if (countPill) countPill.textContent = t('calibration.trialsZero');
+    showToast(t('calibration.loadFailedToast', { error: err.message }), true);
   } finally {
     if (seq === state.calReqSeq) {
       state.calLoading = false;
@@ -2762,12 +2849,12 @@ async function exportTrialCalibrationCsv() {
     const res = await fetch(getCalibrationEndpoint('csv'), { cache: 'no-store', headers });
     if (isLocal && (res.status === 401 || res.status === 403)) {
       $('#passcode-bar')?.classList.remove('hidden');
-      throw new Error('Builder passcode required');
+      throw new Error(t('passcode.requiredError'));
     }
     if (!isLocal && (res.status === 401 || res.status === 403)) {
       setLivePolling(false);
       showCloudflareSignInScreen();
-      throw new Error('Parent sign-in required');
+      throw new Error(t('signin.requiredError'));
     }
     if (!res.ok) {
       let detail = `${res.status} ${res.statusText}`;
@@ -2790,11 +2877,11 @@ async function exportTrialCalibrationCsv() {
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     showToast(
       state.calFilters.flag && state.calFilters.flag !== 'all'
-        ? 'Exported pyria-trial-metrics.csv (includes all flag statuses for current server filters)'
-        : 'Exported pyria-trial-metrics.csv'
+        ? t('calibration.exportSuccessAllFlags')
+        : t('calibration.exportSuccess')
     );
   } catch (err) {
-    showToast(`CSV export failed: ${err.message}`, true);
+    showToast(t('calibration.exportFailed', { error: err.message }), true);
   } finally {
     if (btn) btn.disabled = false;
   }
@@ -2823,10 +2910,6 @@ function wireCalibrationEvents() {
     state.calFilters.difficulty = e.target.value || 'all';
     onServerFilterChange();
   });
-  $('#cal-filter-source')?.addEventListener('change', (e) => {
-    state.calFilters.source = e.target.value || 'all';
-    onServerFilterChange();
-  });
   $('#cal-filter-days')?.addEventListener('change', (e) => {
     state.calFilters.days = e.target.value || '30';
     onServerFilterChange();
@@ -2837,6 +2920,10 @@ function wireCalibrationEvents() {
   });
   $('#cal-filter-practice')?.addEventListener('change', (e) => {
     state.calFilters.includePractice = Boolean(e.target.checked);
+    onServerFilterChange();
+  });
+  $('#cal-filter-source')?.addEventListener('change', (e) => {
+    state.calFilters.source = e.target.value || 'all';
     onServerFilterChange();
   });
   $('#cal-filter-flag')?.addEventListener('change', (e) => {
@@ -2869,7 +2956,7 @@ function wireCalibrationEvents() {
 function wireEvents() {
   // Tabs (sticky across refreshes via URL hash + localStorage)
   const VALID_TABS = new Set(['live', 'calibration', 'story', 'health', 'assets']);
-  const normalizeTab = (t) => (t === 'progress' ? 'live' : VALID_TABS.has(t) ? t : 'live');
+  const normalizeTab = (tab) => (tab === 'progress' ? 'live' : VALID_TABS.has(tab) ? tab : 'live');
   const isTabAllowed = (tab) => {
     if (state.mode !== 'cloudflare') return VALID_TABS.has(tab);
     if (!state.isParentAuthenticated) return false;
@@ -2961,7 +3048,7 @@ function wireEvents() {
         reloads.push(loadTrialCalibration());
       }
       await Promise.all(reloads);
-      showToast('Builder Console unlocked!');
+      showToast(t('passcode.unlockedToast'));
     } catch (err) {
       showToast(err.message, true);
     }
@@ -3083,18 +3170,18 @@ async function handlePendingParentLinkToken(linkToken) {
   } catch (err) {
     openConsoleModal(`
       <div class="console-modal-header">
-        <h2>🔗 Link Expired or Unavailable</h2>
+        <h2>${escapeHtml(t('modals.parentLink.expiredTitle'))}</h2>
         <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
       </div>
       <p class="muted-text" style="margin:0;">
-        ${escapeHtml(err.message || 'This parent link has expired or is no longer available.')}
+        ${escapeHtml(err.message || t('modals.parentLink.expiredFallback'))}
       </p>
       <p class="muted-text" style="margin:0;">
-        Tap <strong>🔗 Link Account</strong> on the hero's title screen to generate a fresh QR code, or type the Hero Code manually.
+        ${t('modals.parentLink.expiredHelp')}
       </p>
       <div class="console-modal-footer">
-        <button type="button" class="btn btn-ghost" data-close-modal>Close</button>
-        <button id="btn-fallback-claim-code" type="button" class="btn btn-sky">Enter Hero Code Instead</button>
+        <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('common.close'))}</button>
+        <button id="btn-fallback-claim-code" type="button" class="btn btn-sky">${escapeHtml(t('modals.parentLink.enterCodeInstead'))}</button>
       </div>
     `);
     $('#btn-fallback-claim-code')?.addEventListener('click', () => {
@@ -3103,20 +3190,23 @@ async function handlePendingParentLinkToken(linkToken) {
     return;
   }
 
-  const heroName = preview.heroName || 'Hero';
-  const parentLabel = state.parentEmail || 'your Parent Console';
+  const heroName = preview.heroName || t('common.heroFallback');
+  const parentLabel = state.parentEmail || t('modals.parentLink.parentConsoleFallback');
 
   if (preview.alreadyOwnedBySelf) {
     openConsoleModal(`
       <div class="console-modal-header">
-        <h2>✓ Already Linked!</h2>
+        <h2>${escapeHtml(t('modals.parentLink.alreadyLinkedTitle'))}</h2>
         <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
       </div>
       <p class="muted-text" style="margin:0;">
-        <strong style="color:var(--text-main);">${escapeHtml(heroName)}</strong> is already linked to <strong style="color:var(--text-main);">${escapeHtml(parentLabel)}</strong>.
+        ${t('modals.parentLink.alreadyLinkedBody', {
+          heroName: escapeHtml(heroName),
+          parentLabel: escapeHtml(parentLabel),
+        })}
       </p>
       <div class="console-modal-footer">
-        <button type="button" class="btn btn-primary" data-close-modal>Great!</button>
+        <button type="button" class="btn btn-primary" data-close-modal>${escapeHtml(t('modals.parentLink.greatBtn'))}</button>
       </div>
     `);
     return;
@@ -3124,19 +3214,22 @@ async function handlePendingParentLinkToken(linkToken) {
 
   openConsoleModal(`
     <div class="console-modal-header">
-      <h2>🔗 Link Hero to Your Console?</h2>
+      <h2>${escapeHtml(t('modals.parentLink.confirmTitle'))}</h2>
       <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
     </div>
     <p class="muted-text" style="margin:0;">
-      Link <strong style="color:var(--text-main);">${escapeHtml(heroName)}</strong> to <strong style="color:var(--text-main);">${escapeHtml(parentLabel)}</strong>?
+      ${t('modals.parentLink.confirmBody', {
+        heroName: escapeHtml(heroName),
+        parentLabel: escapeHtml(parentLabel),
+      })}
     </p>
     <p class="muted-text" style="margin:0;">
-      You'll be able to see their live Python progress, customize difficulty &amp; Pip hints, and generate a new Hero Code anytime.
+      ${t('modals.parentLink.confirmDetails')}
     </p>
     <div id="confirm-link-error" class="console-error-msg hidden"></div>
     <div class="console-modal-footer">
-      <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
-      <button id="btn-confirm-link-hero" type="button" class="btn btn-primary">✓ Link Hero</button>
+      <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('common.cancel'))}</button>
+      <button id="btn-confirm-link-hero" type="button" class="btn btn-primary">${escapeHtml(t('modals.parentLink.confirmBtn'))}</button>
     </div>
   `);
 
@@ -3144,7 +3237,7 @@ async function handlePendingParentLinkToken(linkToken) {
   const errEl = $('#confirm-link-error');
   confirmBtn?.addEventListener('click', async () => {
     confirmBtn.disabled = true;
-    confirmBtn.textContent = 'Linking...';
+    confirmBtn.textContent = t('modals.parentLink.linking');
     if (errEl) errEl.classList.add('hidden');
     try {
       const res = await apiFetch('/api/console/claim-hero', {
@@ -3157,18 +3250,21 @@ async function handlePendingParentLinkToken(linkToken) {
       if (sameDeviceHero) {
         openConsoleModal(`
           <div class="console-modal-header">
-            <h2>✓ ${escapeHtml(linkedName)} Linked!</h2>
+            <h2>${escapeHtml(t('modals.parentLink.linkedTitle', { heroName: linkedName }))}</h2>
             <button type="button" class="btn btn-sm btn-ghost" data-close-modal>✕</button>
           </div>
           <p class="muted-text" style="margin:0;">
-            <strong style="color:var(--text-main);">${escapeHtml(linkedName)}</strong> is now linked to <strong style="color:var(--text-main);">${escapeHtml(parentLabel)}</strong>.
+            ${t('modals.parentLink.linkedBody', {
+              heroName: escapeHtml(linkedName),
+              parentLabel: escapeHtml(parentLabel),
+            })}
           </p>
           <p class="muted-text" style="margin:0;">
-            Since this device also has a Hero signed in, you can switch back to Hero-only mode (great for handing a shared tablet back to a kid) or stay signed in.
+            ${escapeHtml(t('modals.parentLink.sameDeviceNote'))}
           </p>
           <div class="console-modal-footer">
-            <button type="button" class="btn btn-ghost" data-close-modal>Stay in Console</button>
-            <button id="btn-hand-back-to-kid" type="button" class="btn btn-primary">🎮 Switch to Hero-Only Mode</button>
+            <button type="button" class="btn btn-ghost" data-close-modal>${escapeHtml(t('modals.parentLink.stayInConsole'))}</button>
+            <button id="btn-hand-back-to-kid" type="button" class="btn btn-primary">${escapeHtml(t('modals.parentLink.switchHeroOnly'))}</button>
           </div>
         `);
         $('#btn-hand-back-to-kid')?.addEventListener('click', async () => {
@@ -3185,17 +3281,42 @@ async function handlePendingParentLinkToken(linkToken) {
         });
       } else {
         closeConsoleModal();
-        showToast(`✓ Linked "${linkedName}" to your Parent Console!`);
+        showToast(t('modals.parentLink.linkedToast', { name: linkedName }));
       }
     } catch (err) {
       if (errEl) {
-        errEl.textContent = err.message || 'Could not link hero.';
+        errEl.textContent = err.message || t('modals.parentLink.linkError');
         errEl.classList.remove('hidden');
       }
       confirmBtn.disabled = false;
-      confirmBtn.textContent = '✓ Link Hero';
+      confirmBtn.textContent = t('modals.parentLink.confirmBtn');
     }
   });
+}
+
+function updateSignInDynamicText() {
+  const linkBannerEl = $('#console-pending-link-banner');
+  const errEl = $('#console-auth-error-msg');
+  const okEl = $('#console-auth-success-msg');
+  const pendingLink = state.pendingParentLinkToken || '';
+  if (linkBannerEl) {
+    if (pendingLink) {
+      linkBannerEl.textContent = t('signin.pendingLinkBanner');
+      linkBannerEl.classList.remove('hidden');
+    } else {
+      linkBannerEl.classList.add('hidden');
+    }
+  }
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('auth_error') === 'magic_link_invalid' && errEl) {
+      errEl.textContent = t('signin.magicLinkExpired');
+      errEl.classList.remove('hidden');
+      okEl?.classList.add('hidden');
+    }
+  } catch {
+    // ignore URL parsing errors
+  }
 }
 
 function showCloudflareSignInScreen() {
@@ -3216,7 +3337,6 @@ function showCloudflareSignInScreen() {
   const dividerEl = $('#console-signin-divider');
   const magicForm = $('#magic-link-form');
   const disabledMsg = $('#console-oauth-disabled-msg');
-  const linkBannerEl = $('#console-pending-link-banner');
   const errEl = $('#console-auth-error-msg');
   const okEl = $('#console-auth-success-msg');
 
@@ -3235,26 +3355,7 @@ function showCloudflareSignInScreen() {
   if (signInBtn) {
     signInBtn.href = `/api/auth/google/start?next=${encodeURIComponent(postLoginNext)}`;
   }
-  if (linkBannerEl) {
-    if (pendingLink) {
-      linkBannerEl.textContent = '🔗 Ready to link a Hero to your account — sign in below to finish!';
-      linkBannerEl.classList.remove('hidden');
-    } else {
-      linkBannerEl.classList.add('hidden');
-    }
-  }
-
-  // Surface expired/invalid magic link errors passed via query param
-  try {
-    const params = new URLSearchParams(window.location.search);
-    if (params.get('auth_error') === 'magic_link_invalid' && errEl) {
-      errEl.textContent = 'That sign-in link has expired or was already used. Please request a new one below.';
-      errEl.classList.remove('hidden');
-      okEl?.classList.add('hidden');
-    }
-  } catch {
-    // ignore URL parsing errors
-  }
+  updateSignInDynamicText();
 
   if (magicForm && !magicForm.dataset.bound) {
     magicForm.dataset.bound = '1';
@@ -3268,7 +3369,7 @@ function showCloudflareSignInScreen() {
 
       if (!email) {
         if (errEl) {
-          errEl.textContent = 'Please enter your email address.';
+          errEl.textContent = t('signin.enterEmailError');
           errEl.classList.remove('hidden');
         }
         emailInput?.focus();
@@ -3277,7 +3378,7 @@ function showCloudflareSignInScreen() {
 
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.textContent = 'Sending link...';
+        submitBtn.textContent = t('signin.sendingLink');
       }
       try {
         const magicNext = state.pendingParentLinkToken
@@ -3291,31 +3392,62 @@ function showCloudflareSignInScreen() {
         const data = await res.json().catch(() => ({}));
         if (!res.ok) {
           if (errEl) {
-            errEl.textContent = data.error || 'Could not send sign-in link. Please try again.';
+            errEl.textContent = data.error || t('signin.magicLinkSendError');
             errEl.classList.remove('hidden');
           }
         } else if (okEl) {
-          okEl.textContent = data.message || 'Check your email for your sign-in link!';
+          okEl.textContent = data.message || t('signin.magicLinkSent');
           okEl.classList.remove('hidden');
           if (emailInput) emailInput.value = '';
         }
       } catch {
         if (errEl) {
-          errEl.textContent = 'Network error sending sign-in link. Please try again.';
+          errEl.textContent = t('signin.magicLinkNetworkError');
           errEl.classList.remove('hidden');
         }
       } finally {
         if (submitBtn) {
           submitBtn.disabled = false;
-          submitBtn.textContent = '✉️ Email Me a Sign-In Link';
+          submitBtn.textContent = t('signin.magicLinkBtn');
         }
       }
     });
   }
 }
 
+function updateConsoleModeText() {
+  const titleEl = $('#topbar-title');
+  const subEl = $('#topbar-sub');
+  if (state.mode !== 'cloudflare') {
+    if (titleEl) titleEl.textContent = t('topbar.titleBuilder');
+    if (subEl) subEl.textContent = t('topbar.subBuilder');
+    document.title = t('docTitle.builder');
+    return;
+  }
+  if (titleEl) {
+    titleEl.textContent = state.isAdmin ? t('topbar.titleAdmin') : t('topbar.titleConsole');
+  }
+  if (subEl) {
+    subEl.textContent = state.isAdmin ? t('topbar.subAdmin') : t('topbar.subConsole');
+  }
+  document.title = state.isAdmin ? t('docTitle.admin') : t('docTitle.console');
+}
+
+function updateAdminPill() {
+  const adminPill = $('#builder-admin-pill');
+  if (!adminPill) return;
+  if (state.parentEmail) {
+    adminPill.textContent = state.isAdmin
+      ? `🛡️ ${state.parentEmail}`
+      : `👤 ${state.parentEmail}`;
+    adminPill.className = `pill ${state.isAdmin ? 'pill-gold' : 'pill-blue'}`;
+    adminPill.classList.remove('hidden');
+  }
+}
+
 function configureConsoleMode() {
   const isCloudflare = state.mode === 'cloudflare';
+  updateConsoleModeText();
   if (!isCloudflare) {
     $('#console-signin-panel')?.classList.add('hidden');
     $('#console-hero-actions')?.classList.add('hidden');
@@ -3329,18 +3461,6 @@ function configureConsoleMode() {
   }
 
   // Cloudflare Production Mode: Parent / Admin Console only (hide local authoring tabs)
-  const titleEl = $('#topbar-title');
-  const subEl = $('#topbar-sub');
-  if (titleEl) {
-    titleEl.textContent = state.isAdmin ? 'Pyria Admin Console' : 'Pyria Console';
-  }
-  if (subEl) {
-    subEl.textContent = state.isAdmin
-      ? 'Global hero progress, trial calibration, account management & Hero Codes'
-      : 'Sync heroes across devices, track progress, Hero Codes & learning settings';
-  }
-  document.title = state.isAdmin ? 'Pyria Admin Console' : 'Pyria Console';
-
   $('#passcode-bar')?.classList.add('hidden');
   $('#tab-story')?.classList.add('hidden');
   $('#tab-health')?.classList.add('hidden');
@@ -3394,6 +3514,29 @@ function configureConsoleMode() {
 
 // ==================== BOOTSTRAP ====================
 async function init() {
+  await initI18n({ namespace: 'builder' });
+  populateLocaleSelect($('#builder-lang-select'));
+  onLocaleChange(() => {
+    applyDomTranslations(document);
+    updateConsoleModeText();
+    updateAdminPill();
+    updateLiveIndicator();
+    if (!$('#console-signin-panel')?.classList.contains('hidden')) {
+      updateSignInDynamicText();
+    }
+    populateAccountFilter();
+    if (state.bootstrapped && (state.mode !== 'cloudflare' || state.isParentAuthenticated)) {
+      renderHeroCards();
+      renderActivityStream();
+      refreshRealmTracker();
+      populateCalibrationEraRealmFilters();
+      renderCalibrationKpis();
+      renderCalibrationTable();
+      renderConceptHealth();
+      updateRealmEditorHeading();
+    }
+  });
+
   state.pendingParentLinkToken = capturePendingParentLinkToken();
   const isConsolePath = /^\/(console|admin)(\/|$)/i.test(window.location.pathname);
   if (isConsolePath) {
@@ -3417,15 +3560,7 @@ async function init() {
       state.magicLinkEnabled = Boolean(auth.magicLinkEnabled);
       const role = auth.role || (state.isAdmin ? 'admin' : state.parentEmail ? 'parent' : 'guest');
       state.isParentAuthenticated = role === 'parent' || role === 'admin';
-
-      const adminPill = $('#builder-admin-pill');
-      if (adminPill && state.parentEmail) {
-        adminPill.textContent = state.isAdmin
-          ? `🛡️ ${state.parentEmail}`
-          : `👤 ${state.parentEmail}`;
-        adminPill.className = `pill ${state.isAdmin ? 'pill-gold' : 'pill-blue'}`;
-        adminPill.classList.remove('hidden');
-      }
+      updateAdminPill();
     } else if (isConsolePath) {
       state.mode = 'cloudflare';
       state.isParentAuthenticated = false;

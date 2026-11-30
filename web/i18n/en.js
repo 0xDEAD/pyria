@@ -800,6 +800,19 @@ export const messages = {
   "ui.touch-interact-label.act": "Act",
   "ui.touch-interact.arialabel.interact": "Interact",
   "ui.touch-joystick.arialabel.virtual-thumbstick": "Virtual Thumbstick",
+  "ui.title.blurb": "Lord Null drained Pyria down to 8-bit pixels! Cast real Python spells alongside your dragon sidekick {pip} to rescue the lost dragons and bring the world back to life.",
+  "ui.charcreate.prologue": "PROLOGUE",
+  "ui.charcreate.heroName": "Hero Name",
+  "ui.charcreate.pythonExperience": "Python Experience",
+  "ui.charcreate.starterSpellbook": "Starter Spellbook",
+  "ui.charcreate.pipIntro": "Try changing the name, skin, hair, or tunic inside the quotes and press {run}! Include {confirm} when you are ready to enter Whispering Meadow!",
+  "ui.charcreate.placeholderCode": "Type Python hero calls like set_name(\"Rowan\")...",
+  "lang.label": "Language",
+  "lang.selectAria": "Select language",
+  "menu.stats.shards": "✦ {count} Shards",
+  "menu.stats.dragons": "🐉 {count} Dragons",
+  "menu.btn.savingProgress": "💾 Saving...",
+  "menu.btn.saving": "Saving...",
 };
 
 export default messages;
