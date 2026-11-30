@@ -13,10 +13,10 @@ Tracking issue: https://github.com/dknowles2/pyria/issues/194
 | --- | --- |
 | Locale resolution, catalogs, `t()`, `tPlural()`, DOM hydration | [web/js/i18n.js](../web/js/i18n.js) |
 | Which content strings may be translated, how they are keyed, overlay merge | [web/js/contentI18n.js](../web/js/contentI18n.js) |
-| English UI catalog (112 keys) | [web/i18n/en.js](../web/i18n/en.js) |
+| English UI catalog (721 keys) | [web/i18n/en.js](../web/i18n/en.js) |
 | Content overlay loading and the per-locale overlay manifest | `fetchEra` / `fetchMap` / `localizeConfig` in [web/js/api.js](../web/js/api.js) |
 | Per-hero `locale` preference | [worker/types.ts](../worker/types.ts), [worker/validation.ts](../worker/validation.ts) |
-| Marks `data-i18n` in the HTML and emits catalog entries | [scripts/i18n-extract.mjs](../scripts/i18n-extract.mjs) |
+| Marks `data-i18n` in the HTML, converts template-literal text in `web/js`, and writes overlay manifests | [scripts/i18n-extract.mjs](../scripts/i18n-extract.mjs) |
 | `npm run test:i18n` | [scripts/validate-i18n.mjs](../scripts/validate-i18n.mjs) |
 
 To add, say, Spanish:
@@ -40,14 +40,90 @@ Nothing needs a code change to add a language, and no locale can regress
 English: every lookup falls back, and a missing or broken catalog boots in
 English rather than failing.
 
-### What phase 1 did not convert
+### Converting prose out of web/js
 
-`web/js/modals.js` (~200 prose literals) and `web/js/main.js` (~60) still build
-their text inline. They are template-literal HTML woven through game logic, so
-converting them is a large mechanical diff that wants its own pass and its own
-review. `test:i18n` ratchets the count (345 today) so the number can only go
-down. The other known gap is assertion messages inside `testCode`, which
-section 5 covers.
+Player-facing text in `web/js` falls into three shapes, and they need different
+handling:
+
+1. **A JS string literal** — `runBtn.textContent = '▶ Run Python Spell'`.
+   Becomes `t('key')` directly.
+2. **HTML text inside a template literal** — `` `<h2>Trial Complete!</h2>` ``.
+   Becomes `` `<h2>${t('key')}</h2>` ``.
+   `node scripts/i18n-extract.mjs --js web/js/<file>.js <namespace> --write`
+   does these mechanically, but only where an element's whole content is one
+   plain text node.
+3. **A sentence split across markup or interpolation** —
+   `` `You now have <strong>${n} Byte Shards</strong> to spend.` ``.
+   These must become ONE key holding the markup and a `{placeholder}`, because
+   a translator handed `You now have` and `to spend.` as separate keys cannot
+   reorder them. The extractor deliberately skips them; a human groups them.
+
+All three shapes are converted across **all of `web/js`**. The ratchet is down
+to 80, and what it still counts is not player-facing text:
+
+- `console.warn` / `console.error` diagnostics
+- CSS selectors, class lists and inline style declarations
+- cutscene `speaker` names ('Elder Ada', 'Lord Null', 'Pyria World Engine')
+- the arena action trace (`move_down() -> BONK!`), which reads as program output
+- the `'Error'` fallback for a Python error type, and the sandbox `errorMessage`
+  values that `translateErrorForPip` replaces wholesale before a child sees them
+- thrown `Error` messages that only fire on a programming mistake
+  (`router.js`, `qr.js`)
+- fragments my own scanner splits mid-quote, and the doc comments in
+  `i18n.js` / `contentI18n.js` that quote example text
+
+### A module-level const cannot hold translated text
+
+`t()` has to run after `init()` settles the locale, so a translated string in a
+module-level object freezes English at import time. Two of these came up:
+
+- `VISUAL_ERA_LABELS` in `main.js` became a map of catalog **keys** plus a
+  `visualEraLabel()` helper that resolves at the call site.
+- `STORY_CUTSCENES` in `cutscene.js` became `getStoryCutscenes()`, a function
+  that rebuilds the object per call. Its callers already read it fresh, and
+  5 scenes with 22 beats is nothing to rebuild.
+- `ERA_SEQUENCE` in `cutscene3d.js` and `PYTHON_FAMILIARITY_LEVELS` in
+  `onboarding.js` keep their const shape but hold `labelKey` / `descriptionKey`
+  style fields. `onboarding.js` adds `getFamiliarityLevels()` and resolves
+  inside `getFamiliarityOption()`, so callers never see the raw keys.
+
+Default parameter values are fine, because they are evaluated per call:
+`title = t('boss.encounterTitle')` in `playCutscene()` works.
+
+### A placeholder carries data, never words or markup
+
+This is the rule that is easy to get wrong. Build the sentence in the catalog
+and pass only values:
+
+```js
+// Wrong: "more" and the <strong> are built in JS, so no translation can reach
+// them. The es test run rendered "1 more" in the middle of a Spanish sentence.
+tPlural('egg.findMore', n, { more: `<strong>${n} more</strong>` })
+
+// Right: the markup and the word live in the template.
+tPlural('egg.findMore', n, { hints: bonusHints })
+// 'egg.findMore.one': 'Find <strong>{count} more</strong> Easter Egg to …'
+```
+
+Markup inside a key is fine — these strings go through `innerHTML` already, and
+`test:i18n` checks that a translation keeps the same `{placeholders}`.
+
+**The ratchet counts all three shapes.** Getting that heuristic right took three
+passes, and each one moved the number a long way:
+
+| Heuristic | Reported |
+| --- | --- |
+| quoted JS literals only | 145 |
+| plus HTML text in template literals | 338 |
+| plus interpolated sentences | 423 |
+| plus sentences containing inline markup (it rejected any string with `<`) | 465 |
+
+If you change it again, expect another jump. What it counts now is: a string
+whose words survive stripping `${...}` and `<...>`, that is not a CSS selector,
+a class list, a style declaration or a bare call.
+
+The other known gap is assertion messages inside `testCode`, which section 5
+covers.
 
 ## 1. What there is to translate
 

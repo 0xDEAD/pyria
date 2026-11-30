@@ -43,8 +43,20 @@ English is the **single source of truth**. Translations are overlays in
 
 - Player-facing UI chrome belongs in `web/i18n/en.js`, not inline in `web/js`.
   `npm run test:text` lints that catalog under rule 0, and `npm run test:i18n`
-  ratchets how many prose literals are still hardcoded in `web/js` so the count
-  can only go down.
+  ratchets how many prose strings are still hardcoded in `web/js` so the count
+  can only go down. It also fails if a `t('key')` call names a key the catalog
+  does not define.
+- **Reuse a key only where the text is genuinely the same.** The era wipe in
+  `cutscene.js` spells its labels in capitals and the HUD spells them in mixed
+  case; pointing both at one key silently changed what the banner showed. When
+  in doubt, give the second site its own key.
+- To move text out of a `web/js` module, run
+  `node scripts/i18n-extract.mjs --js web/js/<file>.js <namespace> --write`. It
+  converts HTML text inside template literals where an element's whole content
+  is one plain text node, and leaves sentences split across markup or `${}`
+  alone — those need one key holding the markup and a `{placeholder}`, or a
+  translator gets fragments they cannot reorder. See
+  `docs/translation-support.md` section 0.
 - After adding or removing an overlay file, run
   `node scripts/i18n-extract.mjs --manifests`. The runtime only loads overlays
   listed in `content/i18n/<locale>/manifest.json`, so an unlisted translation
@@ -62,6 +74,15 @@ English is the **single source of truth**. Translations are overlays in
   fails if the code itself changed.
 - Backtick code spans, `**bold**` markers, `{placeholder}` names and line counts
   must match the English string exactly. `test:i18n` enforces this.
+- **Never call `t()` at module scope.** The locale is settled by `init()`, which
+  runs after imports, so a translated string in a module-level const freezes
+  English. Hold catalog keys instead and resolve at the call site (see
+  `visualEraLabel()` in `main.js`), or make the whole thing a function (see
+  `getStoryCutscenes()` in `cutscene.js`). Default parameter values are fine.
+- **A `{placeholder}` carries data, never words or markup.** Put the whole
+  sentence, including any `<strong>`, in the catalog value and pass only
+  numbers, names and content strings. Building `<strong>${n} more</strong>` in
+  JS and passing it in leaves the word "more" in English in every language.
 - When you edit English text that has translations, their `src` hash stops
   matching and `test:i18n` reports them stale; the runtime falls back to English
   for those keys until they are retranslated.

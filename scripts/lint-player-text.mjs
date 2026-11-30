@@ -72,6 +72,40 @@ const JARGON_RE = new Map(
 const ALLOW = [
   { file: 'web/js/modals.js', text: 'mc-code-snippet', why: 'CSS class name (web/css/style.css), not copy' },
   { file: 'web/js/pyRunner.js', text: 'object has no attribute', why: "matches CPython's own AttributeError text" },
+  // Both of these moved into the catalog from web/js/main.js unchanged. They
+  // only surface now because every catalog value is linted, where the old
+  // web/js scan matched prose-shaped literals and skipped title-case ones.
+  {
+    file: 'web/i18n/en.js',
+    text: '32-Bit Isometric',
+    why: 'fixed hardware-era label, matching README.md and the era visualStyle, not lesson prose',
+  },
+  {
+    // Covers the title card, and the from/to labels on the era wipe, which all
+    // spell the era in capitals. Narrow enough that a sentence merely using the
+    // word still fails: it has to contain this exact era name.
+    file: 'web/i18n/en.js',
+    text: '32-BIT ISOMETRIC',
+    why: 'cutscene era cards naming the same fixed hardware era as the label above',
+  },
+  {
+    file: 'web/i18n/en.js',
+    text: '64-BIT N64 GOURAUD 3D',
+    why: "minimap renderer badge, matching era-04's visualStyle; graphics jargon in a HUD label, so worth a copy review of its own",
+  },
+  {
+    file: 'web/i18n/en.js',
+    text: 'Forge Your Hero — Pyria',
+    why: 'browser tab title; the dash separates the page from the game name rather than joining a sentence',
+  },
+  // Pure separator templates: no words of their own, only placeholders and the
+  // punctuation between them, in a tab title or a modal subtitle. Listed one by
+  // one rather than as a blanket " — " rule so a real sentence with an em-dash
+  // still fails.
+  { file: 'web/i18n/en.js', text: '{hero} — Pyria', why: 'tab title separator, no prose' },
+  { file: 'web/i18n/en.js', text: '{hero} · {realm} — Pyria', why: 'tab title separator, no prose' },
+  { file: 'web/i18n/en.js', text: '{realm} — {trial}', why: 'cutscene subtitle separator, no prose' },
+  { file: 'web/i18n/en.js', text: '{trial} — {step}', why: 'trial step title separator, no prose' },
 ];
 const allowUsed = new Set();
 
