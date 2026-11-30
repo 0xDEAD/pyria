@@ -1,0 +1,170 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-01-meadow.json",
+  "entries": {
+    "name": {
+      "src": "e959e63ab465e94c",
+      "text": "Prairie Murmurante"
+    },
+    "regions/elder-ada-clearing/name": {
+      "src": "92f372ad575025c8",
+      "text": "Clairière de Sage Ada"
+    },
+    "regions/whispering-statues-grove/name": {
+      "src": "675148f77a434e41",
+      "text": "Bosquet des Statues Murmurantes"
+    },
+    "regions/bram-workshop-camp/name": {
+      "src": "1ee9560fa93c350b",
+      "text": "Campement de Bram"
+    },
+    "regions/sparkling-stream/name": {
+      "src": "c2e682a2a4c973d5",
+      "text": "Ruisseau Étincelant et Pont"
+    },
+    "regions/sunlit-orchard/name": {
+      "src": "35d92334c6d84ab2",
+      "text": "Verger Fleuri au Soleil"
+    },
+    "regions/firefly-glade/name": {
+      "src": "1d7b9936f78ba047",
+      "text": "Clairière aux Lucioles"
+    },
+    "regions/spark-logic-vault/name": {
+      "src": "f2d90d80229d57f2",
+      "text": "Coffre Logique de Spark"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/trigger-trial-01-01/label": {
+      "src": "dc0a379ab94ed144",
+      "text": "Statues à Mot de Passe (Épreuve 1.1)"
+    },
+    "entities/trigger-trial-01-02/label": {
+      "src": "3b4a083465b8967c",
+      "text": "Pont Cassé de la Prairie (Épreuve 1.2)"
+    },
+    "entities/trigger-trial-01-03/label": {
+      "src": "f2271b900187e2f0",
+      "text": "Porte Runique du Verger (Épreuve 1.3)"
+    },
+    "entities/trigger-trial-01-04/label": {
+      "src": "59fd49969d44d65b",
+      "text": "Autel de la Bannière Dragon (Épreuve 1.4)"
+    },
+    "entities/trigger-trial-01-03b/label": {
+      "src": "bfffec992eadbb5f",
+      "text": "Envoie un Signal de la Prairie"
+    },
+    "entities/trigger-trial-01-05/label": {
+      "src": "3aaf1245ad92e0ba",
+      "text": "Porte du Sanctuaire Luciole (Épreuve 1.5)"
+    },
+    "entities/trigger-trial-01-05b/label": {
+      "src": "d345b4ae9701b1b9",
+      "text": "Colle des Mots avec un Espace !"
+    },
+    "entities/trigger-trial-01-05c/label": {
+      "src": "313e2a0ce195d969",
+      "text": "La Bannière Toute Collée"
+    },
+    "entities/trigger-trial-01-06/label": {
+      "src": "66130cbba2993b4f",
+      "text": "Serrure Éclair de Spark (Épreuve 1.6)"
+    },
+    "entities/vault-spark/label": {
+      "src": "f2d90d80229d57f2",
+      "text": "Coffre Logique de Spark"
+    },
+    "entities/portal-to-ruins/label": {
+      "src": "adbc779e5fbe2896",
+      "text": "Portail vers les Ruines Moussues"
+    },
+    "entities/chest-01-01/label": {
+      "src": "84823b3ee378a19f",
+      "text": "Coffre de la Clairière Sud"
+    },
+    "entities/chest-01-02/label": {
+      "src": "d88a8121c7e49552",
+      "text": "Coffre du Bosquet aux Baies"
+    },
+    "entities/chest-01-03/label": {
+      "src": "c89c0a6ba96ba237",
+      "text": "Coffre des Roseaux du Ruisseau"
+    },
+    "entities/chest-01-04/label": {
+      "src": "ab2bcf021dcd9df6",
+      "text": "Coffre du Creux du Verger"
+    },
+    "entities/chest-01-05/label": {
+      "src": "6b5dac92eb5d3d29",
+      "text": "Coffre de l'Îlot de la Bannière"
+    },
+    "entities/chest-01-06/label": {
+      "src": "5e5f3aff6607a4ad",
+      "text": "Coffre de l'Alcôve aux Lucioles"
+    },
+    "entities/bonus-trial-01/label": {
+      "src": "bc287409aef4305c",
+      "text": "Rune secrète : L'Énigme Texte de Pip !"
+    },
+    "entities/egg-01-a/label": {
+      "src": "018816c99073e5e5",
+      "text": "Buisson Carré Suspect"
+    },
+    "entities/egg-01-a/title": {
+      "src": "39d00b589e19602f",
+      "text": "Le Bloc de Terre Interdit"
+    },
+    "entities/egg-01-a/message": {
+      "src": "b8693c2b161aeb59",
+      "text": "Tu jettes un œil derrière les feuilles et tu tombes sur un bloc d'herbe parfaitement carré avec un mot : « Ne creuse jamais tout droit vers le bas ! Signé : un villageois Minecraft sympa. »"
+    },
+    "entities/egg-01-b/label": {
+      "src": "0e4c5a8653986701",
+      "text": "Mot Violet Chiffonné"
+    },
+    "entities/egg-01-b/title": {
+      "src": "c06276c8ba12ab18",
+      "text": "Journal Secret du Seigneur Null #1"
+    },
+    "entities/egg-01-b/message": {
+      "src": "9eea8dd1a062733d",
+      "text": "Cher Journal : Jour 4. Aujourd'hui, Pip m'a piqué mon canard en plastique maléfique préféré. Si un Dompteur de Code de 10 ans sauve Spark, je déménage DIRECT dans un volcan."
+    },
+    "entities/rune-01-r1/label": {
+      "src": "6635a4d699116943",
+      "text": "Rune de Talent : L'Appel Luciole Cassé"
+    },
+    "entities/rune-01-r2/label": {
+      "src": "c03b1c532f36d92f",
+      "text": "Rune de Talent : Salue la Chouette du Verger"
+    },
+    "entities/rune-01-r3/label": {
+      "src": "034c077e32581612",
+      "text": "Rune de Talent : Appelle par-dessus le Ruisseau"
+    },
+    "entities/rune-01-r4/label": {
+      "src": "32c84fa4eedbdd0f",
+      "text": "Rune de Talent : Répare le Panneau Fleuri"
+    },
+    "entities/rune-01-r5/label": {
+      "src": "108461bc76a9177d",
+      "text": "Rune de Talent : Encourage le Brave Spark"
+    },
+    "entities/rune-01-r6/label": {
+      "src": "b9a8604ad51047a3",
+      "text": "Rune de Talent : Le Panneau Pique-Nique Collé"
+    }
+  }
+}

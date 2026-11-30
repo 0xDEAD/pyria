@@ -1,0 +1,170 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-01-shallows.json",
+  "entries": {
+    "name": {
+      "src": "c451314ea71e84c3",
+      "text": "Hauts-Fonds Coralliens"
+    },
+    "regions/realm-16-01-shallows-r0/name": {
+      "src": "2b585d4667ec05a0",
+      "text": "Camp : Hauts-Fonds Coralliens"
+    },
+    "regions/realm-16-01-shallows-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-01-shallows-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-01-shallows-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-01-shallows-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-01-shallows-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-01-shallows-r6/name": {
+      "src": "9088fe3f3b6f7897",
+      "text": "Coffre Logique de Ripple"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-08-citadel/label": {
+      "src": "a92db79911c7a02f",
+      "text": "Retour à la Citadelle Pixel de Null"
+    },
+    "entities/trigger-trial-16-01-00/label": {
+      "src": "87df25c7ad20c310",
+      "text": "Découvre print() : le Vrai Nom de say() !"
+    },
+    "entities/trigger-trial-16-01-01/label": {
+      "src": "fb1075c4e266a24e",
+      "text": "Regarde dans une Liste !"
+    },
+    "entities/trigger-trial-16-01-02/label": {
+      "src": "50dfcdd3cd427b22",
+      "text": "Répare le Crochet Manquant !"
+    },
+    "entities/trigger-trial-16-01-02b/label": {
+      "src": "a728536c2065aa1f",
+      "text": "Attrape et Affiche Deux Cristaux"
+    },
+    "entities/trigger-trial-16-01-03/label": {
+      "src": "dc111a5968af332f",
+      "text": "Premier et Dernier Cristal"
+    },
+    "entities/trigger-trial-16-01-04/label": {
+      "src": "ef9bfd67ef375130",
+      "text": "Ajoute une Perle avec .append()"
+    },
+    "entities/trigger-trial-16-01-05/label": {
+      "src": "430a3cb463d03488",
+      "text": "Remplace une Dalle de Récif Cassée"
+    },
+    "entities/trigger-trial-16-01-06/label": {
+      "src": "78ae376e5270f717",
+      "text": "Cartographie les Cristaux (Boss Ripple)"
+    },
+    "entities/vault-dragon-ripple/label": {
+      "src": "9088fe3f3b6f7897",
+      "text": "Coffre Logique de Ripple"
+    },
+    "entities/portal-to-realm-16-02-market/label": {
+      "src": "bbbd49e49d6735ee",
+      "text": "Portail vers le Marché du Bois Flotté"
+    },
+    "entities/chest-realm-16-01-shallows-1/label": {
+      "src": "45bf7f281c84935a",
+      "text": "Coffre : Hauts-Fonds Coralliens #1"
+    },
+    "entities/chest-realm-16-01-shallows-2/label": {
+      "src": "45bf7e281c8491a7",
+      "text": "Coffre : Hauts-Fonds Coralliens #2"
+    },
+    "entities/chest-realm-16-01-shallows-3/label": {
+      "src": "45bf7d281c848ff4",
+      "text": "Coffre : Hauts-Fonds Coralliens #3"
+    },
+    "entities/chest-realm-16-01-shallows-4/label": {
+      "src": "45bf7c281c848e41",
+      "text": "Coffre : Hauts-Fonds Coralliens #4"
+    },
+    "entities/chest-realm-16-01-shallows-5/label": {
+      "src": "45bf7b281c848c8e",
+      "text": "Coffre : Hauts-Fonds Coralliens #5"
+    },
+    "entities/chest-realm-16-01-shallows-6/label": {
+      "src": "45bf7a281c848adb",
+      "text": "Coffre : Hauts-Fonds Coralliens #6"
+    },
+    "entities/bonus-realm-16-01-shallows/label": {
+      "src": "ba5ddb19264b762d",
+      "text": "Rune secrète : L'Énigme Fin de Liste de Ripple"
+    },
+    "entities/egg-realm-16-01-shallows-a/label": {
+      "src": "1a326af7f3bb5abf",
+      "text": "Panneau du Bernard-l'Ermite"
+    },
+    "entities/egg-realm-16-01-shallows-a/title": {
+      "src": "f512be5150fb4d1e",
+      "text": "Astuce d'Index du Crabe"
+    },
+    "entities/egg-realm-16-01-shallows-a/message": {
+      "src": "5b904b2abbd6cd67",
+      "text": "Un petit bernard-l'ermite brandit un panneau en bois : « Coquille #0, c'est ma maison de départ. Coquille #-1, c'est ma villa de plage au bout de la rangée ! »"
+    },
+    "entities/egg-realm-16-01-shallows-b/label": {
+      "src": "1597c5354887dc8b",
+      "text": "Carnet Violet Trempé"
+    },
+    "entities/egg-realm-16-01-shallows-b/title": {
+      "src": "f3e523fd48d2cfdc",
+      "text": "Carnet de Plage du Seigneur Null"
+    },
+    "entities/egg-realm-16-01-shallows-b/message": {
+      "src": "7a564647c1b2b33d",
+      "text": "Tu repêches une note étanche du Seigneur Null : « Mémo perso : arrêter de cacher mes plans secrets dans les flaques de marée. Un crabe m'a pincé la cape. »"
+    },
+    "entities/rune-16-01-r1/label": {
+      "src": "7df8a41d4cb33fa7",
+      "text": "Rune de Talent : Ohé, Poissons du Récif"
+    },
+    "entities/rune-16-01-r2/label": {
+      "src": "c54cf0e8cc1ba321",
+      "text": "Rune de Talent : Choisis la Coquille du Milieu"
+    },
+    "entities/rune-16-01-r3/label": {
+      "src": "5f7710df65aa8a0c",
+      "text": "Rune de Talent : Le Compte d'Étoiles Plante"
+    },
+    "entities/rune-16-01-r4/label": {
+      "src": "30563085e7602c35",
+      "text": "Rune de Talent : Premier et Dernier Bateau"
+    },
+    "entities/rune-16-01-r5/label": {
+      "src": "611c7e16706ebbc6",
+      "text": "Rune de Talent : Un Crabe dans le Filet"
+    },
+    "entities/rune-16-01-r6/label": {
+      "src": "238d70f26e651cd1",
+      "text": "Rune de Talent : Répare le Drapeau Déchiré"
+    }
+  }
+}

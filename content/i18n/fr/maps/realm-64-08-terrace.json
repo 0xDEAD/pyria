@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-08-terrace.json",
+  "entries": {
+    "name": {
+      "src": "c682aebc799a6bb3",
+      "text": "Terrasse Balise"
+    },
+    "regions/realm-64-08-terrace-r0/name": {
+      "src": "21bc1079e7854f90",
+      "text": "Camp : Terrasse Balise"
+    },
+    "regions/realm-64-08-terrace-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-08-terrace-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-08-terrace-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-08-terrace-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-08-terrace-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-08-terrace-r6/name": {
+      "src": "e04ac2cc8a06b5f5",
+      "text": "Coffre Logique de Cluster"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-07-mesh/label": {
+      "src": "c8e3b7b11a3f6fc5",
+      "text": "Retour à l'Atelier Maillage"
+    },
+    "entities/trigger-trial-64-08-01/label": {
+      "src": "e7a2a136fbfc3e28",
+      "text": "Toute une Rangée d'Objets"
+    },
+    "entities/trigger-trial-64-08-02/label": {
+      "src": "2c76158ace12993d",
+      "text": "Le Total des Balises Plante"
+    },
+    "entities/trigger-trial-64-08-03/label": {
+      "src": "a90bce8318d8c56e",
+      "text": "Additionne la Rangée de Balises"
+    },
+    "entities/trigger-trial-64-08-04/label": {
+      "src": "6ed7115063c7eb00",
+      "text": "Compte les Balises Brillantes"
+    },
+    "entities/trigger-trial-64-08-05/label": {
+      "src": "6317edeeb4b2776b",
+      "text": "Écris une Étiquette de Balise"
+    },
+    "entities/trigger-trial-64-08-06/label": {
+      "src": "67f1bad7a25db779",
+      "text": "Allume la Terrasse Balise de Cluster (Boss)"
+    },
+    "entities/vault-dragon-cluster/label": {
+      "src": "e04ac2cc8a06b5f5",
+      "text": "Coffre Logique de Cluster"
+    },
+    "entities/portal-to-realm-64-09-mounting/label": {
+      "src": "3006e18269fdefbb",
+      "text": "Portail vers la Baie de Montage"
+    },
+    "entities/chest-realm-64-08-terrace-1/label": {
+      "src": "1947b837b78ba00a",
+      "text": "Coffre : Terrasse Balise #1"
+    },
+    "entities/chest-realm-64-08-terrace-2/label": {
+      "src": "1947b737b78b9e57",
+      "text": "Coffre : Terrasse Balise #2"
+    },
+    "entities/chest-realm-64-08-terrace-3/label": {
+      "src": "1947b637b78b9ca4",
+      "text": "Coffre : Terrasse Balise #3"
+    },
+    "entities/chest-realm-64-08-terrace-4/label": {
+      "src": "1947b537b78b9af1",
+      "text": "Coffre : Terrasse Balise #4"
+    },
+    "entities/chest-realm-64-08-terrace-5/label": {
+      "src": "1947b437b78b993e",
+      "text": "Coffre : Terrasse Balise #5"
+    },
+    "entities/chest-realm-64-08-terrace-6/label": {
+      "src": "1947b337b78b978b",
+      "text": "Coffre : Terrasse Balise #6"
+    },
+    "entities/bonus-realm-64-08-terrace/label": {
+      "src": "318a46c81697527f",
+      "text": "Rune secrète : L'Énigme de la Rangée de Cluster"
+    },
+    "entities/egg-realm-64-08-terrace-a/label": {
+      "src": "288e3221ff84a089",
+      "text": "Jouet Arwing Qui Tournoie"
+    },
+    "entities/egg-realm-64-08-terrace-a/title": {
+      "src": "a6f5733dbef155a7",
+      "text": "Fais un Tonneau !"
+    },
+    "entities/egg-realm-64-08-terrace-a/message": {
+      "src": "4ad42c722f60e368",
+      "text": "Une maquette de chasseur stellaire argenté trône sur le muret. Pip tapote une aile et fait « Tchip ! » : « Peppy dit d'appuyer deux fois sur Z ou R pour faire un tonneau ! »"
+    },
+    "entities/egg-realm-64-08-terrace-b/label": {
+      "src": "f609cfd85a1acd94",
+      "text": "Bobine de Fil Emmêlée"
+    },
+    "entities/egg-realm-64-08-terrace-b/title": {
+      "src": "917a98bf9d0f805b",
+      "text": "La Crampe de Calcul de Null"
+    },
+    "entities/egg-realm-64-08-terrace-b/message": {
+      "src": "e97dc8bc13f63e78",
+      "text": "La liste chiffonnée du Seigneur Null soupire : « Balise 1, Balise 2, Balise 3... J'ai perdu le fil à 7. Qui a inventé les boucles `for` d'abord ? Des frimeurs ! »"
+    },
+    "entities/rune-64-08-r1/label": {
+      "src": "1349efa9f18f6c25",
+      "text": "Rune de Talent : Lis la Troisième Capsule"
+    },
+    "entities/rune-64-08-r2/label": {
+      "src": "96d433ad2870b2ad",
+      "text": "Rune de Talent : Le Total des Capsules Plante"
+    },
+    "entities/rune-64-08-r3/label": {
+      "src": "41d388bb609f20b8",
+      "text": "Rune de Talent : Additionne la Ligne de Capsules"
+    },
+    "entities/rune-64-08-r4/label": {
+      "src": "b20277d846f04a35",
+      "text": "Rune de Talent : Compte les Capsules Chaudes"
+    },
+    "entities/rune-64-08-r5/label": {
+      "src": "a6d390c2181064ce",
+      "text": "Rune de Talent : Étiquette une Capsule Signal"
+    },
+    "entities/rune-64-08-r6/label": {
+      "src": "d60cca5d04392fca",
+      "text": "Rune de Talent : Trouve la Capsule la Plus Forte"
+    }
+  }
+}

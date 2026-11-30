@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-11-vault.json",
+  "entries": {
+    "name": {
+      "src": "b14e27d8ad959552",
+      "text": "Caveau des Potions"
+    },
+    "regions/realm-16-11-vault-r0/name": {
+      "src": "511d8f8d6e8d9fef",
+      "text": "Camp : Caveau des Potions"
+    },
+    "regions/realm-16-11-vault-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-11-vault-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-11-vault-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-11-vault-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-11-vault-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-11-vault-r6/name": {
+      "src": "6a50c2be6ff61872",
+      "text": "Coffre Logique d'Elixir"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-10-alembic/label": {
+      "src": "11d39575ec067689",
+      "text": "Retour à l'Alambic de Cristal"
+    },
+    "entities/trigger-trial-16-11-01/label": {
+      "src": "b8f9060834d43acd",
+      "text": "Liste de Dictionnaires !"
+    },
+    "entities/trigger-trial-16-11-02/label": {
+      "src": "237f640e0e238272",
+      "text": "Répare la Recherche du Caveau !"
+    },
+    "entities/trigger-trial-16-11-03/label": {
+      "src": "9af6cdd4e776a28a",
+      "text": "Additionne Tous les PV des Potions"
+    },
+    "entities/trigger-trial-16-11-04/label": {
+      "src": "c06cdb90b468decc",
+      "text": "Trouve la Potion la Plus Forte"
+    },
+    "entities/trigger-trial-16-11-05/label": {
+      "src": "5382131fd6816744",
+      "text": "Compte les Élixirs Rares"
+    },
+    "entities/trigger-trial-16-11-06/label": {
+      "src": "72f6455bffc070b3",
+      "text": "Ouvre le Caveau d'Elixir (Boss)"
+    },
+    "entities/vault-dragon-elixir/label": {
+      "src": "6a50c2be6ff61872",
+      "text": "Coffre Logique d'Elixir"
+    },
+    "entities/portal-to-realm-16-12-core/label": {
+      "src": "8ee0abe0fe2f4384",
+      "text": "Portail vers le Cœur de Magma"
+    },
+    "entities/chest-realm-16-11-vault-1/label": {
+      "src": "14181bc29960cb59",
+      "text": "Coffre : Caveau des Potions #1"
+    },
+    "entities/chest-realm-16-11-vault-2/label": {
+      "src": "141818c29960c640",
+      "text": "Coffre : Caveau des Potions #2"
+    },
+    "entities/chest-realm-16-11-vault-3/label": {
+      "src": "141819c29960c7f3",
+      "text": "Coffre : Caveau des Potions #3"
+    },
+    "entities/chest-realm-16-11-vault-4/label": {
+      "src": "14181ec29960d072",
+      "text": "Coffre : Caveau des Potions #4"
+    },
+    "entities/chest-realm-16-11-vault-5/label": {
+      "src": "14181fc29960d225",
+      "text": "Coffre : Caveau des Potions #5"
+    },
+    "entities/chest-realm-16-11-vault-6/label": {
+      "src": "14181cc29960cd0c",
+      "text": "Coffre : Caveau des Potions #6"
+    },
+    "entities/bonus-realm-16-11-vault/label": {
+      "src": "bb3f802b34c96852",
+      "text": "Rune secrète : L'Énigme Comptage d'Elixir !"
+    },
+    "entities/egg-realm-16-11-vault-a/label": {
+      "src": "c0564f9f5655bbf0",
+      "text": "Fiole Violette Pétillante"
+    },
+    "entities/egg-realm-16-11-vault-a/title": {
+      "src": "0270a07bdd8e72da",
+      "text": "Élixir Bulles-de-Rot"
+    },
+    "entities/egg-realm-16-11-vault-a/message": {
+      "src": "b218f1fc7ad0329a",
+      "text": "L'étiquette avertit : « Effet : fait faire au buveur des bulles de savon violettes à chaque hoquet pendant 60 secondes. Tenir loin des bébés dragons ! »"
+    },
+    "entities/egg-realm-16-11-vault-b/label": {
+      "src": "84bd9e11c21d1655",
+      "text": "Liste de Courses du Seigneur Null"
+    },
+    "entities/egg-realm-16-11-vault-b/title": {
+      "src": "c53a43471effdae5",
+      "text": "Courses Maléfiques"
+    },
+    "entities/egg-realm-16-11-vault-b/message": {
+      "src": "edc37b866ecdd81a",
+      "text": "Une liste de dictionnaires tombée au sol indique : '[{\"item\": \"gloom\", \"qty\": 5}, {\"item\": \"cookies\", \"qty\": 99}]'. Même les méchants adorent les cookies !"
+    },
+    "entities/rune-16-11-r1/label": {
+      "src": "43348c0ec642154c",
+      "text": "Rune de Talent : Choisis la Troisième Fiole"
+    },
+    "entities/rune-16-11-r2/label": {
+      "src": "332d7c8f3555ad80",
+      "text": "Rune de Talent : Le Parchemin Vent Manquant"
+    },
+    "entities/rune-16-11-r3/label": {
+      "src": "7c953af5774e7f14",
+      "text": "Rune de Talent : Bocaux d'Eau de Lune"
+    },
+    "entities/rune-16-11-r4/label": {
+      "src": "025ead297e5e8ea6",
+      "text": "Rune de Talent : La Plus Vieille Bouteille"
+    },
+    "entities/rune-16-11-r5/label": {
+      "src": "5271dc9cc83cea74",
+      "text": "Rune de Talent : Presque en Rupture"
+    },
+    "entities/rune-16-11-r6/label": {
+      "src": "a73b4dfa795f6a73",
+      "text": "Rune de Talent : Puissance Totale du Rayon"
+    }
+  }
+}

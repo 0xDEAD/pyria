@@ -1,0 +1,166 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-32-03-caverns.json",
+  "entries": {
+    "name": {
+      "src": "135c7d63352e495c",
+      "text": "Cavernes Prismatiques"
+    },
+    "regions/realm-32-03-caverns-r0/name": {
+      "src": "5db610141cfce789",
+      "text": "Camp : Cavernes Prismatiques"
+    },
+    "regions/realm-32-03-caverns-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-32-03-caverns-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-32-03-caverns-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-32-03-caverns-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-32-03-caverns-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-32-03-caverns-r6/name": {
+      "src": "4e9029383fbe9b45",
+      "text": "Coffre Logique de Lumina"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-32-02-foundry/label": {
+      "src": "403db47d39f81095",
+      "text": "Portail retour : Forge Céleste"
+    },
+    "entities/trigger-trial-32-03-01/label": {
+      "src": "3b0163719074087c",
+      "text": "Découvre les Sets Python !"
+    },
+    "entities/trigger-trial-32-03-02b/label": {
+      "src": "6230d8165d59ddf8",
+      "text": "Le Compteur d'Éclats Compte les Doublons"
+    },
+    "entities/trigger-trial-32-03-03/label": {
+      "src": "19f64a39ba27e0cc",
+      "text": "Vire les Éclats de Cristal en Double"
+    },
+    "entities/trigger-trial-32-03-03b/label": {
+      "src": "f1e2011c75908631",
+      "text": "Réunis Deux Sets avec l'Union (|)"
+    },
+    "entities/trigger-trial-32-03-04/label": {
+      "src": "f646e5d21bdcdb35",
+      "text": "Intersection de Sets (&)"
+    },
+    "entities/trigger-trial-32-03-04c/label": {
+      "src": "cd48ea93a7c46a53",
+      "text": "Trouve les Couleurs Que Toi Seul As"
+    },
+    "entities/trigger-trial-32-03-07/label": {
+      "src": "1958962b3688cfa1",
+      "text": "Allume les Lentilles de Lumina (Boss)"
+    },
+    "entities/vault-dragon-lumina/label": {
+      "src": "4e9029383fbe9b45",
+      "text": "Coffre Logique de Lumina"
+    },
+    "entities/portal-to-realm-32-05-archives/label": {
+      "src": "6eaeeed64a8d9e4c",
+      "text": "Portail vers les Archives de Cristal"
+    },
+    "entities/chest-realm-32-03-caverns-1/label": {
+      "src": "da2252b2c2df7ed3",
+      "text": "Coffre : Cavernes Prismatiques #1"
+    },
+    "entities/chest-realm-32-03-caverns-2/label": {
+      "src": "da2253b2c2df8086",
+      "text": "Coffre : Cavernes Prismatiques #2"
+    },
+    "entities/chest-realm-32-03-caverns-3/label": {
+      "src": "da2254b2c2df8239",
+      "text": "Coffre : Cavernes Prismatiques #3"
+    },
+    "entities/chest-realm-32-03-caverns-4/label": {
+      "src": "da2255b2c2df83ec",
+      "text": "Coffre : Cavernes Prismatiques #4"
+    },
+    "entities/chest-realm-32-03-caverns-5/label": {
+      "src": "da2256b2c2df859f",
+      "text": "Coffre : Cavernes Prismatiques #5"
+    },
+    "entities/chest-realm-32-03-caverns-6/label": {
+      "src": "da2257b2c2df8752",
+      "text": "Coffre : Cavernes Prismatiques #6"
+    },
+    "entities/bonus-realm-32-03-caverns/label": {
+      "src": "c16c46b7fa8b4164",
+      "text": "Rune secrète : L'Union de Sets de Lumina"
+    },
+    "entities/egg-realm-32-03-caverns-a/label": {
+      "src": "08facd30e68138d2",
+      "text": "Pilier Miroir Jumeau"
+    },
+    "entities/egg-realm-32-03-caverns-a/title": {
+      "src": "ce8b73d02305682b",
+      "text": "Clones Interdits !"
+    },
+    "entities/egg-realm-32-03-caverns-a/message": {
+      "src": "0901a128d1d82907",
+      "text": "Le Seigneur Null a tenté d'amener cinq clones d'ombre dans les cavernes, mais le set() de Python en a recalé quatre direct à l'entrée !"
+    },
+    "entities/egg-realm-32-03-caverns-b/label": {
+      "src": "ac85c07db70179a5",
+      "text": "Tas de Gemmes Brillantes"
+    },
+    "entities/egg-realm-32-03-caverns-b/title": {
+      "src": "85cb2c6f930eb0d0",
+      "text": "Planque à Cartes de Pip"
+    },
+    "entities/egg-realm-32-03-caverns-b/message": {
+      "src": "657e6afa7564d634",
+      "text": "Pip jette un œil dans une niche de cristal : « Hé, mes cartes dragon brillantes en double ont disparu ! Attends... qui a mis mon deck dans un set() ?! »"
+    },
+    "entities/rune-32-03-r2/label": {
+      "src": "9fea9c28b1193037",
+      "text": "Rune de Talent : Compte les Bestioles des Cavernes"
+    },
+    "entities/rune-32-03-r3/label": {
+      "src": "13ff749412afcb23",
+      "text": "Rune de Talent : Réunis les Deux Tas de Gemmes"
+    },
+    "entities/rune-32-03-r4/label": {
+      "src": "46bcb65f0ccd585d",
+      "text": "Rune de Talent : Gemmes dans les Deux Sacs"
+    },
+    "entities/rune-32-03-r7/label": {
+      "src": "b927b902addb1608",
+      "text": "Rune de Talent : Compte les Couleurs de Lanterne"
+    },
+    "entities/rune-32-03-r8/label": {
+      "src": "09a7636c08a6c99c",
+      "text": "Rune de Talent : Le Compteur Compte Deux Fois"
+    },
+    "entities/rune-32-03-r9/label": {
+      "src": "61b5d23edef58219",
+      "text": "Rune de Talent : Cristaux Uniques à Ce Tunnel"
+    }
+  }
+}

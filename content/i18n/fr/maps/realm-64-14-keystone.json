@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-14-keystone.json",
+  "entries": {
+    "name": {
+      "src": "e7b23e43dee5ae37",
+      "text": "Arche Clé-de-Voûte"
+    },
+    "regions/realm-64-14-keystone-r0/name": {
+      "src": "212dad50c6226744",
+      "text": "Camp : Arche Clé-de-Voûte"
+    },
+    "regions/realm-64-14-keystone-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-14-keystone-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-14-keystone-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-14-keystone-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-14-keystone-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-14-keystone-r6/name": {
+      "src": "4788487300e09781",
+      "text": "Coffre Logique de Keystone"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-02-courtyard/label": {
+      "src": "28a5ebf56a9d8799",
+      "text": "Retour à la Cour de Pierrelune"
+    },
+    "entities/trigger-trial-64-14-01/label": {
+      "src": "ad51b33479cc844e",
+      "text": "Laisse le Parent Préparer d'Abord"
+    },
+    "entities/trigger-trial-64-14-02/label": {
+      "src": "b2f08937a52d90d8",
+      "text": "La Pierre Gravée a Perdu son Poids"
+    },
+    "entities/trigger-trial-64-02-04/label": {
+      "src": "0fc3feaa004844d0",
+      "text": "Lance le Parent avec super().__init__()"
+    },
+    "entities/trigger-trial-64-02-04b/label": {
+      "src": "1b3716e1e111dcad",
+      "text": "Profondeur par Défaut avec super()"
+    },
+    "entities/trigger-trial-64-14-03/label": {
+      "src": "3761524e1a82e9d2",
+      "text": "Décris une Arche de Pierre"
+    },
+    "entities/trigger-trial-64-14-04/label": {
+      "src": "d0fd57873feb2a5f",
+      "text": "Scelle la Grande Arche de Keystone (Boss)"
+    },
+    "entities/vault-dragon-keystone/label": {
+      "src": "4788487300e09781",
+      "text": "Coffre Logique de Keystone"
+    },
+    "entities/portal-to-realm-64-04-sanctum/label": {
+      "src": "c163410214a5cbe6",
+      "text": "Portail vers le Sanctuaire 64-Bit de Null"
+    },
+    "entities/chest-realm-64-14-keystone-1/label": {
+      "src": "66453a83e10cf576",
+      "text": "Coffre : Arche Clé-de-Voûte #1"
+    },
+    "entities/chest-realm-64-14-keystone-2/label": {
+      "src": "66453983e10cf3c3",
+      "text": "Coffre : Arche Clé-de-Voûte #2"
+    },
+    "entities/chest-realm-64-14-keystone-3/label": {
+      "src": "66453883e10cf210",
+      "text": "Coffre : Arche Clé-de-Voûte #3"
+    },
+    "entities/chest-realm-64-14-keystone-4/label": {
+      "src": "66453f83e10cfdf5",
+      "text": "Coffre : Arche Clé-de-Voûte #4"
+    },
+    "entities/chest-realm-64-14-keystone-5/label": {
+      "src": "66453e83e10cfc42",
+      "text": "Coffre : Arche Clé-de-Voûte #5"
+    },
+    "entities/chest-realm-64-14-keystone-6/label": {
+      "src": "66453d83e10cfa8f",
+      "text": "Coffre : Arche Clé-de-Voûte #6"
+    },
+    "entities/bonus-realm-64-14-keystone/label": {
+      "src": "3685229d21d5aadd",
+      "text": "Rune secrète : L'Énigme du Parent Perdu de Keystone"
+    },
+    "entities/egg-realm-64-14-keystone-a/label": {
+      "src": "b173fc0eda04143a",
+      "text": "Statue de Manette à Trois Branches"
+    },
+    "entities/egg-realm-64-14-keystone-a/title": {
+      "src": "94795bf088f60775",
+      "text": "Il Faut Combien de Mains ?"
+    },
+    "entities/egg-realm-64-14-keystone-a/message": {
+      "src": "d1164639edcedc65",
+      "text": "Une vieille manette en pierre a trois poignées qui dépassent en dessous. Pip se gratte la tête : « Les héros 64-Bit avaient un troisième bras, ou quoi ? »"
+    },
+    "entities/egg-realm-64-14-keystone-b/label": {
+      "src": "7c0158308ad7b774",
+      "text": "Brique en Mousse Bancale"
+    },
+    "entities/egg-realm-64-14-keystone-b/title": {
+      "src": "797f192fbe9ec6ad",
+      "text": "La Fausse Clé-de-Voûte de Null"
+    },
+    "entities/egg-realm-64-14-keystone-b/message": {
+      "src": "29a95cfc5f43dd0b",
+      "text": "Planquée derrière l'arche, une éponge en mousse peinte porte une note : « À échanger quand Keystone fait la sieste. Personne ne remarquera que le pont rebondit ! »"
+    },
+    "entities/rune-64-14-r1/label": {
+      "src": "90802f1f4cb42c17",
+      "text": "Rune de Talent : Une Tuile avec Vernis"
+    },
+    "entities/rune-64-14-r2/label": {
+      "src": "213fd4fcf9682d7b",
+      "text": "Rune de Talent : La Porte de Fer Sans Hauteur"
+    },
+    "entities/rune-64-14-r3/label": {
+      "src": "724efd2f17156113",
+      "text": "Rune de Talent : Une Lampe avec Abat-Jour"
+    },
+    "entities/rune-64-14-r4/label": {
+      "src": "65632ac848fa12bf",
+      "text": "Rune de Talent : Étiquette le Tonneau Cerclé"
+    },
+    "entities/rune-64-02-r4/label": {
+      "src": "c2ac7f2246d086ba",
+      "text": "Rune de Talent : Héros sur le Mur"
+    },
+    "entities/rune-64-02-r5/label": {
+      "src": "bf62e4f266c18d73",
+      "text": "Rune de Talent : Gemme avec un Prix"
+    }
+  }
+}

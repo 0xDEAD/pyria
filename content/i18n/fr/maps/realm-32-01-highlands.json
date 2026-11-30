@@ -1,0 +1,166 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-32-01-highlands.json",
+  "entries": {
+    "name": {
+      "src": "e7b57c845881d70d",
+      "text": "Hautes Terres Blocs"
+    },
+    "regions/realm-32-01-highlands-r0/name": {
+      "src": "e5d2f529356ed18a",
+      "text": "Camp : Hautes Terres Blocs"
+    },
+    "regions/realm-32-01-highlands-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-32-01-highlands-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-32-01-highlands-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-32-01-highlands-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-32-01-highlands-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-32-01-highlands-r6/name": {
+      "src": "74fc7bef06e07988",
+      "text": "Coffre Logique de Terracrest"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-16-throne/label": {
+      "src": "b70f2af97285414f",
+      "text": "Portail retour : Trône 16-Bit de Null"
+    },
+    "entities/trigger-trial-32-01-01/label": {
+      "src": "6651c04e570f823e",
+      "text": "Découvre les Tuples 3D (x, y, z)"
+    },
+    "entities/trigger-trial-32-01-02/label": {
+      "src": "2c72b52ae9699a55",
+      "text": "Le Lecteur de Coordonnées Plante !"
+    },
+    "entities/trigger-trial-32-01-02b/label": {
+      "src": "741bc7f7658f7c9f",
+      "text": "Sépare un Point en Trois Boîtes"
+    },
+    "entities/trigger-trial-32-01-03/label": {
+      "src": "951d1bdf30106b43",
+      "text": "Monte d'une Terrasse"
+    },
+    "entities/trigger-trial-32-01-05b/label": {
+      "src": "4673fc90746e150c",
+      "text": "Crée un Point et Lis sa Hauteur"
+    },
+    "entities/trigger-trial-32-01-05/label": {
+      "src": "d7f10aea721b6e80",
+      "text": "Trouve le Plus Haut Sommet"
+    },
+    "entities/trigger-trial-32-01-06/label": {
+      "src": "4c1cc32188a59e09",
+      "text": "Lève le Pont de Terracrest (Boss)"
+    },
+    "entities/vault-dragon-terracrest/label": {
+      "src": "74fc7bef06e07988",
+      "text": "Coffre Logique de Terracrest"
+    },
+    "entities/portal-to-realm-32-07-stepstone/label": {
+      "src": "d852a46511658c48",
+      "text": "Portail vers la Crête des Marches"
+    },
+    "entities/chest-realm-32-01-highlands-1/label": {
+      "src": "03c189ccab9a5784",
+      "text": "Coffre : Hautes Terres Blocs #1"
+    },
+    "entities/chest-realm-32-01-highlands-2/label": {
+      "src": "03c18cccab9a5c9d",
+      "text": "Coffre : Hautes Terres Blocs #2"
+    },
+    "entities/chest-realm-32-01-highlands-3/label": {
+      "src": "03c18bccab9a5aea",
+      "text": "Coffre : Hautes Terres Blocs #3"
+    },
+    "entities/chest-realm-32-01-highlands-4/label": {
+      "src": "03c186ccab9a526b",
+      "text": "Coffre : Hautes Terres Blocs #4"
+    },
+    "entities/chest-realm-32-01-highlands-5/label": {
+      "src": "03c185ccab9a50b8",
+      "text": "Coffre : Hautes Terres Blocs #5"
+    },
+    "entities/chest-realm-32-01-highlands-6/label": {
+      "src": "03c188ccab9a55d1",
+      "text": "Coffre : Hautes Terres Blocs #6"
+    },
+    "entities/bonus-realm-32-01-highlands/label": {
+      "src": "71b9d2b74f388c8e",
+      "text": "Rune secrète : L'Énigme Tuple de Terracrest"
+    },
+    "entities/egg-realm-32-01-highlands-a/label": {
+      "src": "aa0fdbffe77f484a",
+      "text": "Panneau 3D Bancal"
+    },
+    "entities/egg-realm-32-01-highlands-a/title": {
+      "src": "e96eb075832cd3cd",
+      "text": "Manuel de la Troisième Dimension"
+    },
+    "entities/egg-realm-32-01-highlands-a/message": {
+      "src": "cd180055d4f4d2c0",
+      "text": "Bram a cloué un panneau d'avertissement : « Bienvenue en 32-Bit ! Merci d'arrêter de sauter de l'axe z juste pour tester la gravité ! »"
+    },
+    "entities/egg-realm-32-01-highlands-b/label": {
+      "src": "a97c7611e1e2bd7a",
+      "text": "Grosse Carte Mémoire"
+    },
+    "entities/egg-realm-32-01-highlands-b/title": {
+      "src": "4514e27d8d22933e",
+      "text": "Slot 1 : Ne Pas Débrancher !"
+    },
+    "entities/egg-realm-32-01-highlands-b/message": {
+      "src": "0a23c879a3fa94bf",
+      "text": "Une carte mémoire en plastique gris dépasse de la pierre ! Pip chuchote : « Elle a 15 blocs libres en entier ! N'éteins surtout pas la console pendant la sauvegarde ! »"
+    },
+    "entities/rune-32-01-r1/label": {
+      "src": "48bcd57efc7b32b8",
+      "text": "Rune de Talent : Sépare le Point du Camp"
+    },
+    "entities/rune-32-01-r2/label": {
+      "src": "1d81e026571ac2ef",
+      "text": "Rune de Talent : Le Lecteur de Drapeau Coince"
+    },
+    "entities/rune-32-01-r3/label": {
+      "src": "1aa563c4b7943c6e",
+      "text": "Rune de Talent : Lâche le Bloc de Pierre"
+    },
+    "entities/rune-32-01-r6/label": {
+      "src": "ede5061c7edf26b2",
+      "text": "Rune de Talent : Compte les Hautes Falaises"
+    },
+    "entities/rune-32-01-r7/label": {
+      "src": "a513d71dd10c3032",
+      "text": "Rune de Talent : Sépare le Point Vigie"
+    },
+    "entities/rune-32-01-r8/label": {
+      "src": "10c1160ef40b5cf4",
+      "text": "Rune de Talent : Marque la Crête Est"
+    }
+  }
+}

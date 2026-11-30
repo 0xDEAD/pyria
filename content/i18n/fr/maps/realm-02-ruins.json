@@ -1,0 +1,166 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-02-ruins.json",
+  "entries": {
+    "name": {
+      "src": "60890546a67cdd7d",
+      "text": "Ruines Moussues"
+    },
+    "regions/ruin-vestibule/name": {
+      "src": "93ffe084c791e1e1",
+      "text": "Vestibule Moussu"
+    },
+    "regions/pillar-courtyard/name": {
+      "src": "af4dcf4a7919b5cd",
+      "text": "Cour des Piliers Brisés"
+    },
+    "regions/sunken-cistern/name": {
+      "src": "8f0d0e0c08108a0b",
+      "text": "Citerne Engloutie"
+    },
+    "regions/torchlight-gallery/name": {
+      "src": "d8ba918d916accb1",
+      "text": "Galerie aux Flambeaux"
+    },
+    "regions/golem-forge/name": {
+      "src": "5e1e97bbee5cfe18",
+      "text": "Ancienne Forge des Golems"
+    },
+    "regions/ancient-treasury/name": {
+      "src": "7c626a818bd5adc8",
+      "text": "Trésorerie Ancienne"
+    },
+    "regions/pebble-logic-vault/name": {
+      "src": "54ec527f8ed748a5",
+      "text": "Coffre Logique de Pebble"
+    },
+    "entities/trigger-trial-02-01/label": {
+      "src": "9fae30b75cd8d379",
+      "text": "Piliers de Pierre Moussue (Épreuve 2.1)"
+    },
+    "entities/trigger-trial-02-02/label": {
+      "src": "85ec3436d2ec308a",
+      "text": "Pont Brisé du Gouffre (Épreuve 2.2)"
+    },
+    "entities/trigger-trial-02-02b/label": {
+      "src": "b65dbb140e1a02bc",
+      "text": "Un Texte dans une Boîte Variable !"
+    },
+    "entities/trigger-trial-02-02c/label": {
+      "src": "c4c27341d6e037ee",
+      "text": "Le Nom de Dragon entre Guillemets"
+    },
+    "entities/trigger-trial-02-02d/label": {
+      "src": "b924075b50e6b9b5",
+      "text": "Colle Deux Variables Texte !"
+    },
+    "entities/trigger-trial-02-03/label": {
+      "src": "0229fa60c26b6b2d",
+      "text": "Porte du Trésor de la Citerne (Épreuve 2.3)"
+    },
+    "entities/trigger-trial-02-03b/label": {
+      "src": "4eeca772d8adc3d7",
+      "text": "Additionne Deux Boîtes Variables"
+    },
+    "entities/trigger-trial-02-04/label": {
+      "src": "7b103419da3c6077",
+      "text": "Porte de la Galerie aux Flambeaux (Épreuve 2.4)"
+    },
+    "entities/trigger-trial-02-04b/label": {
+      "src": "efe099f56407b1d6",
+      "text": "Fais Grimper une Boîte Variable"
+    },
+    "entities/trigger-trial-02-05/label": {
+      "src": "d5b7127c0e4d1647",
+      "text": "Sceau du Pont Golem (Épreuve 2.5)"
+    },
+    "entities/trigger-trial-02-06/label": {
+      "src": "81a1515bd30688f2",
+      "text": "Verrou du Sanctuaire de Pebble (Épreuve 2.6)"
+    },
+    "entities/vault-pebble/label": {
+      "src": "54ec527f8ed748a5",
+      "text": "Coffre Logique de Pebble"
+    },
+    "entities/portal-to-cavern/label": {
+      "src": "aa688b236b4f2ada",
+      "text": "Portail vers la Caverne de Braise"
+    },
+    "entities/chest-02-01/label": {
+      "src": "1d5a8ef07c8f37a2",
+      "text": "Coffre de la Crypte d'Entrée"
+    },
+    "entities/chest-02-02/label": {
+      "src": "45c528eac74d74ff",
+      "text": "Coffre des Piliers Brisés"
+    },
+    "entities/chest-02-03/label": {
+      "src": "927e0ccdb0f652ea",
+      "text": "Coffre de la Citerne Engloutie"
+    },
+    "entities/chest-02-04/label": {
+      "src": "5590ae424cd61698",
+      "text": "Coffre de la Galerie aux Flambeaux"
+    },
+    "entities/chest-02-05/label": {
+      "src": "36d7ef2ae6ded9e5",
+      "text": "Coffre de la Forge des Golems"
+    },
+    "entities/chest-02-06/label": {
+      "src": "3a1dacf7efa1b6dd",
+      "text": "Coffre de la Trésorerie Ancienne"
+    },
+    "entities/bonus-trial-02/label": {
+      "src": "f8c463a6facdb144",
+      "text": "Rune secrète : Le Compteur d'Or Coincé"
+    },
+    "entities/egg-02-a/label": {
+      "src": "f72c3cef84e7cad5",
+      "text": "Marche Invisible Flottante"
+    },
+    "entities/egg-02-a/title": {
+      "src": "43e7c2b55581a6f6",
+      "text": "Checkpoint Obby #99"
+    },
+    "entities/egg-02-a/message": {
+      "src": "ba964e60721422c2",
+      "text": "Une petite dalle néon façon Roblox fait bip sous tes bottes : « CHECKPOINT ATTEINT ! Attention : briques de lave au Royaume 3, interdit de sauter par-dessus ! »"
+    },
+    "entities/egg-02-b/label": {
+      "src": "7a9ad9711a5a59a8",
+      "text": "Empreinte d'Aile Gravée"
+    },
+    "entities/egg-02-b/title": {
+      "src": "5256f2cb2e66f75c",
+      "text": "Griffures de Furie Nocturne"
+    },
+    "entities/egg-02-b/message": {
+      "src": "296f4f38f0726754",
+      "text": "Des écailles noires bien lisses brillent sur la pierre moussue ! Pip chuchote : « Wouah... On dirait qu'une Furie Nocturne est passée par ici pour grignoter du poisson ! »"
+    },
+    "entities/rune-02-r1/label": {
+      "src": "ce6e52ec0f585110",
+      "text": "Rune de Talent : Le Compteur de Mousse Mélangé"
+    },
+    "entities/rune-02-r2/label": {
+      "src": "4bc0c9a13e41f1e2",
+      "text": "Rune de Talent : Le Goûter Perdu de Pebble"
+    },
+    "entities/rune-02-r3/label": {
+      "src": "0b08b96d26b0c5ef",
+      "text": "Rune de Talent : Nomme la Vieille Statue"
+    },
+    "entities/rune-02-r4/label": {
+      "src": "6a5037c8fb2e74df",
+      "text": "Rune de Talent : Compte les Champignons"
+    },
+    "entities/rune-02-r5/label": {
+      "src": "536963e0afb70168",
+      "text": "Rune de Talent : Des Lianes sur les Piliers"
+    },
+    "entities/rune-02-r6/label": {
+      "src": "13c999001fc1b496",
+      "text": "Rune de Talent : Bram Achète un Marteau"
+    }
+  }
+}

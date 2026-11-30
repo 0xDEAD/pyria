@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-07-mesh.json",
+  "entries": {
+    "name": {
+      "src": "6c0eee6d1cc9764d",
+      "text": "Atelier Maillage"
+    },
+    "regions/realm-64-07-mesh-r0/name": {
+      "src": "3015d2fcb73d174a",
+      "text": "Camp : Atelier Maillage"
+    },
+    "regions/realm-64-07-mesh-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-07-mesh-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-07-mesh-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-07-mesh-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-07-mesh-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-07-mesh-r6/name": {
+      "src": "f1494857bf730d80",
+      "text": "Coffre Logique de Facet"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-01-valley/label": {
+      "src": "dd487fc807b6f95c",
+      "text": "Retour à la Vallée des Polygones"
+    },
+    "entities/trigger-trial-64-07-01/label": {
+      "src": "e975ff200aeb85fe",
+      "text": "Une Action Qui Modifie Son Objet"
+    },
+    "entities/trigger-trial-64-07-02/label": {
+      "src": "638a87af6493a247",
+      "text": "Le Ventilateur N'Accélère Jamais"
+    },
+    "entities/trigger-trial-64-07-03/label": {
+      "src": "609aa71b828bf404",
+      "text": "Lève la Grue de l'Atelier"
+    },
+    "entities/trigger-trial-64-07-05/label": {
+      "src": "945c70fdb19db7ea",
+      "text": "Bloque le Cadran au Maximum"
+    },
+    "entities/trigger-trial-64-07-06/label": {
+      "src": "0e8e7ee3346596d3",
+      "text": "Une Action Qui Calcule un Résultat"
+    },
+    "entities/trigger-trial-64-07-04/label": {
+      "src": "1249c1aa12200f62",
+      "text": "Allume le Four à Verre de Facet (Boss)"
+    },
+    "entities/vault-dragon-facet/label": {
+      "src": "f1494857bf730d80",
+      "text": "Coffre Logique de Facet"
+    },
+    "entities/portal-to-realm-64-08-terrace/label": {
+      "src": "61c7062d86a3a6ca",
+      "text": "Portail vers la Terrasse Balise"
+    },
+    "entities/chest-realm-64-07-mesh-1/label": {
+      "src": "6e5a3ca5f977bdc4",
+      "text": "Coffre : Atelier Maillage #1"
+    },
+    "entities/chest-realm-64-07-mesh-2/label": {
+      "src": "6e5a3fa5f977c2dd",
+      "text": "Coffre : Atelier Maillage #2"
+    },
+    "entities/chest-realm-64-07-mesh-3/label": {
+      "src": "6e5a3ea5f977c12a",
+      "text": "Coffre : Atelier Maillage #3"
+    },
+    "entities/chest-realm-64-07-mesh-4/label": {
+      "src": "6e5a39a5f977b8ab",
+      "text": "Coffre : Atelier Maillage #4"
+    },
+    "entities/chest-realm-64-07-mesh-5/label": {
+      "src": "6e5a38a5f977b6f8",
+      "text": "Coffre : Atelier Maillage #5"
+    },
+    "entities/chest-realm-64-07-mesh-6/label": {
+      "src": "6e5a3ba5f977bc11",
+      "text": "Coffre : Atelier Maillage #6"
+    },
+    "entities/bonus-realm-64-07-mesh/label": {
+      "src": "c09c787a7eadace3",
+      "text": "Rune secrète : L'Énigme d'Atelier de Facet"
+    },
+    "entities/egg-realm-64-07-mesh-a/label": {
+      "src": "1a6c77145ccb2ac1",
+      "text": "Théière en Verre Bancale"
+    },
+    "entities/egg-realm-64-07-mesh-a/title": {
+      "src": "4d6196ccaa3f6f99",
+      "text": "La Célèbre Théière de Test 3D"
+    },
+    "entities/egg-realm-64-07-mesh-a/message": {
+      "src": "cee8945dfb901fd5",
+      "text": "Bram a posé une mini théière en verre sur l'établi avec une étiquette : « Tout artiste 3D teste d'abord ses lumières sur une théière. Merci de ne pas faire de soupe dedans ! »"
+    },
+    "entities/egg-realm-64-07-mesh-b/label": {
+      "src": "3410a7ccadb1b5ee",
+      "text": "Mot sur un Gant Roussi"
+    },
+    "entities/egg-realm-64-07-mesh-b/title": {
+      "src": "823a27862aece4a9",
+      "text": "Coup de Chaud pour Null"
+    },
+    "entities/egg-realm-64-07-mesh-b/message": {
+      "src": "1de9ab4f74dbc18d",
+      "text": "Un post-it tout roussi raconte : « Note pour plus tard : ne jamais tripoter le four à verre de Facet pour vérifier si `self.heat` marche. Ma cape sent encore le pain grillé. »"
+    },
+    "entities/rune-64-01-r4/label": {
+      "src": "bab59de49e37e9f6",
+      "text": "Rune de Talent : Serre l'Étau de l'Atelier"
+    },
+    "entities/rune-64-07-r1/label": {
+      "src": "80369d6aef735cde",
+      "text": "Rune de Talent : Remonte le Fuseau de Verre"
+    },
+    "entities/rune-64-07-r2/label": {
+      "src": "4d1e15a89fd5cc98",
+      "text": "Rune de Talent : La Meule Reste Terne"
+    },
+    "entities/rune-64-07-r3/label": {
+      "src": "981076912f1c2fb0",
+      "text": "Rune de Talent : Empile les Vitres"
+    },
+    "entities/rune-64-07-r4/label": {
+      "src": "b544020def7fb7f6",
+      "text": "Rune de Talent : Le Soufflet Ne Gonfle Pas"
+    },
+    "entities/rune-64-07-r5/label": {
+      "src": "d67c2a701426778f",
+      "text": "Rune de Talent : Ne Fais Pas Déborder la Fiole"
+    }
+  }
+}

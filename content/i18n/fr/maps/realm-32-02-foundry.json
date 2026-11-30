@@ -1,0 +1,170 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-32-02-foundry.json",
+  "entries": {
+    "name": {
+      "src": "5c9ff4cae736a62d",
+      "text": "Forge Céleste"
+    },
+    "regions/realm-32-02-foundry-r0/name": {
+      "src": "c5aa1744cfbabc6a",
+      "text": "Camp : Forge Céleste"
+    },
+    "regions/realm-32-02-foundry-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-32-02-foundry-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-32-02-foundry-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-32-02-foundry-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-32-02-foundry-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-32-02-foundry-r6/name": {
+      "src": "d719b4b2ffe93552",
+      "text": "Coffre Logique d'Anvilwing"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-32-07-stepstone/label": {
+      "src": "c00a44d799da40f7",
+      "text": "Portail retour : Crête des Marches"
+    },
+    "entities/trigger-trial-32-02-01/label": {
+      "src": "b807cc15d93bfe23",
+      "text": "Listes en Une Ligne !"
+    },
+    "entities/trigger-trial-32-02-02/label": {
+      "src": "752f120326ba680c",
+      "text": "La Boucle de la Forge Ne Tourne Pas !"
+    },
+    "entities/trigger-trial-32-02-02b/label": {
+      "src": "d5d9fe138301bac8",
+      "text": "Ta Première Liste en Une Ligne"
+    },
+    "entities/trigger-trial-32-02-03/label": {
+      "src": "b59e23098ffd537b",
+      "text": "Filtre une Liste en Une Ligne"
+    },
+    "entities/trigger-trial-32-02-04/label": {
+      "src": "c2d66d22e547d3ea",
+      "text": "Crée des Coordonnées de Grille 2D"
+    },
+    "entities/trigger-trial-32-02-05/label": {
+      "src": "85b4640c2b46f858",
+      "text": "Crie les Noms des Runes"
+    },
+    "entities/trigger-trial-32-02-05b/label": {
+      "src": "d8ba9231c9bea044",
+      "text": "Enlève les Crochets dans sum()"
+    },
+    "entities/trigger-trial-32-02-06/label": {
+      "src": "9acf758178ed25b1",
+      "text": "Allume la Forge d'Anvilwing (Boss)"
+    },
+    "entities/vault-dragon-anvilwing/label": {
+      "src": "d719b4b2ffe93552",
+      "text": "Coffre Logique d'Anvilwing"
+    },
+    "entities/portal-to-realm-32-03-caverns/label": {
+      "src": "0fd6dc3c4cb2ebb3",
+      "text": "Portail vers les Cavernes Prismatiques"
+    },
+    "entities/chest-realm-32-02-foundry-1/label": {
+      "src": "9a526c74782c7864",
+      "text": "Coffre : Forge Céleste #1"
+    },
+    "entities/chest-realm-32-02-foundry-2/label": {
+      "src": "9a526f74782c7d7d",
+      "text": "Coffre : Forge Céleste #2"
+    },
+    "entities/chest-realm-32-02-foundry-3/label": {
+      "src": "9a526e74782c7bca",
+      "text": "Coffre : Forge Céleste #3"
+    },
+    "entities/chest-realm-32-02-foundry-4/label": {
+      "src": "9a526974782c734b",
+      "text": "Coffre : Forge Céleste #4"
+    },
+    "entities/chest-realm-32-02-foundry-5/label": {
+      "src": "9a526874782c7198",
+      "text": "Coffre : Forge Céleste #5"
+    },
+    "entities/chest-realm-32-02-foundry-6/label": {
+      "src": "9a526b74782c76b1",
+      "text": "Coffre : Forge Céleste #6"
+    },
+    "entities/bonus-realm-32-02-foundry/label": {
+      "src": "377bc37431c2746f",
+      "text": "Rune secrète : L'Énigme des Carrés d'Anvilwing"
+    },
+    "entities/egg-realm-32-02-foundry-a/label": {
+      "src": "bd5a1083a161f117",
+      "text": "Boîte à Goûter Rôtie"
+    },
+    "entities/egg-realm-32-02-foundry-a/title": {
+      "src": "955721248c3988f6",
+      "text": "Toast Express d'Anvilwing"
+    },
+    "entities/egg-realm-32-02-foundry-a/message": {
+      "src": "3e957beb7cd0d341",
+      "text": "Une boîte à goûter en métal repose près du four avec un mot de Bram : « Astuce de pro : une seconde sur une enclume de dragon, ça fait du pain grillé. Deux secondes, du charbon ! »"
+    },
+    "entities/egg-realm-32-02-foundry-b/label": {
+      "src": "fe69ac4ef3bcbdc5",
+      "text": "Plaque de Fer Tamponnée"
+    },
+    "entities/egg-realm-32-02-foundry-b/title": {
+      "src": "1e6fe3f8652e0b2a",
+      "text": "L'Armure Refusée du Seigneur Null"
+    },
+    "entities/egg-realm-32-02-foundry-b/message": {
+      "src": "cf7d5c2319a0d83a",
+      "text": "Un bon de commande indique : « 1x Cape de Méchant Extra-Pointue (Ignifugée). » Tamponné en bas à l'encre rouge : « Refusé par Anvilwing. »"
+    },
+    "entities/rune-32-02-r1/label": {
+      "src": "fc73b166d9f475e4",
+      "text": "Rune de Talent : Le Chariot de Charbon Mélangé"
+    },
+    "entities/rune-32-02-r2/label": {
+      "src": "092df87e6674961d",
+      "text": "Rune de Talent : Chauffe Chaque Rivet"
+    },
+    "entities/rune-32-02-r3/label": {
+      "src": "7f9d5a063a55bf5d",
+      "text": "Rune de Talent : Charges Légères Seulement"
+    },
+    "entities/rune-32-02-r4/label": {
+      "src": "3327a6ffcf01349d",
+      "text": "Rune de Talent : Cartographie le Sol de l'Enclume"
+    },
+    "entities/rune-32-02-r5/label": {
+      "src": "b8d9b01550c8515d",
+      "text": "Rune de Talent : Grave les Noms d'Épées"
+    },
+    "entities/rune-32-02-r6/label": {
+      "src": "c56aa698584b16c7",
+      "text": "Rune de Talent : Pèse les Boîtes de Boulons"
+    }
+  }
+}

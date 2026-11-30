@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-02-courtyard.json",
+  "entries": {
+    "name": {
+      "src": "368587ed5c687ce1",
+      "text": "Cour de Pierrelune"
+    },
+    "regions/realm-64-02-courtyard-r0/name": {
+      "src": "4a43e3b409aab7ae",
+      "text": "Camp : Cour de Pierrelune"
+    },
+    "regions/realm-64-02-courtyard-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-02-courtyard-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-02-courtyard-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-02-courtyard-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-02-courtyard-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-02-courtyard-r6/name": {
+      "src": "4dd12fb1261888c7",
+      "text": "Coffre Logique de Vertex"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-13-signal/label": {
+      "src": "d18351d24c0e2e84",
+      "text": "Retour à la Porte Signal"
+    },
+    "entities/trigger-trial-64-02-01/label": {
+      "src": "ddc3f0b033440ba2",
+      "text": "Classes Parentes et Enfants"
+    },
+    "entities/trigger-trial-64-02-02/label": {
+      "src": "1b1d514acdd96dae",
+      "text": "IceDragon Ne Peut Pas Rugir"
+    },
+    "entities/trigger-trial-64-02-03/label": {
+      "src": "a9dc4f1573470e42",
+      "text": "Remplace une Action Parente"
+    },
+    "entities/trigger-trial-64-02-03b/label": {
+      "src": "6d0dd0c429765d08",
+      "text": "Donne sa Vitesse à une Classe Enfant"
+    },
+    "entities/trigger-trial-64-02-05/label": {
+      "src": "4ea5ac567f4c4b9e",
+      "text": "Mets à Jour Plusieurs Objets d'un Coup"
+    },
+    "entities/trigger-trial-64-02-06/label": {
+      "src": "ccf74539ef1d81b1",
+      "text": "Déverrouille la Cour de Pierrelune (Boss)"
+    },
+    "entities/vault-dragon-vertex/label": {
+      "src": "4dd12fb1261888c7",
+      "text": "Coffre Logique de Vertex"
+    },
+    "entities/portal-to-realm-64-14-keystone/label": {
+      "src": "275f31d3829a87b4",
+      "text": "Portail vers l'Arche Clé-de-Voûte"
+    },
+    "entities/chest-realm-64-02-courtyard-1/label": {
+      "src": "2499b046b425a170",
+      "text": "Coffre : Cour de Pierrelune #1"
+    },
+    "entities/chest-realm-64-02-courtyard-2/label": {
+      "src": "2499b346b425a689",
+      "text": "Coffre : Cour de Pierrelune #2"
+    },
+    "entities/chest-realm-64-02-courtyard-3/label": {
+      "src": "2499b246b425a4d6",
+      "text": "Coffre : Cour de Pierrelune #3"
+    },
+    "entities/chest-realm-64-02-courtyard-4/label": {
+      "src": "2499b546b425a9ef",
+      "text": "Coffre : Cour de Pierrelune #4"
+    },
+    "entities/chest-realm-64-02-courtyard-5/label": {
+      "src": "2499b446b425a83c",
+      "text": "Coffre : Cour de Pierrelune #5"
+    },
+    "entities/chest-realm-64-02-courtyard-6/label": {
+      "src": "2499b746b425ad55",
+      "text": "Coffre : Cour de Pierrelune #6"
+    },
+    "entities/bonus-realm-64-02-courtyard/label": {
+      "src": "8c2419f578b3f1d7",
+      "text": "Rune secrète : L'Énigme d'Héritage de Vertex"
+    },
+    "entities/egg-realm-64-02-courtyard-a/label": {
+      "src": "17140daa9767bc19",
+      "text": "Plaque de la Fontaine Étoile"
+    },
+    "entities/egg-realm-64-02-courtyard-a/title": {
+      "src": "ca76056069e0af10",
+      "text": "L Is Real 2401"
+    },
+    "entities/egg-realm-64-02-courtyard-a/message": {
+      "src": "1bf2922d8800773d",
+      "text": "De minuscules lettres floues sont gravées au pied de la fontaine. Pip plisse les yeux à fond : « Attends... c'est écrit `Pip Is Real 2401` ou je rêve ? »"
+    },
+    "entities/egg-realm-64-02-courtyard-b/label": {
+      "src": "578dec2ca7a64d19",
+      "text": "Nez de Gargouille en Pierre"
+    },
+    "entities/egg-realm-64-02-courtyard-b/title": {
+      "src": "68c2549a89951484",
+      "text": "Air de Famille"
+    },
+    "entities/egg-realm-64-02-courtyard-b/message": {
+      "src": "34522f5c621dd791",
+      "text": "Le Seigneur Null a collé une moustache en carton sur une statue de bébé dragon avec un mot : « Tu vois ? Plus du tout l'héritier de `Dragon`, hé hé ! »"
+    },
+    "entities/rune-64-02-r1/label": {
+      "src": "a4a7c5006dc58d8c",
+      "text": "Rune de Talent : Le Héros Ne Saute Plus"
+    },
+    "entities/rune-64-02-r2/label": {
+      "src": "efa02566b76ff903",
+      "text": "Rune de Talent : Rubis Triple Éclat"
+    },
+    "entities/rune-64-02-r3/label": {
+      "src": "19a3fe872316373a",
+      "text": "Rune de Talent : Fumée ou Flamme"
+    },
+    "entities/rune-64-02-r6/label": {
+      "src": "1ec9fe0322c0c45a",
+      "text": "Rune de Talent : Boost Éclair et Bobine"
+    },
+    "entities/rune-64-02-r7/label": {
+      "src": "c47ccc85082b95f7",
+      "text": "Rune de Talent : L'Enfant Qui N'Ajoute Rien"
+    },
+    "entities/rune-64-02-r8/label": {
+      "src": "0221355ffcb4e5c9",
+      "text": "Rune de Talent : Une Boucle, Deux Décors"
+    }
+  }
+}

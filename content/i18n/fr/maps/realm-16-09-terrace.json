@@ -1,0 +1,166 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-09-terrace.json",
+  "entries": {
+    "name": {
+      "src": "b168b5c965d3d0aa",
+      "text": "Terrasse de Soufre"
+    },
+    "regions/realm-16-09-terrace-r0/name": {
+      "src": "8fdf73c3855c6a87",
+      "text": "Camp : Terrasse de Soufre"
+    },
+    "regions/realm-16-09-terrace-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-09-terrace-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-09-terrace-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-09-terrace-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-09-terrace-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-09-terrace-r6/name": {
+      "src": "bd44df4832707ae9",
+      "text": "Coffre Logique de Cinderel"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-08-chronometer/label": {
+      "src": "6e26bfc9b5a2a642",
+      "text": "Retour au Grand Chronomètre"
+    },
+    "entities/trigger-trial-16-09-01/label": {
+      "src": "8b0bb4b83f36e86b",
+      "text": "Découvre les Dictionnaires Python {} !"
+    },
+    "entities/trigger-trial-16-09-02/label": {
+      "src": "e002223f56285c3d",
+      "text": "Répare le Dictionnaire de Potions !"
+    },
+    "entities/trigger-trial-16-09-02b/label": {
+      "src": "469ae0c0face21f4",
+      "text": "Crée et Consulte un Dictionnaire"
+    },
+    "entities/trigger-trial-16-09-03/label": {
+      "src": "ec4ed28e759717d8",
+      "text": "Ajoute une Clé à un Dict"
+    },
+    "entities/trigger-trial-16-09-04/label": {
+      "src": "8d29960d80b6b6f8",
+      "text": "Modifie une Valeur de Dict"
+    },
+    "entities/trigger-trial-16-09-05/label": {
+      "src": "c9980635ca2ac5d3",
+      "text": "Lecture Sûre avec .get()"
+    },
+    "entities/trigger-trial-16-09-06/label": {
+      "src": "2becadea2f1788a0",
+      "text": "Prépare l'Élixir de Cinderel (Boss)"
+    },
+    "entities/vault-dragon-cinderel/label": {
+      "src": "bd44df4832707ae9",
+      "text": "Coffre Logique de Cinderel"
+    },
+    "entities/portal-to-realm-16-10-alembic/label": {
+      "src": "44c84a5f90f75dd5",
+      "text": "Portail vers l'Alambic de Cristal"
+    },
+    "entities/chest-realm-16-09-terrace-1/label": {
+      "src": "fda83c77675d94d1",
+      "text": "Coffre : Terrasse de Soufre #1"
+    },
+    "entities/chest-realm-16-09-terrace-2/label": {
+      "src": "fda83977675d8fb8",
+      "text": "Coffre : Terrasse de Soufre #2"
+    },
+    "entities/chest-realm-16-09-terrace-3/label": {
+      "src": "fda83a77675d916b",
+      "text": "Coffre : Terrasse de Soufre #3"
+    },
+    "entities/chest-realm-16-09-terrace-4/label": {
+      "src": "fda83f77675d99ea",
+      "text": "Coffre : Terrasse de Soufre #4"
+    },
+    "entities/chest-realm-16-09-terrace-5/label": {
+      "src": "fda84077675d9b9d",
+      "text": "Coffre : Terrasse de Soufre #5"
+    },
+    "entities/chest-realm-16-09-terrace-6/label": {
+      "src": "fda83d77675d9684",
+      "text": "Coffre : Terrasse de Soufre #6"
+    },
+    "entities/bonus-realm-16-09-terrace/label": {
+      "src": "eb5bce4c9b45325f",
+      "text": "Rune secrète : Le Test Clé de Cinderel !"
+    },
+    "entities/egg-realm-16-09-terrace-a/label": {
+      "src": "211de13c0657c1f4",
+      "text": "Marmite de Source Chaude"
+    },
+    "entities/egg-realm-16-09-terrace-a/title": {
+      "src": "bab9b78fd3a93346",
+      "text": "Œufs Durs du Volcan"
+    },
+    "entities/egg-realm-16-09-terrace-a/message": {
+      "src": "43fff5889ca097e1",
+      "text": "Un panier d'œufs trempe dans une source chaude avec la fiche recette de Cinderel : '{\"eggs\": 6, \"minutes\": 7, \"yum\": True}'."
+    },
+    "entities/egg-realm-16-09-terrace-b/label": {
+      "src": "0e60a9562816624e",
+      "text": "Bocal Poussiéreux Mystère"
+    },
+    "entities/egg-realm-16-09-terrace-b/title": {
+      "src": "28c6028cdc9ae2f5",
+      "text": "Bocal de Cornichons Mystère"
+    },
+    "entities/egg-realm-16-09-terrace-b/message": {
+      "src": "b003e4e4b65f6d51",
+      "text": "L'étiquette de Bram prévient : « Utilise toujours .get() sur les bocaux mystères ! La dernière fois que j'ai ouvert une clé absente sans vérifier, c'était des chaussettes au vinaigre. »"
+    },
+    "entities/rune-16-09-r1/label": {
+      "src": "de002737565b9e07",
+      "text": "Rune de Talent : Lis la Chaleur du Bassin"
+    },
+    "entities/rune-16-09-r2/label": {
+      "src": "3dd3497263dae049",
+      "text": "Rune de Talent : Le Bocal de Sel Cassé"
+    },
+    "entities/rune-16-09-r3/label": {
+      "src": "5ddec482259cde73",
+      "text": "Rune de Talent : Le Badge d'Or de Cinderel"
+    },
+    "entities/rune-16-09-r4/label": {
+      "src": "08e98125aea35eea",
+      "text": "Rune de Talent : Un Nouveau Bocal sur l'Étagère"
+    },
+    "entities/rune-16-09-r5/label": {
+      "src": "f14d8dcf9c99d214",
+      "text": "Rune de Talent : Utilise un Peu de Cendre"
+    },
+    "entities/rune-16-09-r6/label": {
+      "src": "92bbb1e2b72cceb2",
+      "text": "Rune de Talent : Le Carnet de Prix de Bram"
+    }
+  }
+}

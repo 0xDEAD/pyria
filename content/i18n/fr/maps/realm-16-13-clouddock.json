@@ -1,0 +1,166 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-13-clouddock.json",
+  "entries": {
+    "name": {
+      "src": "1e87cf4018b4cafd",
+      "text": "Quai des Nuages"
+    },
+    "regions/realm-16-13-clouddock-r0/name": {
+      "src": "4e58111d5436e97a",
+      "text": "Camp : Quai des Nuages"
+    },
+    "regions/realm-16-13-clouddock-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-13-clouddock-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-13-clouddock-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-13-clouddock-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-13-clouddock-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-13-clouddock-r6/name": {
+      "src": "1adce3bc15290c3f",
+      "text": "Coffre Logique de Nimbus"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-12-core/label": {
+      "src": "2f76b1b874e0e300",
+      "text": "Retour au Cœur de Magma"
+    },
+    "entities/trigger-trial-16-13-01/label": {
+      "src": "a148b0727335c957",
+      "text": "Boucles Imbriquées (Boucle dans une Boucle) !"
+    },
+    "entities/trigger-trial-16-13-02/label": {
+      "src": "7206e59cd4a26deb",
+      "text": "Répare la Boucle de la Grille Céleste !"
+    },
+    "entities/trigger-trial-16-13-02b/label": {
+      "src": "0b9393dda7ed7f8d",
+      "text": "Compte une Grille 2x3 avec range() Imbriqué"
+    },
+    "entities/trigger-trial-16-13-03/label": {
+      "src": "b5f53f823adbd012",
+      "text": "Additionne une Grille 2D de Nuages"
+    },
+    "entities/trigger-trial-16-13-04/label": {
+      "src": "56d1f31c8b80028a",
+      "text": "Compte les Paires du Quai"
+    },
+    "entities/trigger-trial-16-13-05/label": {
+      "src": "5da5fc4b0cb6dd46",
+      "text": "Trouve le Max dans une Grille 2D"
+    },
+    "entities/trigger-trial-16-13-06/label": {
+      "src": "80de9389c7e365e4",
+      "text": "Fais Décoller Nimbus du Quai (Boss)"
+    },
+    "entities/vault-dragon-nimbus/label": {
+      "src": "1adce3bc15290c3f",
+      "text": "Coffre Logique de Nimbus"
+    },
+    "entities/portal-to-realm-16-14-starbridge/label": {
+      "src": "32261267af644b69",
+      "text": "Portail vers le Pont Stellaire"
+    },
+    "entities/chest-realm-16-13-clouddock-1/label": {
+      "src": "f3282a5ee80d8574",
+      "text": "Coffre : Quai des Nuages #1"
+    },
+    "entities/chest-realm-16-13-clouddock-2/label": {
+      "src": "f3282d5ee80d8a8d",
+      "text": "Coffre : Quai des Nuages #2"
+    },
+    "entities/chest-realm-16-13-clouddock-3/label": {
+      "src": "f3282c5ee80d88da",
+      "text": "Coffre : Quai des Nuages #3"
+    },
+    "entities/chest-realm-16-13-clouddock-4/label": {
+      "src": "f328275ee80d805b",
+      "text": "Coffre : Quai des Nuages #4"
+    },
+    "entities/chest-realm-16-13-clouddock-5/label": {
+      "src": "f328265ee80d7ea8",
+      "text": "Coffre : Quai des Nuages #5"
+    },
+    "entities/chest-realm-16-13-clouddock-6/label": {
+      "src": "f328295ee80d83c1",
+      "text": "Coffre : Quai des Nuages #6"
+    },
+    "entities/bonus-realm-16-13-clouddock/label": {
+      "src": "99a41c3754ad212e",
+      "text": "Rune secrète : L'Énigme Grille de Nimbus !"
+    },
+    "entities/egg-realm-16-13-clouddock-a/label": {
+      "src": "c84316e22e36bb0a",
+      "text": "Contravention d'Aéronef Jaune"
+    },
+    "entities/egg-realm-16-13-clouddock-a/title": {
+      "src": "a333007c83bc1a52",
+      "text": "PV de Stationnement Aérien"
+    },
+    "entities/egg-realm-16-13-clouddock-a/message": {
+      "src": "69ebb6450c818961",
+      "text": "Un papier jaune vif flotte sur un poteau : « Verbalisé : 1 dirigeable de méchant violet foncé garé de travers sur la Rangée 1, Place 0 ! »"
+    },
+    "entities/egg-realm-16-13-clouddock-b/label": {
+      "src": "5f84f7634a2fef1e",
+      "text": "Banc en Nuage Moelleux"
+    },
+    "entities/egg-realm-16-13-clouddock-b/title": {
+      "src": "8dbd5258936c116f",
+      "text": "100 % Vrai Cumulus"
+    },
+    "entities/egg-realm-16-13-clouddock-b/message": {
+      "src": "f7e6fb7d63d99a5b",
+      "text": "Tu tapotes un banc de pierre peint en nuage. La plaque de Bram sourit : « Bien eu ! Les vrais nuages font des chaises nulles ! »"
+    },
+    "entities/rune-16-13-r1/label": {
+      "src": "049e9b42de3b3d75",
+      "text": "Rune de Talent : Billets de Bord d'Aéronef"
+    },
+    "entities/rune-16-13-r2/label": {
+      "src": "47fa86dad933fd0f",
+      "text": "Rune de Talent : Le Compteur de Caisses Bavard"
+    },
+    "entities/rune-16-13-r3/label": {
+      "src": "5fd52e5a1418390e",
+      "text": "Rune de Talent : Compte les Voiles"
+    },
+    "entities/rune-16-13-r4/label": {
+      "src": "9ac4cb7b5b96e961",
+      "text": "Rune de Talent : Pèse la Grille de Cargo"
+    },
+    "entities/rune-16-13-r5/label": {
+      "src": "1f7e725efc1a5a77",
+      "text": "Rune de Talent : Bannières Cerf-Volant et Drapeau"
+    },
+    "entities/rune-16-13-r6/label": {
+      "src": "6cbfe093dec2298a",
+      "text": "Rune de Talent : Scanner de Pression Céleste"
+    }
+  }
+}

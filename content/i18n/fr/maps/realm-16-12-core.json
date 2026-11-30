@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-12-core.json",
+  "entries": {
+    "name": {
+      "src": "1529f225a9e7080d",
+      "text": "Cœur de Magma"
+    },
+    "regions/realm-16-12-core-r0/name": {
+      "src": "2724cf66b4dac48a",
+      "text": "Camp : Cœur de Magma"
+    },
+    "regions/realm-16-12-core-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-12-core-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-12-core-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-12-core-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-12-core-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-12-core-r6/name": {
+      "src": "95397cc5b8cebe8c",
+      "text": "Coffre Logique de Crucible"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-11-vault/label": {
+      "src": "0a01a8662939096b",
+      "text": "Retour au Caveau des Potions"
+    },
+    "entities/trigger-trial-16-12-01/label": {
+      "src": "17792dffd2cf44fc",
+      "text": "Fonctions + Dictionnaires !"
+    },
+    "entities/trigger-trial-16-12-02/label": {
+      "src": "cb170a8d15450814",
+      "text": "Répare la Clé de Magma !"
+    },
+    "entities/trigger-trial-16-12-03/label": {
+      "src": "a0215a86587eb096",
+      "text": "Crée une Fonction Recette"
+    },
+    "entities/trigger-trial-16-12-04/label": {
+      "src": "7b6c7c4e084a0cfc",
+      "text": "Compte les Objets d'un Dico"
+    },
+    "entities/trigger-trial-16-12-05/label": {
+      "src": "96f2d98cfb47e578",
+      "text": "Fusionne Deux Dicos"
+    },
+    "entities/trigger-trial-16-12-06/label": {
+      "src": "93cdf20a49e31aba",
+      "text": "Refroidis le Cœur de Crucible (Boss Acte III)"
+    },
+    "entities/vault-dragon-crucible/label": {
+      "src": "95397cc5b8cebe8c",
+      "text": "Coffre Logique de Crucible"
+    },
+    "entities/portal-to-realm-16-13-clouddock/label": {
+      "src": "afe1ed6d137fd1b4",
+      "text": "Portail vers le Quai des Nuages"
+    },
+    "entities/chest-realm-16-12-core-1/label": {
+      "src": "c7908d306d32fa84",
+      "text": "Coffre : Cœur de Magma #1"
+    },
+    "entities/chest-realm-16-12-core-2/label": {
+      "src": "c79090306d32ff9d",
+      "text": "Coffre : Cœur de Magma #2"
+    },
+    "entities/chest-realm-16-12-core-3/label": {
+      "src": "c7908f306d32fdea",
+      "text": "Coffre : Cœur de Magma #3"
+    },
+    "entities/chest-realm-16-12-core-4/label": {
+      "src": "c7908a306d32f56b",
+      "text": "Coffre : Cœur de Magma #4"
+    },
+    "entities/chest-realm-16-12-core-5/label": {
+      "src": "c79089306d32f3b8",
+      "text": "Coffre : Cœur de Magma #5"
+    },
+    "entities/chest-realm-16-12-core-6/label": {
+      "src": "c7908c306d32f8d1",
+      "text": "Coffre : Cœur de Magma #6"
+    },
+    "entities/bonus-realm-16-12-core/label": {
+      "src": "d576cc166431a2da",
+      "text": "Rune secrète : L'Énigme Acte III de Crucible !"
+    },
+    "entities/egg-realm-16-12-core-a/label": {
+      "src": "81af156464b76cf8",
+      "text": "Long Pic à Chamallow en Fer"
+    },
+    "entities/egg-realm-16-12-core-a/title": {
+      "src": "091a6ed76fff65f9",
+      "text": "Champion du Feu de Caldeira"
+    },
+    "entities/egg-realm-16-12-core-a/message": {
+      "src": "be6e19bac4a03ee8",
+      "text": "Crucible a laissé un mot près d'une bouche de lave : « Tiens le chamallow à 1 mètre au-dessus du magma pendant 2 secondes. Doré à souhait à tous les coups ! »"
+    },
+    "entities/egg-realm-16-12-core-b/label": {
+      "src": "f80fcf5cd3729af1",
+      "text": "Cartouche de Jeu en Pierre"
+    },
+    "entities/egg-realm-16-12-core-b/title": {
+      "src": "16a5daffcd6bc439",
+      "text": "Vieille Cartouche 16-Bit"
+    },
+    "entities/egg-realm-16-12-core-b/message": {
+      "src": "658a429a8dd2b96b",
+      "text": "Une cartouche sculptée dans la pierre indique : « Dragon Quest of Pyria, Édition 1994. Ne jamais souffler la poussière dans la fente à lave ! »"
+    },
+    "entities/rune-16-12-r1/label": {
+      "src": "2d0f5fa975734cfe",
+      "text": "Rune de Talent : Bilan Santé du Golem"
+    },
+    "entities/rune-16-12-r2/label": {
+      "src": "0607e22d09b731b9",
+      "text": "Rune de Talent : Le Bac à Charbon Mélangé"
+    },
+    "entities/rune-16-12-r3/label": {
+      "src": "f8bf09296f8896eb",
+      "text": "Rune de Talent : Triple la Chaleur de la Lave"
+    },
+    "entities/rune-16-12-r4/label": {
+      "src": "6b99bc7a55e55024",
+      "text": "Rune de Talent : Compte les Roches de Lave"
+    },
+    "entities/rune-16-12-r5/label": {
+      "src": "a2e7a91c126d1032",
+      "text": "Rune de Talent : Remplis Deux Sacs"
+    },
+    "entities/rune-16-12-r6/label": {
+      "src": "2cc1afa89df0609f",
+      "text": "Rune de Talent : Total du Minerai Fusionné"
+    }
+  }
+}

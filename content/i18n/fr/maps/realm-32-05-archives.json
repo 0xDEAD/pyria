@@ -1,0 +1,166 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-32-05-archives.json",
+  "entries": {
+    "name": {
+      "src": "dfc5ee98161066c9",
+      "text": "Archives de Cristal"
+    },
+    "regions/realm-32-05-archives-r0/name": {
+      "src": "1e1557d9c903be3d",
+      "text": "Camp : Archives de Cristal"
+    },
+    "regions/realm-32-05-archives-r1/name": {
+      "src": "bbd7d09c73c90c36",
+      "text": "Passage Runique"
+    },
+    "regions/realm-32-05-archives-r2/name": {
+      "src": "22c4e639bf6b55b7",
+      "text": "Scriptorium Extérieur"
+    },
+    "regions/realm-32-05-archives-r3/name": {
+      "src": "900a84018d6a741f",
+      "text": "Terrasse des Parchemins"
+    },
+    "regions/realm-32-05-archives-r4/name": {
+      "src": "c70f821282fb4b31",
+      "text": "Voie du Haut Caveau"
+    },
+    "regions/realm-32-05-archives-r5/name": {
+      "src": "e4975bbfe1c7adf0",
+      "text": "Bibliothèque Intérieure"
+    },
+    "regions/realm-32-05-archives-r6/name": {
+      "src": "613aa288e6849f05",
+      "text": "Coffre Logique de Chronis"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-32-03-caverns/label": {
+      "src": "aa4b3124e5c77664",
+      "text": "Portail retour : Cavernes Prismatiques"
+    },
+    "entities/trigger-trial-32-05-01/label": {
+      "src": "73847a6eabd8a8f9",
+      "text": "Lis une Carte de Salles Imbriquée !"
+    },
+    "entities/trigger-trial-32-05-02/label": {
+      "src": "6985b32c3e76eab0",
+      "text": "Le KeyError des Archives !"
+    },
+    "entities/trigger-trial-32-05-03/label": {
+      "src": "62a8b6656de83125",
+      "text": "Lis le Nom d'un Boss Imbriqué"
+    },
+    "entities/trigger-trial-32-03-04b/label": {
+      "src": "138d4b9070984144",
+      "text": "Combine Deux Comptes de Caveaux"
+    },
+    "entities/trigger-trial-32-03-05/label": {
+      "src": "ea3789dc1a203e58",
+      "text": "Compare Deux Salles d'Archives"
+    },
+    "entities/trigger-trial-32-05-06/label": {
+      "src": "47dcd28df6617b88",
+      "text": "Additionne Toutes les Salles d'un Dico Imbriqué"
+    },
+    "entities/trigger-trial-32-03-06/label": {
+      "src": "0eb081648d099f87",
+      "text": "Cartographie Chaque Salle des Archives (Boss Chronis)"
+    },
+    "entities/vault-dragon-chronis/label": {
+      "src": "613aa288e6849f05",
+      "text": "Coffre Logique de Chronis"
+    },
+    "entities/portal-to-realm-32-08-deepvault/label": {
+      "src": "57039f4f4c19f744",
+      "text": "Portail vers les Archives Profondes"
+    },
+    "entities/chest-32-05-1/label": {
+      "src": "0a675bfea62282d8",
+      "text": "Coffre : Archives de Cristal #1"
+    },
+    "entities/chest-32-05-2/label": {
+      "src": "0a675efea62287f1",
+      "text": "Coffre : Archives de Cristal #2"
+    },
+    "entities/chest-32-05-3/label": {
+      "src": "0a675dfea622863e",
+      "text": "Coffre : Archives de Cristal #3"
+    },
+    "entities/chest-32-05-4/label": {
+      "src": "0a6760fea6228b57",
+      "text": "Coffre : Archives de Cristal #4"
+    },
+    "entities/chest-32-05-5/label": {
+      "src": "0a675ffea62289a4",
+      "text": "Coffre : Archives de Cristal #5"
+    },
+    "entities/chest-32-05-6/label": {
+      "src": "0a6762fea6228ebd",
+      "text": "Coffre : Archives de Cristal #6"
+    },
+    "entities/bonus-realm-32-05-archives/label": {
+      "src": "3c4828d85d49b411",
+      "text": "Rune secrète : L'Énigme Clé Imbriquée de Chronis"
+    },
+    "entities/egg-realm-32-05-archives-a/label": {
+      "src": "08e83d5753d0dab0",
+      "text": "Boîte dans une Boîte"
+    },
+    "entities/egg-realm-32-05-archives-a/title": {
+      "src": "41cf99d1d47e88b5",
+      "text": "Coffres Poupées Russes de Chronis"
+    },
+    "entities/egg-realm-32-05-archives-a/message": {
+      "src": "2479542b1ab78951",
+      "text": "Tu ouvres un coffre et trouves un plus petit coffre, contenant un mini coffre, avec un mot dedans : « Bravo, tu viens de tester les dictionnaires imbriqués en vrai ! »"
+    },
+    "entities/egg-realm-32-05-archives-b/label": {
+      "src": "4b822e79e4f43962",
+      "text": "Fiche de Retard de Bibliothèque"
+    },
+    "entities/egg-realm-32-05-archives-b/title": {
+      "src": "ea2dbf2e909c8928",
+      "text": "400 Ans de Retard !"
+    },
+    "entities/egg-realm-32-05-archives-b/message": {
+      "src": "948f750c5fef2a64",
+      "text": "Une fiche d'archive indique : « Comment Avoir l'Air Effrayant en Cape, emprunté par le Seigneur Null. Amende de retard : 9 000 Éclats de Byte. »"
+    },
+    "entities/rune-32-03-r5/label": {
+      "src": "c75e1009236ab5e3",
+      "text": "Rune de Talent : Poissons du Bassin Brillant"
+    },
+    "entities/rune-32-03-r6/label": {
+      "src": "9f38e33cbe262c47",
+      "text": "Rune de Talent : Par Où Sortir ?"
+    },
+    "entities/rune-32-05-r1/label": {
+      "src": "a116828e6ba64dba",
+      "text": "Rune de Talent : Le Rayon à l'Envers"
+    },
+    "entities/rune-32-05-r2/label": {
+      "src": "1ec7185fc6c6deda",
+      "text": "Rune de Talent : Lis un Titre de Parchemin"
+    },
+    "entities/rune-32-05-r5/label": {
+      "src": "68b05f4a2fb28f89",
+      "text": "Rune de Talent : Compte Chaque Bougie"
+    },
+    "entities/rune-32-05-r7/label": {
+      "src": "1c682715fd21af44",
+      "text": "Rune de Talent : Lis la Carte de la Salle aux Lampes"
+    }
+  }
+}

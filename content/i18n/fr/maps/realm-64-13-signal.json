@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-13-signal.json",
+  "entries": {
+    "name": {
+      "src": "1d52974a3e2c2c3c",
+      "text": "Porte Signal"
+    },
+    "regions/realm-64-13-signal-r0/name": {
+      "src": "e36e0a658ba8e9a9",
+      "text": "Camp : Porte Signal"
+    },
+    "regions/realm-64-13-signal-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-13-signal-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-13-signal-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-13-signal-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-13-signal-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-13-signal-r6/name": {
+      "src": "0a3c1ed71a143f25",
+      "text": "Coffre Logique de Latch"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-05-workshop/label": {
+      "src": "ed815c45759f5e3a",
+      "text": "Retour à l'Arène Poly-Forge"
+    },
+    "entities/trigger-trial-64-13-01/label": {
+      "src": "003212323633f016",
+      "text": "Un Objet Qui Se Souvient de Son État"
+    },
+    "entities/trigger-trial-64-13-02/label": {
+      "src": "235b29d76fbeb9ff",
+      "text": "La Porte Déjà Ouverte se Rouvre"
+    },
+    "entities/trigger-trial-64-13-03/label": {
+      "src": "dae81e243af5e79f",
+      "text": "Crée une Lampe Qui Bascule"
+    },
+    "entities/trigger-trial-64-13-04/label": {
+      "src": "6c55087fd7880024",
+      "text": "Une Action Qui Refuse"
+    },
+    "entities/trigger-trial-64-13-05/label": {
+      "src": "2eea4c281752f01d",
+      "text": "Passe par Trois États"
+    },
+    "entities/trigger-trial-64-13-06/label": {
+      "src": "dacde4bafdcdabbe",
+      "text": "Déclenche le Grand Signal de Latch (Boss)"
+    },
+    "entities/vault-dragon-latch/label": {
+      "src": "0a3c1ed71a143f25",
+      "text": "Coffre Logique de Latch"
+    },
+    "entities/portal-to-realm-64-02-courtyard/label": {
+      "src": "308e5a2918dd37e0",
+      "text": "Portail vers la Cour de Pierrelune"
+    },
+    "entities/chest-realm-64-13-signal-1/label": {
+      "src": "b15ea9552c542cf3",
+      "text": "Coffre : Porte Signal #1"
+    },
+    "entities/chest-realm-64-13-signal-2/label": {
+      "src": "b15eaa552c542ea6",
+      "text": "Coffre : Porte Signal #2"
+    },
+    "entities/chest-realm-64-13-signal-3/label": {
+      "src": "b15eab552c543059",
+      "text": "Coffre : Porte Signal #3"
+    },
+    "entities/chest-realm-64-13-signal-4/label": {
+      "src": "b15eac552c54320c",
+      "text": "Coffre : Porte Signal #4"
+    },
+    "entities/chest-realm-64-13-signal-5/label": {
+      "src": "b15ead552c5433bf",
+      "text": "Coffre : Porte Signal #5"
+    },
+    "entities/chest-realm-64-13-signal-6/label": {
+      "src": "b15eae552c543572",
+      "text": "Coffre : Porte Signal #6"
+    },
+    "entities/bonus-realm-64-13-signal/label": {
+      "src": "29f3c977e84aeed3",
+      "text": "Rune secrète : L'Énigme Mi-Ouverte de Latch"
+    },
+    "entities/egg-realm-64-13-signal-a/label": {
+      "src": "73ac3b6b692bc374",
+      "text": "Ocarina de Pierre Bleue"
+    },
+    "entities/egg-realm-64-13-signal-a/title": {
+      "src": "f0cee4c173f4ea0e",
+      "text": "Chant de la Porte à Six Notes"
+    },
+    "entities/egg-realm-64-13-signal-a/message": {
+      "src": "d97efa7e4460906c",
+      "text": "Le vent siffle dans une flûte en pierre bleue gravée : Droite, A, Bas, Droite, A, Bas ! Pip regarde sa montre : « Ouf, heureusement que le temps n'est pas revenu au Jour 1 ! »"
+    },
+    "entities/egg-realm-64-13-signal-b/label": {
+      "src": "4b5f01d110f0b5fc",
+      "text": "Bouton Rouge Coincé"
+    },
+    "entities/egg-realm-64-13-signal-b/title": {
+      "src": "b4b17950da8c88da",
+      "text": "Ne Pas Appuyer (Signé Null)"
+    },
+    "entities/egg-realm-64-13-signal-b/message": {
+      "src": "e9dc392201246760",
+      "text": "Un gros bouton rouge est couvert de scotch : « Si tu ne t'appelles pas Seigneur Null, laisse cette porte fermée ! Oui, je parle bien de toi et du petit dragon ! »"
+    },
+    "entities/rune-64-13-r1/label": {
+      "src": "16c586a656dffe31",
+      "text": "Rune de Talent : La Valve Se Souvient"
+    },
+    "entities/rune-64-13-r2/label": {
+      "src": "4dbad267631ea54d",
+      "text": "Rune de Talent : L'Alarme Sonne Deux Fois"
+    },
+    "entities/rune-64-13-r3/label": {
+      "src": "90514d3a34965e9b",
+      "text": "Rune de Talent : Crée un Interrupteur"
+    },
+    "entities/rune-64-13-r4/label": {
+      "src": "fbd30d279594bfbf",
+      "text": "Rune de Talent : Le Pont Refuse de Descendre"
+    },
+    "entities/rune-64-13-r5/label": {
+      "src": "b5644075a555d439",
+      "text": "Rune de Talent : Trois États de la Porte du Four"
+    },
+    "entities/rune-64-13-r6/label": {
+      "src": "c4f45eb9ead41036",
+      "text": "Rune de Talent : L'Ascenseur Veut du Courant"
+    }
+  }
+}

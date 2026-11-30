@@ -1,0 +1,170 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-32-04-citadel.json",
+  "entries": {
+    "name": {
+      "src": "c80565cb41e87f14",
+      "text": "Citadelle Polygone de Null"
+    },
+    "regions/realm-32-04-citadel-r0/name": {
+      "src": "0bb5734c74563481",
+      "text": "Camp : Citadelle Polygone de Null"
+    },
+    "regions/realm-32-04-citadel-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-32-04-citadel-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-32-04-citadel-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-32-04-citadel-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-32-04-citadel-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-32-04-citadel-r6/name": {
+      "src": "9778143dc27d9d71",
+      "text": "Coffre Logique de Vortex"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-32-06-bastion/label": {
+      "src": "c70be03b7e981500",
+      "text": "Portail retour : Bastion Bouclier"
+    },
+    "entities/trigger-trial-32-04-01/label": {
+      "src": "298c37da7d3f4fcc",
+      "text": "Attrape un Mauvais input() avec try / except !"
+    },
+    "entities/trigger-trial-32-04-02/label": {
+      "src": "48924f22b4e6557c",
+      "text": "Le Bouclier Glitch Ne Tourne Pas ! (et pass)"
+    },
+    "entities/trigger-trial-32-04-03/label": {
+      "src": "40775655b5dd9824",
+      "text": "Lecteur de Nombres Blindé"
+    },
+    "entities/trigger-trial-32-04-03b/label": {
+      "src": "585f9f92ca54d04a",
+      "text": "Division Entière (//)"
+    },
+    "entities/trigger-trial-32-04-04/label": {
+      "src": "38de6eeea10b485d",
+      "text": "Sort de Division Blindé"
+    },
+    "entities/trigger-trial-32-04-04b/label": {
+      "src": "7701338c3dbe9192",
+      "text": "Mets au Carré avec **"
+    },
+    "entities/trigger-trial-32-04-05/label": {
+      "src": "55a0dfd2d039493c",
+      "text": "Distance 3D au Carré"
+    },
+    "entities/trigger-trial-32-04-06/label": {
+      "src": "5258add683588981",
+      "text": "Fais Sauter le Cœur Polygone (Boss Ère 3)"
+    },
+    "entities/vault-dragon-vortex/label": {
+      "src": "9778143dc27d9d71",
+      "text": "Coffre Logique de Vortex"
+    },
+    "entities/portal-to-realm-64-01-valley/label": {
+      "src": "d54a1630a66ee1dd",
+      "text": "Portail vers la Vallée des Polygones"
+    },
+    "entities/chest-realm-32-04-citadel-1/label": {
+      "src": "3bf0cfcc0e1c9d4b",
+      "text": "Coffre : Citadelle Polygone de Null #1"
+    },
+    "entities/chest-realm-32-04-citadel-2/label": {
+      "src": "3bf0d0cc0e1c9efe",
+      "text": "Coffre : Citadelle Polygone de Null #2"
+    },
+    "entities/chest-realm-32-04-citadel-3/label": {
+      "src": "3bf0d1cc0e1ca0b1",
+      "text": "Coffre : Citadelle Polygone de Null #3"
+    },
+    "entities/chest-realm-32-04-citadel-4/label": {
+      "src": "3bf0d2cc0e1ca264",
+      "text": "Coffre : Citadelle Polygone de Null #4"
+    },
+    "entities/chest-realm-32-04-citadel-5/label": {
+      "src": "3bf0d3cc0e1ca417",
+      "text": "Coffre : Citadelle Polygone de Null #5"
+    },
+    "entities/chest-realm-32-04-citadel-6/label": {
+      "src": "3bf0d4cc0e1ca5ca",
+      "text": "Coffre : Citadelle Polygone de Null #6"
+    },
+    "entities/bonus-realm-32-04-citadel/label": {
+      "src": "c675f9e1a1b46959",
+      "text": "Rune secrète : L'Énigme Couronne 32-Bit de Vortex"
+    },
+    "entities/egg-realm-32-04-citadel-a/label": {
+      "src": "6894741fb980d129",
+      "text": "Poster de Méchant Froissé"
+    },
+    "entities/egg-realm-32-04-citadel-a/title": {
+      "src": "19f0e728b845faee",
+      "text": "Affiche Ratée du Seigneur Null"
+    },
+    "entities/egg-realm-32-04-citadel-a/message": {
+      "src": "765618a7d0bf24d7",
+      "text": "Une bannière barrée dans un coin annonce : « Bienvenue dans la Citadelle de Null de Null ! » Dessous en tout petit : « Qui a imprimé mon panneau deux fois ?! »"
+    },
+    "entities/egg-realm-32-04-citadel-b/label": {
+      "src": "8a24ab146ec93cdb",
+      "text": "Statue de Manette à Trois Branches"
+    },
+    "entities/egg-realm-32-04-citadel-b/title": {
+      "src": "3b180519b41eebf7",
+      "text": "Avant-Goût 64-Bit !"
+    },
+    "entities/egg-realm-32-04-citadel-b/message": {
+      "src": "3d62ca9427e91f28",
+      "text": "Une drôle de manette en pierre à trois poignées ronronne près du portail ! Pip penche la tête : « Attends... ils ont combien de mains les héros 64-Bit ?! »"
+    },
+    "entities/rune-32-04-r1/label": {
+      "src": "3dd6e1d1bdac33a4",
+      "text": "Rune de Talent : Le Pass Qui Déraille"
+    },
+    "entities/rune-32-04-r2/label": {
+      "src": "98c3232d975690ec",
+      "text": "Rune de Talent : Le Bouclier Lecteur de Code"
+    },
+    "entities/rune-32-04-r3/label": {
+      "src": "29ab21681e8a726f",
+      "text": "Rune de Talent : Partage les Éclats Également"
+    },
+    "entities/rune-32-04-r4/label": {
+      "src": "e79e038320222d2a",
+      "text": "Rune de Talent : Le Sort de Partage Juste"
+    },
+    "entities/rune-32-04-r5/label": {
+      "src": "2bf6adee1df3bffa",
+      "text": "Rune de Talent : Remplis la Salle Cube"
+    },
+    "entities/rune-32-04-r6/label": {
+      "src": "b2ad02fafc6726cb",
+      "text": "Rune de Talent : Quelle Distance jusqu'au Cœur ?"
+    }
+  }
+}

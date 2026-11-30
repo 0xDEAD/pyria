@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-02-market.json",
+  "entries": {
+    "name": {
+      "src": "deb139ab39c3c85f",
+      "text": "Marché du Bois Flotté"
+    },
+    "regions/realm-16-02-market-r0/name": {
+      "src": "cce4983b7bcfee0c",
+      "text": "Camp : Marché du Bois Flotté"
+    },
+    "regions/realm-16-02-market-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-02-market-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-02-market-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-02-market-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-02-market-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-02-market-r6/name": {
+      "src": "9ccbfd3d6a3455ce",
+      "text": "Coffre Logique de Gullwing"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-01-shallows/label": {
+      "src": "dafdab6898b6e86e",
+      "text": "Retour aux Hauts-Fonds Coralliens"
+    },
+    "entities/trigger-trial-16-02-01/label": {
+      "src": "c8ae1e1582fd26c9",
+      "text": "Parcourir une Liste en Boucle !"
+    },
+    "entities/trigger-trial-16-02-02/label": {
+      "src": "6431e776f7d92b1b",
+      "text": "Répare la Boucle des Caisses !"
+    },
+    "entities/trigger-trial-16-02-03/label": {
+      "src": "c5af7c8f662d38d0",
+      "text": "Compte le Poids de la Cargaison"
+    },
+    "entities/trigger-trial-16-02-04/label": {
+      "src": "4fa19a5a92152606",
+      "text": "Repère un Trésor Rare avec `in`"
+    },
+    "entities/trigger-trial-16-02-05/label": {
+      "src": "7f2c08235ec0bedf",
+      "text": "Sonne la Cloche du Port avec range()"
+    },
+    "entities/trigger-trial-16-02-06/label": {
+      "src": "082972436cb2fc0c",
+      "text": "Déballe le Quai de Gullwing (Boss)"
+    },
+    "entities/vault-dragon-gullwing/label": {
+      "src": "9ccbfd3d6a3455ce",
+      "text": "Coffre Logique de Gullwing"
+    },
+    "entities/portal-to-realm-16-03-grotto/label": {
+      "src": "c1db10b8371f2cbf",
+      "text": "Portail vers la Grotte aux Perles"
+    },
+    "entities/chest-realm-16-02-market-1/label": {
+      "src": "c20b9c096f659dbe",
+      "text": "Coffre : Marché du Bois Flotté #1"
+    },
+    "entities/chest-realm-16-02-market-2/label": {
+      "src": "c20b9b096f659c0b",
+      "text": "Coffre : Marché du Bois Flotté #2"
+    },
+    "entities/chest-realm-16-02-market-3/label": {
+      "src": "c20b9a096f659a58",
+      "text": "Coffre : Marché du Bois Flotté #3"
+    },
+    "entities/chest-realm-16-02-market-4/label": {
+      "src": "c20ba1096f65a63d",
+      "text": "Coffre : Marché du Bois Flotté #4"
+    },
+    "entities/chest-realm-16-02-market-5/label": {
+      "src": "c20ba0096f65a48a",
+      "text": "Coffre : Marché du Bois Flotté #5"
+    },
+    "entities/chest-realm-16-02-market-6/label": {
+      "src": "c20b9f096f65a2d7",
+      "text": "Coffre : Marché du Bois Flotté #6"
+    },
+    "entities/bonus-realm-16-02-market/label": {
+      "src": "81860cbd8694b804",
+      "text": "Rune secrète : Le Test `in` de Gullwing !"
+    },
+    "entities/egg-realm-16-02-market-a/label": {
+      "src": "e57a40b7e06fa0b2",
+      "text": "Tonneau de Canards en Plastique"
+    },
+    "entities/egg-realm-16-02-market-a/title": {
+      "src": "a539a332731392fb",
+      "text": "L'Escouade Débug de Bram"
+    },
+    "entities/egg-realm-16-02-market-a/message": {
+      "src": "a0aeae3a35db4d05",
+      "text": "Des dizaines de canards jaunes portent de minuscules bonnets de marin ! L'étiquette de Bram dit : « Explique ta boucle cassée à un canard. Ça marche à tous les coups ! »"
+    },
+    "entities/egg-realm-16-02-market-b/label": {
+      "src": "808b34bbafc16560",
+      "text": "Avis de Recherche Mouette"
+    },
+    "entities/egg-realm-16-02-market-b/title": {
+      "src": "a8f50c7a4b5cf51f",
+      "text": "Ennemi Public #0"
+    },
+    "entities/egg-realm-16-02-market-b/message": {
+      "src": "a00dfe4ebebfee6e",
+      "text": "Une affiche du port prévient : « Recherchée : une mouette bruyante qui a volé trois sandwichs au poisson en une seule boucle for. Répond au nom de Capitaine Mouette. »"
+    },
+    "entities/rune-16-02-r1/label": {
+      "src": "7826d841d5514925",
+      "text": "Rune de Talent : Appelle les Voiles"
+    },
+    "entities/rune-16-02-r2/label": {
+      "src": "d757add324d82142",
+      "text": "Rune de Talent : La Boucle du Filet Déraille"
+    },
+    "entities/rune-16-02-r3/label": {
+      "src": "7ebcb629cbb75e6c",
+      "text": "Rune de Talent : Remplis la Bourse d'Or"
+    },
+    "entities/rune-16-02-r4/label": {
+      "src": "2c174396f88bd53b",
+      "text": "Rune de Talent : À Manipuler avec Soin"
+    },
+    "entities/rune-16-02-r5/label": {
+      "src": "d372c0e7bf2be179",
+      "text": "Rune de Talent : Lève l'Ancre"
+    },
+    "entities/rune-16-02-r6/label": {
+      "src": "555482671a6a9bce",
+      "text": "Rune de Talent : Numérote les Radeaux"
+    }
+  }
+}

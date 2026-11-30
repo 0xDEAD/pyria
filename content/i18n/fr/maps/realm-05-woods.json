@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-05-woods.json",
+  "entries": {
+    "name": {
+      "src": "ddcab52d87046756",
+      "text": "Bois des Échos"
+    },
+    "regions/realm-05-woods-r0/name": {
+      "src": "d8ddbfcaf16b2503",
+      "text": "Camp : Bois des Échos"
+    },
+    "regions/realm-05-woods-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-05-woods-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-05-woods-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-05-woods-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-05-woods-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-05-woods-r6/name": {
+      "src": "70e7fca94e5241e0",
+      "text": "Coffre Logique de Bramble"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-04-hollow/label": {
+      "src": "446b68ee7e4d1b8f",
+      "text": "Retour à la Combe Givrée"
+    },
+    "entities/trigger-trial-05-01/label": {
+      "src": "ae33b9e5001eeb7f",
+      "text": "Les Deux Doivent Être Vrais : and"
+    },
+    "entities/trigger-trial-05-02/label": {
+      "src": "3285e0a8a43c3df7",
+      "text": "Répare la Logique du Bois des Échos !"
+    },
+    "entities/trigger-trial-05-02b/label": {
+      "src": "849cfb1d02881f10",
+      "text": "Deux Clés pour Une Porte (and)"
+    },
+    "entities/trigger-trial-05-03/label": {
+      "src": "8b623b8b20cb5813",
+      "text": "Niveau et Carte (and + Comparaisons)"
+    },
+    "entities/trigger-trial-05-03b/label": {
+      "src": "1e3f9ead3f2ff69d",
+      "text": "L'Un ou l'Autre Suffit : or"
+    },
+    "entities/trigger-trial-05-04/label": {
+      "src": "2920ddbc8e36c082",
+      "text": "Traverse le Ravin (or + Comparaisons)"
+    },
+    "entities/trigger-trial-05-05/label": {
+      "src": "5fca01f39ddd4cab",
+      "text": "Inverse Tout : not"
+    },
+    "entities/trigger-trial-05-05b/label": {
+      "src": "0e3bec8cb1004af7",
+      "text": "Le Contrôle des Lianes Emmêlées"
+    },
+    "entities/trigger-trial-05-06/label": {
+      "src": "d79d084a5457fea1",
+      "text": "Réveille Bramble (Boss Logique)"
+    },
+    "entities/vault-dragon-bramble/label": {
+      "src": "70e7fca94e5241e0",
+      "text": "Coffre Logique de Bramble"
+    },
+    "entities/portal-to-realm-06-crypt/label": {
+      "src": "219259d7ca4cb6d4",
+      "text": "Portail vers la Crypte Engloutie"
+    },
+    "entities/chest-realm-05-woods-1/label": {
+      "src": "429f98fd73fb68f5",
+      "text": "Coffre : Bois des Échos #1"
+    },
+    "entities/chest-realm-05-woods-2/label": {
+      "src": "429f95fd73fb63dc",
+      "text": "Coffre : Bois des Échos #2"
+    },
+    "entities/chest-realm-05-woods-3/label": {
+      "src": "429f96fd73fb658f",
+      "text": "Coffre : Bois des Échos #3"
+    },
+    "entities/chest-realm-05-woods-4/label": {
+      "src": "429f93fd73fb6076",
+      "text": "Coffre : Bois des Échos #4"
+    },
+    "entities/chest-realm-05-woods-5/label": {
+      "src": "429f94fd73fb6229",
+      "text": "Coffre : Bois des Échos #5"
+    },
+    "entities/chest-realm-05-woods-6/label": {
+      "src": "429f91fd73fb5d10",
+      "text": "Coffre : Bois des Échos #6"
+    },
+    "entities/bonus-realm-05-woods/label": {
+      "src": "7b2b515a6d553ddf",
+      "text": "Rune secrète : L'Écho Cloué au Sol"
+    },
+    "entities/egg-realm-05-woods-a/label": {
+      "src": "47c96f9c08a87015",
+      "text": "Hochet de Souche Creuse"
+    },
+    "entities/egg-realm-05-woods-a/title": {
+      "src": "439ef8ce5be8a661",
+      "text": "Esprit Feuille de la Forêt"
+    },
+    "entities/egg-realm-05-woods-a/message": {
+      "src": "7c3ab2395221d0f0",
+      "text": "Un minuscule esprit de la forêt sort la tête de la souche avec un hochet en bois : « Coucou, Dompteur de Code ! Tu as trouvé ma cachette ! Surtout ne dis pas à Bramble où je planque mes glands en rab. »"
+    },
+    "entities/egg-realm-05-woods-b/label": {
+      "src": "e203d55e8530f3f8",
+      "text": "Mot Gravé dans l'Arbre"
+    },
+    "entities/egg-realm-05-woods-b/title": {
+      "src": "c06278c8ba12ae7e",
+      "text": "Journal Secret du Seigneur Null #3"
+    },
+    "entities/egg-realm-05-woods-b/message": {
+      "src": "b62ce6628c166928",
+      "text": "Cher Journal : j'ai mis une serrure 'and' sur les bois, et un écureuil est quand même entré parce que je l'ai tapé en majuscules. Pourquoi Python est aussi tatillon sur les minuscules ?!"
+    },
+    "entities/rune-05-r1/label": {
+      "src": "e04e78f8ec65d05b",
+      "text": "Rune de Talent : La Porte AND Trop Forte"
+    },
+    "entities/rune-05-r2/label": {
+      "src": "982251053f3b39ef",
+      "text": "Rune de Talent : Nid de Glands et Plumes"
+    },
+    "entities/rune-05-r3/label": {
+      "src": "016a5f4a66f490b9",
+      "text": "Rune de Talent : La Tarte de l'Écureuil"
+    },
+    "entities/rune-05-r4/label": {
+      "src": "eb7501fa0828a56a",
+      "text": "Rune de Talent : L'Arbre Creux de la Chouette"
+    },
+    "entities/rune-05-r5/label": {
+      "src": "822a45d8db0ce5d2",
+      "text": "Rune de Talent : Pas de Pluie, Bon Feu"
+    },
+    "entities/rune-05-r6/label": {
+      "src": "f2cd047622552434",
+      "text": "Rune de Talent : Répare le Sentier Brumeux"
+    }
+  }
+}

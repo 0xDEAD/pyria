@@ -1,0 +1,166 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-04-lighthouse.json",
+  "entries": {
+    "name": {
+      "src": "90bebec9ad25d40b",
+      "text": "Phare du Maelström"
+    },
+    "regions/realm-16-04-lighthouse-r0/name": {
+      "src": "0bffcc20624043a8",
+      "text": "Camp : Phare du Maelström"
+    },
+    "regions/realm-16-04-lighthouse-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-04-lighthouse-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-04-lighthouse-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-04-lighthouse-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-04-lighthouse-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-04-lighthouse-r6/name": {
+      "src": "a43c20aea6bb6279",
+      "text": "Coffre Logique de Tempest"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-03-grotto/label": {
+      "src": "afb05c1fa581a35b",
+      "text": "Retour à la Grotte aux Perles"
+    },
+    "entities/trigger-trial-16-04-01/label": {
+      "src": "6e91f137c4d8c24d",
+      "text": "Filtrer les Balises en Boucle !"
+    },
+    "entities/trigger-trial-16-04-02/label": {
+      "src": "4b529615a5d52a42",
+      "text": "Répare l'Ajout de Balise !"
+    },
+    "entities/trigger-trial-16-04-03/label": {
+      "src": "c1bdb170d04abc1d",
+      "text": "Double Chaque Signal"
+    },
+    "entities/trigger-trial-16-04-04/label": {
+      "src": "53e00ae9cf33674d",
+      "text": "Classe les Vagues"
+    },
+    "entities/trigger-trial-16-04-04b/label": {
+      "src": "6ee2cfaea4cfa99b",
+      "text": "Échange des Lettres avec .replace()"
+    },
+    "entities/trigger-trial-16-04-05/label": {
+      "src": "ce1b1d975b5b41b7",
+      "text": "Décode et Nettoie le Signal"
+    },
+    "entities/trigger-trial-16-04-06/label": {
+      "src": "940f25592f077d70",
+      "text": "Allume la Lentille du Phare (Boss Tempest)"
+    },
+    "entities/vault-dragon-tempest/label": {
+      "src": "a43c20aea6bb6279",
+      "text": "Coffre Logique de Tempest"
+    },
+    "entities/portal-to-realm-16-05-courtyard/label": {
+      "src": "82bb33645517da86",
+      "text": "Portail vers la Cour de Laiton"
+    },
+    "entities/chest-realm-16-04-lighthouse-1/label": {
+      "src": "83d01bd5b0453e82",
+      "text": "Coffre : Phare du Maelström #1"
+    },
+    "entities/chest-realm-16-04-lighthouse-2/label": {
+      "src": "83d01ad5b0453ccf",
+      "text": "Coffre : Phare du Maelström #2"
+    },
+    "entities/chest-realm-16-04-lighthouse-3/label": {
+      "src": "83d019d5b0453b1c",
+      "text": "Coffre : Phare du Maelström #3"
+    },
+    "entities/chest-realm-16-04-lighthouse-4/label": {
+      "src": "83d018d5b0453969",
+      "text": "Coffre : Phare du Maelström #4"
+    },
+    "entities/chest-realm-16-04-lighthouse-5/label": {
+      "src": "83d017d5b04537b6",
+      "text": "Coffre : Phare du Maelström #5"
+    },
+    "entities/chest-realm-16-04-lighthouse-6/label": {
+      "src": "83d016d5b0453603",
+      "text": "Coffre : Phare du Maelström #6"
+    },
+    "entities/bonus-realm-16-04-lighthouse/label": {
+      "src": "ca48edf2d6cbaf51",
+      "text": "Rune secrète : L'Énigme Acte I de Tempest !"
+    },
+    "entities/egg-realm-16-04-lighthouse-a/label": {
+      "src": "86eeae3f4037bf48",
+      "text": "Corne de Brume Mégaphone"
+    },
+    "entities/egg-realm-16-04-lighthouse-a/title": {
+      "src": "ac897e1e8e2edbab",
+      "text": "Ne Pas Souffler Dedans !"
+    },
+    "entities/egg-realm-16-04-lighthouse-a/message": {
+      "src": "2ea4ee9b9efe990e",
+      "text": "Une plaque en laiton près de la corne géante dit : « Pip a testé cette corne une fois. Toutes les tasses de thé du 3e étage ont dégringolé l'escalier. »"
+    },
+    "entities/egg-realm-16-04-lighthouse-b/label": {
+      "src": "f0cf5639eb7b9344",
+      "text": "Étiquette d'Imperméable Froissée"
+    },
+    "entities/egg-realm-16-04-lighthouse-b/title": {
+      "src": "630a87f7ba93fa5e",
+      "text": "Coup de Gueule Météo de Null"
+    },
+    "entities/egg-realm-16-04-lighthouse-b/message": {
+      "src": "bbe571f18a9cc6ca",
+      "text": "Le Seigneur Null a griffonné sur une serviette : « Les capes maléfiques sont horribles dans le vent marin. Je déplace ma base secrète au sec dans une belle tour d'horloge ! »"
+    },
+    "entities/rune-16-04-r1/label": {
+      "src": "b222e4210473a4ec",
+      "text": "Rune de Talent : Garde les Vents Doux"
+    },
+    "entities/rune-16-04-r2/label": {
+      "src": "0001538be1a94789",
+      "text": "Rune de Talent : Le Collecteur de Lampes Coince"
+    },
+    "entities/rune-16-04-r3/label": {
+      "src": "5bcfe57e393b5eef",
+      "text": "Rune de Talent : Remplis l'Huile de Lampe"
+    },
+    "entities/rune-16-04-r4/label": {
+      "src": "13f36b2253b06c4d",
+      "text": "Rune de Talent : Fenêtres Allumées ou Éteintes"
+    },
+    "entities/rune-16-04-r5/label": {
+      "src": "65b434f9e2f6f91d",
+      "text": "Rune de Talent : Allume le Panneau"
+    },
+    "entities/rune-16-04-r6/label": {
+      "src": "8df37f119d4d8ee9",
+      "text": "Rune de Talent : Lis le Journal de Bord"
+    }
+  }
+}

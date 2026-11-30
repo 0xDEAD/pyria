@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-03-cavern.json",
+  "entries": {
+    "name": {
+      "src": "4ab1009c1894d951",
+      "text": "Caverne de Braise"
+    },
+    "regions/realm-03-cavern-r0/name": {
+      "src": "c48a0d2c5e63729e",
+      "text": "Camp : Caverne de Braise"
+    },
+    "regions/realm-03-cavern-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-03-cavern-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-03-cavern-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-03-cavern-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-03-cavern-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-03-cavern-r6/name": {
+      "src": "c85ef4d68d5d77d7",
+      "text": "Coffre Logique d'Emberwing"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-02-ruins/label": {
+      "src": "d509b9f9b2fdc112",
+      "text": "Retour aux Ruines Moussues"
+    },
+    "entities/trigger-trial-03-01/label": {
+      "src": "b0e890a22129f864",
+      "text": "Vrai ou Faux ? Comparer des Nombres"
+    },
+    "entities/trigger-trial-03-02/label": {
+      "src": "d77a2f039fa1d883",
+      "text": "Répare les Deux-Points Manquants !"
+    },
+    "entities/trigger-trial-03-03/label": {
+      "src": "eafe2398d298cc87",
+      "text": "Répare le Décalage !"
+    },
+    "entities/trigger-trial-03-03b/label": {
+      "src": "21d1b61d473c8d78",
+      "text": "Bascule un Interrupteur (True / False)"
+    },
+    "entities/trigger-trial-03-03c/label": {
+      "src": "c5a5c48851585197",
+      "text": "Ton Premier Test if (>)"
+    },
+    "entities/trigger-trial-03-04/label": {
+      "src": "fc0662632fde8653",
+      "text": "Répare = vs == !"
+    },
+    "entities/trigger-trial-03-04b/label": {
+      "src": "b9270abe0ad3b8d6",
+      "text": "Teste l'Égalité (==)"
+    },
+    "entities/trigger-trial-03-05/label": {
+      "src": "3b129d11d16ccd89",
+      "text": "Serrure à Mot Secret (if / else)"
+    },
+    "entities/trigger-trial-03-06/label": {
+      "src": "2189b36bcee91286",
+      "text": "Libère Emberwing (Boss Conditions)"
+    },
+    "entities/vault-dragon-emberwing/label": {
+      "src": "c85ef4d68d5d77d7",
+      "text": "Coffre Logique d'Emberwing"
+    },
+    "entities/portal-to-realm-04-hollow/label": {
+      "src": "ad2f4fa6636d6ceb",
+      "text": "Portail vers la Combe Givrée"
+    },
+    "entities/chest-realm-03-cavern-1/label": {
+      "src": "77d772bdebc64860",
+      "text": "Coffre : Caverne de Braise #1"
+    },
+    "entities/chest-realm-03-cavern-2/label": {
+      "src": "77d775bdebc64d79",
+      "text": "Coffre : Caverne de Braise #2"
+    },
+    "entities/chest-realm-03-cavern-3/label": {
+      "src": "77d774bdebc64bc6",
+      "text": "Coffre : Caverne de Braise #3"
+    },
+    "entities/chest-realm-03-cavern-4/label": {
+      "src": "77d777bdebc650df",
+      "text": "Coffre : Caverne de Braise #4"
+    },
+    "entities/chest-realm-03-cavern-5/label": {
+      "src": "77d776bdebc64f2c",
+      "text": "Coffre : Caverne de Braise #5"
+    },
+    "entities/chest-realm-03-cavern-6/label": {
+      "src": "77d779bdebc65445",
+      "text": "Coffre : Caverne de Braise #6"
+    },
+    "entities/bonus-realm-03-cavern/label": {
+      "src": "413e9c02115856c1",
+      "text": "Rune secrète : La Flamme Froide"
+    },
+    "entities/egg-realm-03-cavern-a/label": {
+      "src": "2ac54390fb38be86",
+      "text": "Page Violette Roussie"
+    },
+    "entities/egg-realm-03-cavern-a/title": {
+      "src": "c06279c8ba12b031",
+      "text": "Journal Secret du Seigneur Null #2"
+    },
+    "entities/egg-realm-03-cavern-a/message": {
+      "src": "795c4c2550c1dadb",
+      "text": "Cher Journal : j'ai déménagé dans un volcan comme promis ! Mauvaise nouvelle : j'ai fait tomber ma cape préférée dans la lave et Emberwing s'est moqué de mes bottes grillées."
+    },
+    "entities/egg-realm-03-cavern-b/label": {
+      "src": "165811707e1c8b17",
+      "text": "Panneau du Seau d'Obsidienne"
+    },
+    "entities/egg-realm-03-cavern-b/title": {
+      "src": "bbe71f59c807b18f",
+      "text": "Conseil de Mineur de Lave"
+    },
+    "entities/egg-realm-03-cavern-b/message": {
+      "src": "021a9f867110aa04",
+      "text": "Un panneau de pierre près du magma indique : « Conseil d'un mineur cubique sympa : verse de l'eau sur la lave pour faire de l'obsidienne ! N'essaie pas de nager dedans pour gagner du temps. »"
+    },
+    "entities/rune-03-r1/label": {
+      "src": "2782faf2a686707f",
+      "text": "Rune de Talent : Le Conduit de Vapeur Muet"
+    },
+    "entities/rune-03-r2/label": {
+      "src": "c2ab824c0c18d242",
+      "text": "Rune de Talent : Allume la Torche de la Grotte"
+    },
+    "entities/rune-03-r3/label": {
+      "src": "527b32361332f145",
+      "text": "Rune de Talent : La Lave est-elle Sûre ?"
+    },
+    "entities/rune-03-r4/label": {
+      "src": "0d782600b27efd50",
+      "text": "Rune de Talent : Le Goûter d'Emberwing"
+    },
+    "entities/rune-03-r5/label": {
+      "src": "0a52d94a44a6900b",
+      "text": "Rune de Talent : Repère le Cristal de Feu"
+    },
+    "entities/rune-03-r6/label": {
+      "src": "aa09cd56c1cc5284",
+      "text": "Rune de Talent : Torches dans le Tunnel"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-07-keep.json",
+  "entries": {
+    "name": {
+      "src": "c56f9e21a2adb681",
+      "text": "Donjon d'Obsidienne"
+    },
+    "regions/realm-07-keep-r0/name": {
+      "src": "18083e8a873c2f8e",
+      "text": "Camp : Donjon d'Obsidienne"
+    },
+    "regions/realm-07-keep-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-07-keep-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-07-keep-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-07-keep-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-07-keep-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-07-keep-r6/name": {
+      "src": "cc045d1d1aa56112",
+      "text": "Coffre Logique de Gale"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-06-crypt/label": {
+      "src": "f5aabdd9569b0370",
+      "text": "Retour à la Crypte Engloutie"
+    },
+    "entities/trigger-trial-07-01/label": {
+      "src": "1ee6fefc62944c18",
+      "text": "Devine la Boucle du Vent !"
+    },
+    "entities/trigger-trial-07-02/label": {
+      "src": "98829e84cb1d3e6f",
+      "text": "Répare la Boucle du Vent Cassée !"
+    },
+    "entities/trigger-trial-07-02b/label": {
+      "src": "590bcf764baaba06",
+      "text": "La Boucle de Gale Mal Décalée"
+    },
+    "entities/trigger-trial-07-03/label": {
+      "src": "9a28e114d1bbb45e",
+      "text": "Sonne les Quatre Cors de Gale"
+    },
+    "entities/trigger-trial-07-03b/label": {
+      "src": "b0c1c0924983c0f2",
+      "text": "Espionne la Variable de Boucle"
+    },
+    "entities/trigger-trial-07-04/label": {
+      "src": "7871fef547305339",
+      "text": "Acclame la Tour du Ciel"
+    },
+    "entities/trigger-trial-07-04b/label": {
+      "src": "846a2e79cac35800",
+      "text": "Charge avec += dans une Boucle"
+    },
+    "entities/trigger-trial-07-05/label": {
+      "src": "04fb9293ed69f898",
+      "text": "Compte les Lettres Runiques"
+    },
+    "entities/trigger-trial-07-06/label": {
+      "src": "7b0c377fd772c318",
+      "text": "Charge les Cinq Turbines de Gale (Boss)"
+    },
+    "entities/vault-dragon-gale/label": {
+      "src": "cc045d1d1aa56112",
+      "text": "Coffre Logique de Gale"
+    },
+    "entities/portal-to-realm-08-citadel/label": {
+      "src": "cb1cbe35d306f473",
+      "text": "Portail vers la Citadelle Pixel de Null"
+    },
+    "entities/chest-realm-07-keep-1/label": {
+      "src": "569acee2af778dd0",
+      "text": "Coffre : Donjon d'Obsidienne #1"
+    },
+    "entities/chest-realm-07-keep-2/label": {
+      "src": "569ad1e2af7792e9",
+      "text": "Coffre : Donjon d'Obsidienne #2"
+    },
+    "entities/chest-realm-07-keep-3/label": {
+      "src": "569ad0e2af779136",
+      "text": "Coffre : Donjon d'Obsidienne #3"
+    },
+    "entities/chest-realm-07-keep-4/label": {
+      "src": "569ad3e2af77964f",
+      "text": "Coffre : Donjon d'Obsidienne #4"
+    },
+    "entities/chest-realm-07-keep-5/label": {
+      "src": "569ad2e2af77949c",
+      "text": "Coffre : Donjon d'Obsidienne #5"
+    },
+    "entities/chest-realm-07-keep-6/label": {
+      "src": "569ad5e2af7799b5",
+      "text": "Coffre : Donjon d'Obsidienne #6"
+    },
+    "entities/bonus-realm-07-keep/label": {
+      "src": "e6056c078aee1e33",
+      "text": "Rune secrète : L'Énigme à l'Envers de Gale !"
+    },
+    "entities/egg-realm-07-keep-a/label": {
+      "src": "2c1ce1ec22d6c1b7",
+      "text": "Devoir Emporté par le Vent"
+    },
+    "entities/egg-realm-07-keep-a/title": {
+      "src": "e68901697fc62b1d",
+      "text": "La Punition Boucle du Seigneur Null"
+    },
+    "entities/egg-realm-07-keep-a/message": {
+      "src": "7632bc1735838a51",
+      "text": "Un parchemin froissé vole contre les créneaux : « Je ne copierai plus le même sort 100 fois. » Le Seigneur Null l'a recopié 99 fois à la main au lieu d'utiliser une boucle for."
+    },
+    "entities/egg-realm-07-keep-b/label": {
+      "src": "b6e8a1c31e8fb3c5",
+      "text": "Girouette Qui Tournoie"
+    },
+    "entities/egg-realm-07-keep-b/title": {
+      "src": "e7c247fcf4329340",
+      "text": "Rampe de Paravoile"
+    },
+    "entities/egg-realm-07-keep-b/message": {
+      "src": "bf35f6cd13a23c75",
+      "text": "Pip déploie ses petites ailes dans le courant ascendant : « Regarde, pas de jauge d'endurance verte ! Attends qu'on sauve Gale pour attraper un vrai vent arrière ! »"
+    },
+    "entities/rune-07-r1/label": {
+      "src": "e3aa33001bbc17b1",
+      "text": "Rune de Talent : La Boucle du Drapeau Figé"
+    },
+    "entities/rune-07-r2/label": {
+      "src": "b65d2cfa178732b9",
+      "text": "Rune de Talent : La Boucle du Cerf-Volant Plat"
+    },
+    "entities/rune-07-r3/label": {
+      "src": "7d71c8df6e95f50a",
+      "text": "Rune de Talent : Sonne les Cloches de la Tour"
+    },
+    "entities/rune-07-r4/label": {
+      "src": "90a758b229794bb2",
+      "text": "Rune de Talent : Appelle les Quatre Vents"
+    },
+    "entities/rune-07-r5/label": {
+      "src": "6199c3e9e5205078",
+      "text": "Rune de Talent : Gonfle les Voiles"
+    },
+    "entities/rune-07-r6/label": {
+      "src": "7d5f53e8bdde5a3b",
+      "text": "Rune de Talent : Compte le Nom Secret de Gale"
+    }
+  }
+}

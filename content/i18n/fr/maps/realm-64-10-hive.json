@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-10-hive.json",
+  "entries": {
+    "name": {
+      "src": "69b7dae52a5049a9",
+      "text": "Galerie Ruche"
+    },
+    "regions/realm-64-02-courtyard-r0/name": {
+      "src": "696e9f207ea4ccb6",
+      "text": "Camp : Galerie Ruche"
+    },
+    "regions/realm-64-02-courtyard-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-02-courtyard-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-02-courtyard-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-02-courtyard-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-02-courtyard-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-02-courtyard-r6/name": {
+      "src": "a1ef3b4427c7a133",
+      "text": "Coffre Logique de Hive"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-09-mounting/label": {
+      "src": "9d711dd008b329f6",
+      "text": "Retour à la Baie de Montage"
+    },
+    "entities/trigger-trial-64-10-01/label": {
+      "src": "645e9e7f2352398e",
+      "text": "Un Objet Qui Garde une Liste"
+    },
+    "entities/trigger-trial-64-10-02/label": {
+      "src": "84576606e6ad47e5",
+      "text": "La Ruche Se Compte Elle-Même"
+    },
+    "entities/trigger-trial-64-10-03/label": {
+      "src": "8b57cbcc35c8c5b8",
+      "text": "Bâtis une Ruche autour d'un Essaim"
+    },
+    "entities/trigger-trial-64-10-04/label": {
+      "src": "ab6c9b3f5719f159",
+      "text": "Additionne le Miel de la Ruche"
+    },
+    "entities/trigger-trial-64-10-05/label": {
+      "src": "6d2a260055152ba1",
+      "text": "Accueille une Nouvelle Abeille"
+    },
+    "entities/trigger-trial-64-10-06/label": {
+      "src": "052f0e2b02497fe8",
+      "text": "Réveille la Grande Galerie de Hive (Boss)"
+    },
+    "entities/vault-dragon-hive/label": {
+      "src": "a1ef3b4427c7a133",
+      "text": "Coffre Logique de Hive"
+    },
+    "entities/portal-to-realm-64-11-scale/label": {
+      "src": "f4f980f13124df09",
+      "text": "Portail vers la Cour des Écailles"
+    },
+    "entities/chest-realm-64-10-hive-1/label": {
+      "src": "447e018ae8ba9df8",
+      "text": "Coffre : Galerie Ruche #1"
+    },
+    "entities/chest-realm-64-10-hive-2/label": {
+      "src": "447e048ae8baa311",
+      "text": "Coffre : Galerie Ruche #2"
+    },
+    "entities/chest-realm-64-10-hive-3/label": {
+      "src": "447e038ae8baa15e",
+      "text": "Coffre : Galerie Ruche #3"
+    },
+    "entities/chest-realm-64-10-hive-4/label": {
+      "src": "447e068ae8baa677",
+      "text": "Coffre : Galerie Ruche #4"
+    },
+    "entities/chest-realm-64-10-hive-5/label": {
+      "src": "447e058ae8baa4c4",
+      "text": "Coffre : Galerie Ruche #5"
+    },
+    "entities/chest-realm-64-10-hive-6/label": {
+      "src": "447e088ae8baa9dd",
+      "text": "Coffre : Galerie Ruche #6"
+    },
+    "entities/bonus-realm-64-10-hive/label": {
+      "src": "95612c2a8c375476",
+      "text": "Rune secrète : L'Énigme de l'Essaim de Hive"
+    },
+    "entities/egg-realm-64-10-hive-a/label": {
+      "src": "13ee26cc5732fe72",
+      "text": "Pièce de Puzzle Dorée"
+    },
+    "entities/egg-realm-64-10-hive-a/title": {
+      "src": "686ecabfbd9d013d",
+      "text": "Une Pièce de Puzzle dans la Ruche"
+    },
+    "entities/egg-realm-64-10-hive-a/message": {
+      "src": "56eb4c91ac2ac781",
+      "text": "Une pièce de puzzle en or brillant vibre dans une alcôve ! Pip fredonne un air de banjo tout gai : « Plus que 99 pièces de puzzle dorées à choper ! »"
+    },
+    "entities/egg-realm-64-10-hive-b/label": {
+      "src": "a6e62db1cf00beac",
+      "text": "Pot de Miel Collant"
+    },
+    "entities/egg-realm-64-10-hive-b/title": {
+      "src": "b7f3f5a98361dfac",
+      "text": "Le Goûter Raté du Seigneur Null"
+    },
+    "entities/egg-realm-64-10-hive-b/message": {
+      "src": "9eea8189375ec526",
+      "text": "Un pot de miel vide porte une empreinte violette et un mot : « J'ai voulu soudoyer les abeilles mécaniques avec de la confiture. Résultat : poursuivi sur trois étages ! »"
+    },
+    "entities/rune-64-10-r1/label": {
+      "src": "06b89b03570b20ba",
+      "text": "Rune de Talent : Compte les Œufs du Nid"
+    },
+    "entities/rune-64-10-r2/label": {
+      "src": "90a74ada8df9d56a",
+      "text": "Rune de Talent : Le Casier Se Mesure Lui-Même"
+    },
+    "entities/rune-64-10-r3/label": {
+      "src": "274a9d7317706b26",
+      "text": "Rune de Talent : Crée une Caisse d'Éclats"
+    },
+    "entities/rune-64-10-r4/label": {
+      "src": "0c9fa75a798e8ebf",
+      "text": "Rune de Talent : Pèse Toute la Caisse"
+    },
+    "entities/rune-64-10-r5/label": {
+      "src": "bc1e4a94a1e010b9",
+      "text": "Rune de Talent : Ajoute un Éclat à la Caisse"
+    },
+    "entities/rune-64-10-r6/label": {
+      "src": "d1b94bc4e59f007d",
+      "text": "Rune de Talent : Ne Compte que les Éclats Vifs"
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-32-06-bastion.json",
+  "entries": {
+    "name": {
+      "src": "8687f8757b1a4378",
+      "text": "Bastion Bouclier"
+    },
+    "regions/realm-32-06-bastion-r0/name": {
+      "src": "55a56800efde02b5",
+      "text": "Camp : Bastion Bouclier"
+    },
+    "regions/realm-32-06-bastion-r1/name": {
+      "src": "77863eb4ff2eb7f8",
+      "text": "Passage de l'Orage"
+    },
+    "regions/realm-32-06-bastion-r2/name": {
+      "src": "25a966e523158b4c",
+      "text": "Rempart Extérieur"
+    },
+    "regions/realm-32-06-bastion-r3/name": {
+      "src": "fc475f5fe4ac9fd3",
+      "text": "Terrasse des Vents"
+    },
+    "regions/realm-32-06-bastion-r4/name": {
+      "src": "3e1c7f3ea92dc2db",
+      "text": "Créneaux Supérieurs"
+    },
+    "regions/realm-32-06-bastion-r5/name": {
+      "src": "d4459c4f0aea6328",
+      "text": "Donjon Intérieur"
+    },
+    "regions/realm-32-06-bastion-r6/name": {
+      "src": "4ae3ebca41485f24",
+      "text": "Coffre Logique d'Aegis"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-32-08-deepvault/label": {
+      "src": "743f5ec51962ea2b",
+      "text": "Portail retour : Archives Profondes"
+    },
+    "entities/trigger-trial-32-06-01/label": {
+      "src": "e7adde2111315705",
+      "text": "Comment try / except Protège Ton Code !"
+    },
+    "entities/trigger-trial-32-06-02/label": {
+      "src": "22c964b1bc4b14dc",
+      "text": "Les Deux-Points Cassés du Bouclier !"
+    },
+    "entities/trigger-trial-32-06-02b/label": {
+      "src": "cf7f86c5a419795c",
+      "text": "Attrape un Mauvais Nombre"
+    },
+    "entities/trigger-trial-32-06-03/label": {
+      "src": "7191206c95461d03",
+      "text": "Ajoute un Boost Bouclier Sans Risque"
+    },
+    "entities/trigger-trial-32-06-04/label": {
+      "src": "be7218797973a986",
+      "text": "Attrape la Division par Zéro (ZeroDivisionError)"
+    },
+    "entities/trigger-trial-32-06-05/label": {
+      "src": "fbaa8396fe8c577e",
+      "text": "Attrape une Clé Manquante (KeyError)"
+    },
+    "entities/trigger-trial-32-06-06/label": {
+      "src": "50649a1330d8b09f",
+      "text": "Saute les Mauvaises Entrées dans une Boucle"
+    },
+    "entities/trigger-trial-32-06-07/label": {
+      "src": "f646a346c312aa20",
+      "text": "Lève le Bouclier Anti-Bug d'Aegis (Boss)"
+    },
+    "entities/vault-dragon-aegis/label": {
+      "src": "4ae3ebca41485f24",
+      "text": "Coffre Logique d'Aegis"
+    },
+    "entities/portal-to-realm-32-04-citadel/label": {
+      "src": "e8aa49b9d41a8a81",
+      "text": "Portail vers la Citadelle Polygone de Null"
+    },
+    "entities/chest-32-06-1/label": {
+      "src": "027162e34f9c2297",
+      "text": "Coffre : Bastion Bouclier #1"
+    },
+    "entities/chest-32-06-2/label": {
+      "src": "027163e34f9c244a",
+      "text": "Coffre : Bastion Bouclier #2"
+    },
+    "entities/chest-32-06-3/label": {
+      "src": "027164e34f9c25fd",
+      "text": "Coffre : Bastion Bouclier #3"
+    },
+    "entities/chest-32-06-4/label": {
+      "src": "02715de34f9c1a18",
+      "text": "Coffre : Bastion Bouclier #4"
+    },
+    "entities/chest-32-06-5/label": {
+      "src": "02715ee34f9c1bcb",
+      "text": "Coffre : Bastion Bouclier #5"
+    },
+    "entities/chest-32-06-6/label": {
+      "src": "02715fe34f9c1d7e",
+      "text": "Coffre : Bastion Bouclier #6"
+    },
+    "entities/bonus-realm-32-06-bastion/label": {
+      "src": "fbd858a1b04aac28",
+      "text": "Rune secrète : L'Énigme Filet de Sécurité d'Aegis"
+    },
+    "entities/egg-realm-32-06-bastion-a/label": {
+      "src": "2ceca5c491191c60",
+      "text": "Mur d'Entraînement Rembourré"
+    },
+    "entities/egg-realm-32-06-bastion-a/title": {
+      "src": "2b849ac64a6bf190",
+      "text": "Zone Casque Division par Zéro"
+    },
+    "entities/egg-realm-32-06-bastion-a/message": {
+      "src": "1f16552117182f40",
+      "text": "Un casque cabossé pend à un crochet avec un panneau : « Règle n°1 du Bastion Bouclier : Ne divise jamais zéro cookie entre zéro dragon sans bloc try ! »"
+    },
+    "entities/egg-realm-32-06-bastion-b/label": {
+      "src": "ad72bac3680c5b2a",
+      "text": "Filet de Sécurité Rebondissant"
+    },
+    "entities/egg-realm-32-06-bastion-b/title": {
+      "src": "12ac3f532a112851",
+      "text": "Test Trampoline de Pip"
+    },
+    "entities/egg-realm-32-06-bastion-b/message": {
+      "src": "4c39ee2b72a17ba2",
+      "text": "Pip rebondit d'un mètre en l'air sur un tapis bouclier brillant : « Piou ! Attraper les erreurs, c'est presque aussi cool qu'attraper des goûters ! »"
+    },
+    "entities/rune-32-06-r1/label": {
+      "src": "5c29557dc0ff8b22",
+      "text": "Rune de Talent : Surveille la Porte Manquante"
+    },
+    "entities/rune-32-06-r2/label": {
+      "src": "081df665199e5dad",
+      "text": "Rune de Talent : La Ligne Except Fissurée"
+    },
+    "entities/rune-32-06-r3/label": {
+      "src": "b51b9810e9d4f8ec",
+      "text": "Rune de Talent : Compte les Flèches Sans Danger"
+    },
+    "entities/rune-32-06-r4/label": {
+      "src": "5c7ab63d666fd3e6",
+      "text": "Rune de Talent : Partage le Pain"
+    },
+    "entities/rune-32-06-r5/label": {
+      "src": "d334be565bd9fa43",
+      "text": "Rune de Talent : Trouve le Bon Bouclier"
+    },
+    "entities/rune-32-06-r6/label": {
+      "src": "1927e133e5ea9145",
+      "text": "Rune de Talent : Garde les Bons Nombres"
+    }
+  }
+}

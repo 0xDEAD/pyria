@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-08-citadel.json",
+  "entries": {
+    "name": {
+      "src": "376256d77056821a",
+      "text": "Citadelle Pixel de Null"
+    },
+    "regions/realm-08-citadel-r0/name": {
+      "src": "c10036ad5a60c677",
+      "text": "Camp : Citadelle Pixel de Null"
+    },
+    "regions/realm-08-citadel-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-08-citadel-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-08-citadel-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-08-citadel-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-08-citadel-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-08-citadel-r6/name": {
+      "src": "2618a4fc8a1f74df",
+      "text": "Coffre Logique de Nova"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-07-keep/label": {
+      "src": "b6be30ffc187d50a",
+      "text": "Retour au Donjon d'Obsidienne"
+    },
+    "entities/trigger-trial-08-01/label": {
+      "src": "84c34b96ce19183f",
+      "text": "Devine le Scanner de Bits !"
+    },
+    "entities/trigger-trial-08-01b/label": {
+      "src": "16a3d10a03144dd1",
+      "text": "Allume les Bits (if / else en Boucle)"
+    },
+    "entities/trigger-trial-08-02/label": {
+      "src": "6cf8379a4ec4664e",
+      "text": "Déjoue le Piège de Décalage !"
+    },
+    "entities/trigger-trial-08-02b/label": {
+      "src": "6e95bd478d44a8b4",
+      "text": "Forge le Mot de Passe Étoile de Nova"
+    },
+    "entities/trigger-trial-08-03/label": {
+      "src": "6dd902cae2cecd39",
+      "text": "Trie les Couleurs Pixel (elif en Boucle)"
+    },
+    "entities/trigger-trial-08-04/label": {
+      "src": "c26e5dcbdb9e7bf4",
+      "text": "Serrure Double Clé (and)"
+    },
+    "entities/trigger-trial-08-04b/label": {
+      "src": "30610f7b9ee1fbd8",
+      "text": "Compte les Lettres Étoile (or)"
+    },
+    "entities/trigger-trial-08-05/label": {
+      "src": "ad67c7b6bba02c70",
+      "text": "Alimente les Conduits Stellaires"
+    },
+    "entities/trigger-trial-08-06/label": {
+      "src": "5b957e7913ae4404",
+      "text": "Brise la Barrière 8-Bit de Null (Boss Ère 1)"
+    },
+    "entities/vault-dragon-nova/label": {
+      "src": "2618a4fc8a1f74df",
+      "text": "Coffre Logique de Nova"
+    },
+    "entities/portal-to-realm-16-01-shallows/label": {
+      "src": "038756e045b711ba",
+      "text": "Portail vers les Hauts-Fonds Coralliens"
+    },
+    "entities/chest-realm-08-citadel-1/label": {
+      "src": "100c6455414caa41",
+      "text": "Coffre : Citadelle Pixel de Null #1"
+    },
+    "entities/chest-realm-08-citadel-2/label": {
+      "src": "100c6155414ca528",
+      "text": "Coffre : Citadelle Pixel de Null #2"
+    },
+    "entities/chest-realm-08-citadel-3/label": {
+      "src": "100c6255414ca6db",
+      "text": "Coffre : Citadelle Pixel de Null #3"
+    },
+    "entities/chest-realm-08-citadel-4/label": {
+      "src": "100c6755414caf5a",
+      "text": "Coffre : Citadelle Pixel de Null #4"
+    },
+    "entities/chest-realm-08-citadel-5/label": {
+      "src": "100c6855414cb10d",
+      "text": "Coffre : Citadelle Pixel de Null #5"
+    },
+    "entities/chest-realm-08-citadel-6/label": {
+      "src": "100c6555414cabf4",
+      "text": "Coffre : Citadelle Pixel de Null #6"
+    },
+    "entities/bonus-realm-08-citadel/label": {
+      "src": "8d3d6f087c4dd284",
+      "text": "Rune secrète : Le Multiplicateur Stellaire de Nova"
+    },
+    "entities/egg-realm-08-citadel-a/label": {
+      "src": "f0395d02d00c9cd0",
+      "text": "Bloc-Notes du Trône Royal"
+    },
+    "entities/egg-realm-08-citadel-a/title": {
+      "src": "7fec1838c5341dea",
+      "text": "Check-List Boss Final du Seigneur Null"
+    },
+    "entities/egg-realm-08-citadel-a/message": {
+      "src": "5117bdf9b98e3b90",
+      "text": "1. Cape pixel ultra dramatique ? OK. 2. Barrière 8-Bit incassable ? OK. 3. Barque de secours vers les Îles 16-Bit au cas où ? Double OK."
+    },
+    "entities/egg-realm-08-citadel-b/label": {
+      "src": "b63bdee988689889",
+      "text": "Borne d'Arcade Rétro"
+    },
+    "entities/egg-realm-08-citadel-b/title": {
+      "src": "b9d29e1f61f9db6e",
+      "text": "Tableau des High Scores 1985"
+    },
+    "entities/egg-realm-08-citadel-b/message": {
+      "src": "c025a5a730a176ac",
+      "text": "Un vieil écran d'arcade 8-bit clignote dans le coin : « 1ER : ADA 999 900. 2E : PIP 888 800. 3E : NUL 000 000 (a oublié deux-points au Niveau 1). »"
+    },
+    "entities/rune-08-r1/label": {
+      "src": "1c3320f886baaf17",
+      "text": "Rune de Talent : Étoiles ou Ciel Sombre"
+    },
+    "entities/rune-08-r2/label": {
+      "src": "bf8b540925ff0f1a",
+      "text": "Rune de Talent : Le Compteur de Bits Sombres"
+    },
+    "entities/rune-08-r3/label": {
+      "src": "41c73e29f2a6127e",
+      "text": "Rune de Talent : Le Double Écho de Nova"
+    },
+    "entities/rune-08-r4/label": {
+      "src": "e82b79473ad38e8d",
+      "text": "Rune de Talent : La Serrure du Pont Stellaire"
+    },
+    "entities/rune-08-r5/label": {
+      "src": "9a34fd8a3ce58018",
+      "text": "Rune de Talent : Compte les Lettres Lune"
+    },
+    "entities/rune-08-r6/label": {
+      "src": "5f207289df244634",
+      "text": "Rune de Talent : Charge le Sentier de Cristal"
+    }
+  }
+}

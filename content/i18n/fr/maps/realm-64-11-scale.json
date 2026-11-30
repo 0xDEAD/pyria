@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-11-scale.json",
+  "entries": {
+    "name": {
+      "src": "c089745192bf2a5e",
+      "text": "Cour des Écailles"
+    },
+    "regions/realm-64-11-scale-r0/name": {
+      "src": "e29efec658846eeb",
+      "text": "Camp : Cour des Écailles"
+    },
+    "regions/realm-64-11-scale-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-11-scale-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-11-scale-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-11-scale-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-11-scale-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-11-scale-r6/name": {
+      "src": "0500b2a804f73649",
+      "text": "Coffre Logique de Scale"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-10-hive/label": {
+      "src": "4cbaf8bbf417d341",
+      "text": "Retour à la Galerie Ruche"
+    },
+    "entities/trigger-trial-64-11-01/label": {
+      "src": "44546dd86d298785",
+      "text": "Deux Objets, Mêmes Nombres"
+    },
+    "entities/trigger-trial-64-11-02/label": {
+      "src": "d1661e20b3f93d9a",
+      "text": "La Balance Compare un Bœuf à un Nombre"
+    },
+    "entities/trigger-trial-64-11-03/label": {
+      "src": "c94f809548e040bd",
+      "text": "Une Action Qui Prend un Autre Objet"
+    },
+    "entities/trigger-trial-64-11-04/label": {
+      "src": "3c1f93865a006633",
+      "text": "Renvoie le Gagnant"
+    },
+    "entities/trigger-trial-64-11-05/label": {
+      "src": "e7de7b41e45cad31",
+      "text": "Trouve le Champion de la Cour"
+    },
+    "entities/trigger-trial-64-11-06/label": {
+      "src": "977618463ed3496a",
+      "text": "Fais Pencher le Fléau de Scale (Boss)"
+    },
+    "entities/vault-dragon-scale/label": {
+      "src": "0500b2a804f73649",
+      "text": "Coffre Logique de Scale"
+    },
+    "entities/portal-to-realm-64-12-crest/label": {
+      "src": "935b5b3a560b7dae",
+      "text": "Portail vers la Salle des Crêtes"
+    },
+    "entities/chest-realm-64-11-scale-1/label": {
+      "src": "c7c959c518a1171d",
+      "text": "Coffre : Cour des Écailles #1"
+    },
+    "entities/chest-realm-64-11-scale-2/label": {
+      "src": "c7c956c518a11204",
+      "text": "Coffre : Cour des Écailles #2"
+    },
+    "entities/chest-realm-64-11-scale-3/label": {
+      "src": "c7c957c518a113b7",
+      "text": "Coffre : Cour des Écailles #3"
+    },
+    "entities/chest-realm-64-11-scale-4/label": {
+      "src": "c7c954c518a10e9e",
+      "text": "Coffre : Cour des Écailles #4"
+    },
+    "entities/chest-realm-64-11-scale-5/label": {
+      "src": "c7c955c518a11051",
+      "text": "Coffre : Cour des Écailles #5"
+    },
+    "entities/chest-realm-64-11-scale-6/label": {
+      "src": "c7c952c518a10b38",
+      "text": "Coffre : Cour des Écailles #6"
+    },
+    "entities/bonus-realm-64-11-scale/label": {
+      "src": "58b00b7cf1548a84",
+      "text": "Rune secrète : L'Énigme Pareil ou Égal de Scale"
+    },
+    "entities/egg-realm-64-11-scale-a/label": {
+      "src": "54bc5471c3a520cf",
+      "text": "Lourdes Bottes de Plomb"
+    },
+    "entities/egg-realm-64-11-scale-a/title": {
+      "src": "5e1d4f2e4b2da408",
+      "text": "Lest du Temple de l'Eau"
+    },
+    "entities/egg-realm-64-11-scale-a/message": {
+      "src": "178e998be23f5a88",
+      "text": "Deux grosses bottes de plomb traînent près du plateau de la balance. Une étiquette prévient : « Top pour marcher sous l'eau. Nul pour faire des claquettes ! »"
+    },
+    "entities/egg-realm-64-11-scale-b/label": {
+      "src": "bbfd0b5bb1d61012",
+      "text": "Balance Truquée"
+    },
+    "entities/egg-realm-64-11-scale-b/title": {
+      "src": "dc09a21ec4e384b0",
+      "text": "La Pesée Truquée de Null"
+    },
+    "entities/egg-realm-64-11-scale-b/message": {
+      "src": "187c493ab0458804",
+      "text": "Un presse-papiers en plomb est scotché sous le plateau du Seigneur Null avec un mot : « Poids de Méchant 100 % Honnête. Interdit de regarder en dessous ! »"
+    },
+    "entities/rune-64-11-r1/label": {
+      "src": "f25bb553de9596cd",
+      "text": "Rune de Talent : Deux Chariots, Une Charge"
+    },
+    "entities/rune-64-11-r2/label": {
+      "src": "5f281a55421ef910",
+      "text": "Rune de Talent : Le Test de Corde Compare Mal"
+    },
+    "entities/rune-64-11-r3/label": {
+      "src": "ec56a5302e25c5ae",
+      "text": "Rune de Talent : Quelle Lanterne Brille Plus"
+    },
+    "entities/rune-64-11-r4/label": {
+      "src": "6d245fbd87ee650d",
+      "text": "Rune de Talent : Renvoie la Cloche la Plus Forte"
+    },
+    "entities/rune-64-11-r5/label": {
+      "src": "aa581e12e51b4530",
+      "text": "Rune de Talent : Trouve la Pierre la Plus Lourde"
+    },
+    "entities/rune-64-11-r6/label": {
+      "src": "e83521adc1f6211c",
+      "text": "Rune de Talent : Les Rouages Sont-ils Pareils ?"
+    }
+  }
+}

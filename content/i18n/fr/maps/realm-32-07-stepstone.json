@@ -1,0 +1,170 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-32-07-stepstone.json",
+  "entries": {
+    "name": {
+      "src": "0272213312823caf",
+      "text": "Crête des Marches"
+    },
+    "regions/realm-32-07-stepstone-r0/name": {
+      "src": "59735d94c903a55c",
+      "text": "Camp : Crête des Marches"
+    },
+    "regions/realm-32-07-stepstone-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-32-07-stepstone-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-32-07-stepstone-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-32-07-stepstone-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-32-07-stepstone-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-32-07-stepstone-r6/name": {
+      "src": "4d23615bce2c4b05",
+      "text": "Coffre Logique de Tally"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-32-01-highlands/label": {
+      "src": "af21dd6e941cd0b5",
+      "text": "Portail retour : Hautes Terres Blocs"
+    },
+    "entities/trigger-trial-32-07-01/label": {
+      "src": "8e1486f866046bd6",
+      "text": "Parcours une Liste avec ses Numéros de Place"
+    },
+    "entities/trigger-trial-32-07-02/label": {
+      "src": "f0463dfa25ebb7e3",
+      "text": "Le Compteur de Marches Affiche des Paires"
+    },
+    "entities/trigger-trial-32-01-03b/label": {
+      "src": "becf04f2eace40ba",
+      "text": "Affiche Place et Hauteur avec enumerate()"
+    },
+    "entities/trigger-trial-32-07-03/label": {
+      "src": "67207218157f4238",
+      "text": "Numérote Chaque Marche de la Crête"
+    },
+    "entities/trigger-trial-32-07-03b/label": {
+      "src": "d4ea28a83bfaad67",
+      "text": "Commence le Compte à 1"
+    },
+    "entities/trigger-trial-32-01-04/label": {
+      "src": "72b1dce5e4eb13d3",
+      "text": "Trouve la Plus Haute Terrasse avec enumerate()"
+    },
+    "entities/trigger-trial-32-07-04/label": {
+      "src": "1845811f0fdb7fff",
+      "text": "Trouve Quelle Marche Bouge"
+    },
+    "entities/trigger-trial-32-07-05/label": {
+      "src": "d9218cb9292f2272",
+      "text": "Gravis la Crête de Tally (Boss)"
+    },
+    "entities/vault-dragon-tally/label": {
+      "src": "4d23615bce2c4b05",
+      "text": "Coffre Logique de Tally"
+    },
+    "entities/portal-to-realm-32-02-foundry/label": {
+      "src": "708946977684d15a",
+      "text": "Portail vers la Forge Céleste"
+    },
+    "entities/chest-realm-32-07-stepstone-1/label": {
+      "src": "92eb1760c50b3e8e",
+      "text": "Coffre : Crête des Marches #1"
+    },
+    "entities/chest-realm-32-07-stepstone-2/label": {
+      "src": "92eb1660c50b3cdb",
+      "text": "Coffre : Crête des Marches #2"
+    },
+    "entities/chest-realm-32-07-stepstone-3/label": {
+      "src": "92eb1560c50b3b28",
+      "text": "Coffre : Crête des Marches #3"
+    },
+    "entities/chest-realm-32-07-stepstone-4/label": {
+      "src": "92eb1c60c50b470d",
+      "text": "Coffre : Crête des Marches #4"
+    },
+    "entities/chest-realm-32-07-stepstone-5/label": {
+      "src": "92eb1b60c50b455a",
+      "text": "Coffre : Crête des Marches #5"
+    },
+    "entities/chest-realm-32-07-stepstone-6/label": {
+      "src": "92eb1a60c50b43a7",
+      "text": "Coffre : Crête des Marches #6"
+    },
+    "entities/bonus-realm-32-07-stepstone/label": {
+      "src": "35574d02945dc070",
+      "text": "Rune secrète : L'Énigme de Position de Tally"
+    },
+    "entities/egg-realm-32-07-stepstone-a/label": {
+      "src": "767c074eced5e6bc",
+      "text": "Marche Zéro à la Craie"
+    },
+    "entities/egg-realm-32-07-stepstone-a/title": {
+      "src": "4445d15b37b9316b",
+      "text": "La Marche 0 Était Ici !"
+    },
+    "entities/egg-realm-32-07-stepstone-a/message": {
+      "src": "c6b209a096d9d3da",
+      "text": "Quelqu'un a peint un « 0 » géant sur la toute première marche. Le Seigneur Null l'a barré pour écrire « 1 », puis il s'est pris les pieds dans sa propre cape !"
+    },
+    "entities/egg-realm-32-07-stepstone-b/label": {
+      "src": "66f8425e78de1462",
+      "text": "Montre en Laiton Qui Fait Tic-Tac"
+    },
+    "entities/egg-realm-32-07-stepstone-b/title": {
+      "src": "3ccd7219662dc6ac",
+      "text": "Podomètre de Tally"
+    },
+    "entities/egg-realm-32-07-stepstone-b/message": {
+      "src": "7a8eb40b9a614c01",
+      "text": "Un podomètre en laiton cliquette fort sur le rocher : « 9 999 marches gravies aujourd'hui ! » Pip bat des ailes sur place pour le faire passer à 10 000."
+    },
+    "entities/rune-32-01-r4/label": {
+      "src": "337a49fa8979ef21",
+      "text": "Rune de Talent : Numérote les Pierres du Sentier"
+    },
+    "entities/rune-32-01-r5/label": {
+      "src": "e02655c3093fc3e9",
+      "text": "Rune de Talent : Trouve le Palier le Plus Bas"
+    },
+    "entities/rune-32-07-r1/label": {
+      "src": "3542b4af3d6a26fc",
+      "text": "Rune de Talent : Compte les Outils de Tally"
+    },
+    "entities/rune-32-07-r2/label": {
+      "src": "16d91d4756abb109",
+      "text": "Rune de Talent : Le Compteur de Caisses Affiche des Paires"
+    },
+    "entities/rune-32-07-r3/label": {
+      "src": "1992ec26185f273b",
+      "text": "Rune de Talent : Numérote les Tâches de Tally"
+    },
+    "entities/rune-32-07-r4/label": {
+      "src": "a065dfd2bff23ce4",
+      "text": "Rune de Talent : Repère la Planche Fendue"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-04-sanctum.json",
+  "entries": {
+    "name": {
+      "src": "5e163452a66f5f95",
+      "text": "Sanctuaire 64-Bit de Null"
+    },
+    "regions/realm-64-04-sanctum-r0/name": {
+      "src": "eb03a0a9917a4212",
+      "text": "Camp : Sanctuaire 64-Bit"
+    },
+    "regions/realm-64-04-sanctum-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-04-sanctum-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-04-sanctum-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-04-sanctum-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-04-sanctum-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-04-sanctum-r6/name": {
+      "src": "68cb3c7a424bf384",
+      "text": "Coffre Logique d'Aurelion"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-14-keystone/label": {
+      "src": "158cd945fe5c9d3f",
+      "text": "Retour à l'Arche Clé-de-Voûte"
+    },
+    "entities/trigger-trial-64-04-01/label": {
+      "src": "38ab441bae28d885",
+      "text": "Vérification Finale 64-Bit"
+    },
+    "entities/trigger-trial-64-04-02/label": {
+      "src": "2f7220326806ab0d",
+      "text": "Le Cœur du Sanctuaire Plante"
+    },
+    "entities/trigger-trial-64-04-03/label": {
+      "src": "c8bb8de941f0bacd",
+      "text": "Trace un Sort en 3D"
+    },
+    "entities/trigger-trial-64-04-04/label": {
+      "src": "2607e8f8ebe54443",
+      "text": "Choisis le Chef du Conseil"
+    },
+    "entities/trigger-trial-64-04-05/label": {
+      "src": "e9f5aeb896b0715b",
+      "text": "Bouclier contre le Glitch Final"
+    },
+    "entities/trigger-trial-64-04-06/label": {
+      "src": "60e793c0a55ef21b",
+      "text": "Bats le Seigneur Null pour la Couronne 64-Bit (Grand Boss)"
+    },
+    "entities/vault-dragon-aurelion/label": {
+      "src": "68cb3c7a424bf384",
+      "text": "Coffre Logique d'Aurelion"
+    },
+    "entities/portal-victory-64bit/label": {
+      "src": "ab74ac0180bc0cb3",
+      "text": "Portail de la Victoire 64-Bit"
+    },
+    "entities/chest-realm-64-04-sanctum-1/label": {
+      "src": "a88d8b6151f7f36c",
+      "text": "Coffre : Sanctuaire 64-Bit #1"
+    },
+    "entities/chest-realm-64-04-sanctum-2/label": {
+      "src": "a88d8e6151f7f885",
+      "text": "Coffre : Sanctuaire 64-Bit #2"
+    },
+    "entities/chest-realm-64-04-sanctum-3/label": {
+      "src": "a88d8d6151f7f6d2",
+      "text": "Coffre : Sanctuaire 64-Bit #3"
+    },
+    "entities/chest-realm-64-04-sanctum-4/label": {
+      "src": "a88d886151f7ee53",
+      "text": "Coffre : Sanctuaire 64-Bit #4"
+    },
+    "entities/chest-realm-64-04-sanctum-5/label": {
+      "src": "a88d876151f7eca0",
+      "text": "Coffre : Sanctuaire 64-Bit #5"
+    },
+    "entities/chest-realm-64-04-sanctum-6/label": {
+      "src": "a88d8a6151f7f1b9",
+      "text": "Coffre : Sanctuaire 64-Bit #6"
+    },
+    "entities/bonus-realm-64-04-sanctum/label": {
+      "src": "992caf6a2a3cef28",
+      "text": "Rune secrète : L'Énigme 64-Bit d'Aurelion"
+    },
+    "entities/egg-realm-64-04-sanctum-a/label": {
+      "src": "3fab25bf7e1c5548",
+      "text": "Tapis de l'Escalier Infini"
+    },
+    "entities/egg-realm-64-04-sanctum-a/title": {
+      "src": "f570b8dd279623de",
+      "text": "Sauts en Longueur Arrière Interdits"
+    },
+    "entities/egg-realm-64-04-sanctum-a/message": {
+      "src": "3d12d3a5a9984658",
+      "text": "Un panneau au pied des marches du sanctuaire prévient : « Sauts en longueur arrière strictement interdits dans l'escalier du Seigneur Null ! Débloque les serrures Python à la régulière ! »"
+    },
+    "entities/egg-realm-64-04-sanctum-b/label": {
+      "src": "8820d742ca189d07",
+      "text": "Valise de Méchant Bouclée"
+    },
+    "entities/egg-realm-64-04-sanctum-b/title": {
+      "src": "557741afcaa3cae2",
+      "text": "Sac de Fuite du Seigneur Null"
+    },
+    "entities/egg-realm-64-04-sanctum-b/message": {
+      "src": "8bf9a99dddc749b6",
+      "text": "Derrière un pilier traîne une petite valise violette bourrée de goûters, d'un canard en plastique et d'un bouquin intitulé « La Méchanceté 128-Bit pour les Nuls »."
+    },
+    "entities/rune-64-04-r1/label": {
+      "src": "c018851f55962ba1",
+      "text": "Rune de Talent : Additionne les Boucliers"
+    },
+    "entities/rune-64-04-r2/label": {
+      "src": "7f1f1591243f9bb4",
+      "text": "Rune de Talent : Le Bug du Verrou Royal"
+    },
+    "entities/rune-64-04-r3/label": {
+      "src": "a5dfb2f488e51971",
+      "text": "Rune de Talent : Double Saut en 3D"
+    },
+    "entities/rune-64-04-r4/label": {
+      "src": "d97cd50824717da2",
+      "text": "Rune de Talent : Le Garde le Plus Costaud"
+    },
+    "entities/rune-64-04-r5/label": {
+      "src": "2091157e888b330f",
+      "text": "Rune de Talent : Compte les Glitchs de Null"
+    },
+    "entities/rune-64-04-r6/label": {
+      "src": "7b62e62b7d990a27",
+      "text": "Rune de Talent : Garde les Bons Éclats"
+    }
+  }
+}

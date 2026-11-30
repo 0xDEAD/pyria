@@ -1,0 +1,170 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-05-workshop.json",
+  "entries": {
+    "name": {
+      "src": "1c70bb3054987bd2",
+      "text": "Arène Poly-Forge"
+    },
+    "regions/realm-64-02-courtyard-r0/name": {
+      "src": "f8f51b0bd99dc36f",
+      "text": "Camp : Arène Poly-Forge"
+    },
+    "regions/realm-64-02-courtyard-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-02-courtyard-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-02-courtyard-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-02-courtyard-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-02-courtyard-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-02-courtyard-r6/name": {
+      "src": "eb47d9e11c0ae44a",
+      "text": "Coffre Logique de Vector"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-12-crest/label": {
+      "src": "ed23c6488fd2e5c3",
+      "text": "Retour à la Salle des Crêtes"
+    },
+    "entities/trigger-trial-64-05-01/label": {
+      "src": "5be7e5fa77f0b03f",
+      "text": "Dessiner Plusieurs Formes 3D"
+    },
+    "entities/trigger-trial-64-05-02/label": {
+      "src": "bf132c8fef00f151",
+      "text": "Le Cône Muet de l'Arène"
+    },
+    "entities/trigger-trial-64-05-03/label": {
+      "src": "8a800689cff922f3",
+      "text": "Calcule le Volume d'une Boîte 3D"
+    },
+    "entities/trigger-trial-64-05-04/label": {
+      "src": "47756ce31246ec1f",
+      "text": "Affiche des Formes dans une Scène"
+    },
+    "entities/trigger-trial-64-05-05/label": {
+      "src": "82ab79ebe88b5b8b",
+      "text": "Mets à Jour Tous les Décors"
+    },
+    "entities/trigger-trial-64-05-06/label": {
+      "src": "96d3f4767d56d6b0",
+      "text": "Deux Décors, Un Même Nom d'Action"
+    },
+    "entities/trigger-trial-64-01-04/label": {
+      "src": "85154f3b1edd5ca0",
+      "text": "Une Forme Qui Dit Son Nom"
+    },
+    "entities/trigger-trial-64-05-07/label": {
+      "src": "000304f0af32a0c1",
+      "text": "Allume l'Arène Poly-Forge de Vector (Boss)"
+    },
+    "entities/vault-dragon-vector/label": {
+      "src": "eb47d9e11c0ae44a",
+      "text": "Coffre Logique de Vector"
+    },
+    "entities/portal-to-realm-64-13-signal/label": {
+      "src": "61f714d6958144ab",
+      "text": "Portail vers la Porte Signal"
+    },
+    "entities/chest-64-05-1/label": {
+      "src": "241da7417116e6d9",
+      "text": "Coffre : Arène Poly-Forge #1"
+    },
+    "entities/chest-64-05-2/label": {
+      "src": "241da4417116e1c0",
+      "text": "Coffre : Arène Poly-Forge #2"
+    },
+    "entities/chest-64-05-3/label": {
+      "src": "241da5417116e373",
+      "text": "Coffre : Arène Poly-Forge #3"
+    },
+    "entities/chest-64-05-4/label": {
+      "src": "241daa417116ebf2",
+      "text": "Coffre : Arène Poly-Forge #4"
+    },
+    "entities/chest-64-05-5/label": {
+      "src": "241dab417116eda5",
+      "text": "Coffre : Arène Poly-Forge #5"
+    },
+    "entities/chest-64-05-6/label": {
+      "src": "241da8417116e88c",
+      "text": "Coffre : Arène Poly-Forge #6"
+    },
+    "entities/bonus-realm-64-05-workshop/label": {
+      "src": "298242a8930bd894",
+      "text": "Rune secrète : L'Énigme Commune de Vector"
+    },
+    "entities/egg-realm-64-05-workshop-a/label": {
+      "src": "c6e2921595591b75",
+      "text": "Établi Tout Cubique"
+    },
+    "entities/egg-realm-64-05-workshop-a/title": {
+      "src": "68572f69caa1a8e5",
+      "text": "Quatre Planches pour un Établi"
+    },
+    "entities/egg-realm-64-05-workshop-a/message": {
+      "src": "364aba83ec5d6663",
+      "text": "Neuf carrés bien nets sont gravés sur la table en pierre. Pip chuchote : « Deux bâtons et trois diamants, ça fait une pioche, pas vrai ? »"
+    },
+    "entities/egg-realm-64-05-workshop-b/label": {
+      "src": "fddb868b288f6249",
+      "text": "Cube aux Coins Poncés"
+    },
+    "entities/egg-realm-64-05-workshop-b/title": {
+      "src": "eef3d5735090050d",
+      "text": "Le Carré Rond de Null"
+    },
+    "entities/egg-realm-64-05-workshop-b/message": {
+      "src": "0ef18cf463487bf6",
+      "text": "Un bloc en bois tout cabossé porte la signature de Null : « Admirez mon sphéro-cube à 1 face ! Mise à jour : Vector dit que ça s'appelle une patate. »"
+    },
+    "entities/rune-64-05-r1/label": {
+      "src": "086b547e00a4efe2",
+      "text": "Rune de Talent : Peins les Formes de l'Arène"
+    },
+    "entities/rune-64-05-r2/label": {
+      "src": "d79f50faf0a46dd7",
+      "text": "Rune de Talent : Le Bug de Hauteur de Tour"
+    },
+    "entities/rune-64-05-r3/label": {
+      "src": "a8fc0826a9fb31cc",
+      "text": "Rune de Talent : Mesure un Cube"
+    },
+    "entities/rune-64-05-r4/label": {
+      "src": "07f6825795dadcfd",
+      "text": "Rune de Talent : Test Son de la Scène"
+    },
+    "entities/rune-64-05-r5/label": {
+      "src": "7784fd7228df0347",
+      "text": "Rune de Talent : Active les Décors"
+    },
+    "entities/rune-64-05-r6/label": {
+      "src": "265794e480772c8c",
+      "text": "Rune de Talent : Les Deux Décors Répondent"
+    }
+  }
+}

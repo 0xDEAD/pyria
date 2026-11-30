@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-04-hollow.json",
+  "entries": {
+    "name": {
+      "src": "0bbafcba45cf7c7e",
+      "text": "Combe Givrée"
+    },
+    "regions/realm-04-hollow-r0/name": {
+      "src": "dbbee22d3892074b",
+      "text": "Camp : Combe Givrée"
+    },
+    "regions/realm-04-hollow-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-04-hollow-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-04-hollow-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-04-hollow-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-04-hollow-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-04-hollow-r6/name": {
+      "src": "8a99f6273b30a45a",
+      "text": "Coffre Logique de Glacier"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-03-cavern/label": {
+      "src": "cd5b2bd8d37439c6",
+      "text": "Retour à la Caverne de Braise"
+    },
+    "entities/trigger-trial-04-01/label": {
+      "src": "1e91c571ca8eb4b8",
+      "text": "Découvre <= (Au Plus) et >= (Au Moins)"
+    },
+    "entities/trigger-trial-04-01b/label": {
+      "src": "55974b3cea353b07",
+      "text": "Devine la Route if / elif / else !"
+    },
+    "entities/trigger-trial-04-02/label": {
+      "src": "a17c7d44cc693ac4",
+      "text": "Jauge de Vent Blizzard"
+    },
+    "entities/trigger-trial-04-02b/label": {
+      "src": "dc056c0080b5c210",
+      "text": "Panneau Météo Mélangé (= vs ==)"
+    },
+    "entities/trigger-trial-04-03/label": {
+      "src": "db8f2b2476e9c33d",
+      "text": "Répare la Porte elif Gelée !"
+    },
+    "entities/trigger-trial-04-04/label": {
+      "src": "d113f9bc9d7ec404",
+      "text": "Badge Explorateur 4 Niveaux"
+    },
+    "entities/trigger-trial-04-05/label": {
+      "src": "d3f3bfd57c86c34d",
+      "text": "Mots Runiques avec elif"
+    },
+    "entities/trigger-trial-04-05b/label": {
+      "src": "b91f0b8e6a6b461e",
+      "text": "Choisis le Bon Traîneau (if / elif / else)"
+    },
+    "entities/trigger-trial-04-06/label": {
+      "src": "130ec4ebbe0241d2",
+      "text": "Libère Glacier (Boss Multi-Branches)"
+    },
+    "entities/vault-dragon-glacier/label": {
+      "src": "8a99f6273b30a45a",
+      "text": "Coffre Logique de Glacier"
+    },
+    "entities/portal-to-realm-05-woods/label": {
+      "src": "8c3a3d1997838d83",
+      "text": "Portail vers le Bois des Échos"
+    },
+    "entities/chest-realm-04-hollow-1/label": {
+      "src": "13c2b9bd9d0a447d",
+      "text": "Coffre : Combe Givrée #1"
+    },
+    "entities/chest-realm-04-hollow-2/label": {
+      "src": "13c2b6bd9d0a3f64",
+      "text": "Coffre : Combe Givrée #2"
+    },
+    "entities/chest-realm-04-hollow-3/label": {
+      "src": "13c2b7bd9d0a4117",
+      "text": "Coffre : Combe Givrée #3"
+    },
+    "entities/chest-realm-04-hollow-4/label": {
+      "src": "13c2b4bd9d0a3bfe",
+      "text": "Coffre : Combe Givrée #4"
+    },
+    "entities/chest-realm-04-hollow-5/label": {
+      "src": "13c2b5bd9d0a3db1",
+      "text": "Coffre : Combe Givrée #5"
+    },
+    "entities/chest-realm-04-hollow-6/label": {
+      "src": "13c2b2bd9d0a3898",
+      "text": "Coffre : Combe Givrée #6"
+    },
+    "entities/bonus-realm-04-hollow/label": {
+      "src": "da09bf8d20d894e0",
+      "text": "Rune secrète : L'Énigme Neige de Glacier"
+    },
+    "entities/egg-realm-04-hollow-a/label": {
+      "src": "117bd205b4fb5b20",
+      "text": "Panneau d'Alerte Gelé"
+    },
+    "entities/egg-realm-04-hollow-a/title": {
+      "src": "db7f680776df900a",
+      "text": "Règle des Piliers de Glace #1"
+    },
+    "entities/egg-realm-04-hollow-a/message": {
+      "src": "2355a4bbfcc9130c",
+      "text": "Un panneau en bois gelé sur le socle dit : « Merci de ne pas lécher les piliers de glace. Oui, même si tu es un sorcier maléfique. Surtout si tu es le Seigneur Null. »"
+    },
+    "entities/egg-realm-04-hollow-b/label": {
+      "src": "c0ffffeaa4383eeb",
+      "text": "Mini Trophée Pingouin"
+    },
+    "entities/egg-realm-04-hollow-b/title": {
+      "src": "cd0ad78d07ee59a2",
+      "text": "Record Speedrun Boule de Neige"
+    },
+    "entities/egg-realm-04-hollow-b/message": {
+      "src": "328cf684e692919c",
+      "text": "Pip lit un petit drapeau dans la neige : « Coupe de Luge Pingouin de la Combe Givrée : 1er, Sire Dandin (4,2 secondes). Seigneur Null : disqualifié pour avoir fait fondre la piste. »"
+    },
+    "entities/rune-04-r1/label": {
+      "src": "18da22bf35e4d4c7",
+      "text": "Rune de Talent : Nourris le Pingouin"
+    },
+    "entities/rune-04-r2/label": {
+      "src": "fe548714a189e2af",
+      "text": "Rune de Talent : Le Sentier Enneigé"
+    },
+    "entities/rune-04-r3/label": {
+      "src": "3502e36415cd25c7",
+      "text": "Rune de Talent : Le Panneau des Croquettes"
+    },
+    "entities/rune-04-r4/label": {
+      "src": "3d869414cb97626d",
+      "text": "Rune de Talent : Marques sur le Mur de Glace"
+    },
+    "entities/rune-04-r5/label": {
+      "src": "611e32024c29c116",
+      "text": "Rune de Talent : Signaux de Drapeaux Glacés"
+    },
+    "entities/rune-04-r6/label": {
+      "src": "5dce59ef64c290ca",
+      "text": "Rune de Talent : Choisis un Manteau Chaud"
+    }
+  }
+}

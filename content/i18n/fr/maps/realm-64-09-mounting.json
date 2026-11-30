@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-64-09-mounting.json",
+  "entries": {
+    "name": {
+      "src": "f8b10c699ee3880e",
+      "text": "Baie de Montage"
+    },
+    "regions/realm-64-09-mounting-r0/name": {
+      "src": "822ed4ef7eaf915b",
+      "text": "Camp : Baie de Montage"
+    },
+    "regions/realm-64-09-mounting-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-64-09-mounting-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-64-09-mounting-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-64-09-mounting-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-64-09-mounting-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-64-09-mounting-r6/name": {
+      "src": "486fb4f612012022",
+      "text": "Coffre Logique de Mount"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-64-08-terrace/label": {
+      "src": "d644a5706b3e75db",
+      "text": "Retour à la Terrasse Balise"
+    },
+    "entities/trigger-trial-64-09-01/label": {
+      "src": "5105ba400befae41",
+      "text": "Un Objet dans un Autre Objet"
+    },
+    "entities/trigger-trial-64-09-02/label": {
+      "src": "f29f91f54c3d74c9",
+      "text": "La Douille Renvoie Toute l'Ampoule"
+    },
+    "entities/trigger-trial-64-09-03/label": {
+      "src": "b29c8392cdfa3e89",
+      "text": "Monte une Lampe sur son Support"
+    },
+    "entities/trigger-trial-64-01-05/label": {
+      "src": "5f5b647a17c631ee",
+      "text": "Suis un Héros avec une Caméra 3D"
+    },
+    "entities/trigger-trial-64-09-04/label": {
+      "src": "38c4a594c78166d9",
+      "text": "Passe à Travers pour Modifier"
+    },
+    "entities/trigger-trial-64-09-05/label": {
+      "src": "ec555fabec6dc09d",
+      "text": "Stabilise le Grand Banc de Mount (Boss)"
+    },
+    "entities/vault-dragon-mount/label": {
+      "src": "486fb4f612012022",
+      "text": "Coffre Logique de Mount"
+    },
+    "entities/portal-to-realm-64-10-hive/label": {
+      "src": "a74d93d1dc4d78b4",
+      "text": "Portail vers la Galerie Ruche"
+    },
+    "entities/chest-realm-64-09-mounting-1/label": {
+      "src": "50113825ec41a10d",
+      "text": "Coffre : Baie de Montage #1"
+    },
+    "entities/chest-realm-64-09-mounting-2/label": {
+      "src": "50113525ec419bf4",
+      "text": "Coffre : Baie de Montage #2"
+    },
+    "entities/chest-realm-64-09-mounting-3/label": {
+      "src": "50113625ec419da7",
+      "text": "Coffre : Baie de Montage #3"
+    },
+    "entities/chest-realm-64-09-mounting-4/label": {
+      "src": "50113325ec41988e",
+      "text": "Coffre : Baie de Montage #4"
+    },
+    "entities/chest-realm-64-09-mounting-5/label": {
+      "src": "50113425ec419a41",
+      "text": "Coffre : Baie de Montage #5"
+    },
+    "entities/chest-realm-64-09-mounting-6/label": {
+      "src": "50113125ec419528",
+      "text": "Coffre : Baie de Montage #6"
+    },
+    "entities/bonus-realm-64-09-mounting/label": {
+      "src": "7283ecae7c65ba42",
+      "text": "Rune secrète : L'Énigme Double-Point de Mount"
+    },
+    "entities/egg-realm-64-09-mounting-a/label": {
+      "src": "0accae3293ace09b",
+      "text": "Caméra sur Nuage"
+    },
+    "entities/egg-realm-64-09-mounting-a/title": {
+      "src": "c9cae467b08717f4",
+      "text": "L'Objectif de Rechange de Lakitu"
+    },
+    "entities/egg-realm-64-09-mounting-a/message": {
+      "src": "06da3861ad331490",
+      "text": "Une petite caméra en laiton pend au bout d'une canne à pêche ! L'étiquette indique : « Propriété des Frères Lakitu. Appuie sur les boutons C pour regarder autour de toi ! »"
+    },
+    "entities/egg-realm-64-09-mounting-b/label": {
+      "src": "db9597802ab08b31",
+      "text": "Périscope Coincé"
+    },
+    "entities/egg-realm-64-09-mounting-b/title": {
+      "src": "bc184bfa3177c950",
+      "text": "La Longue-Vue à l'Envers de Null"
+    },
+    "entities/egg-realm-64-09-mounting-b/message": {
+      "src": "9d544ecba28f6871",
+      "text": "Pip glousse à côté d'un montage de travers : « Le Seigneur Null a vissé sa longue-vue à l'envers et il a cru que tu avais rétréci comme une coccinelle ! »"
+    },
+    "entities/rune-64-09-r1/label": {
+      "src": "2c25acded2de3e5a",
+      "text": "Rune de Talent : Lis la Gemme Montée"
+    },
+    "entities/rune-64-09-r2/label": {
+      "src": "438c653459acf25e",
+      "text": "Rune de Talent : Le Support Renvoie la Mauvaise Info"
+    },
+    "entities/rune-64-09-r3/label": {
+      "src": "0d6048ad9137cce4",
+      "text": "Rune de Talent : Fabrique un Support de Cloche"
+    },
+    "entities/rune-64-09-r4/label": {
+      "src": "124cfd22ba4ac2e3",
+      "text": "Rune de Talent : Enroule la Bobine Tenue"
+    },
+    "entities/rune-64-01-r5/label": {
+      "src": "9c35a43f178f9638",
+      "text": "Rune de Talent : Guetteur de la Tour"
+    },
+    "entities/rune-64-01-r6/label": {
+      "src": "31d5be937f5c61a0",
+      "text": "Rune de Talent : Soulève la Vitre"
+    }
+  }
+}

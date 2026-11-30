@@ -1,0 +1,162 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-16-throne.json",
+  "entries": {
+    "name": {
+      "src": "48e2d77ce0ddf407",
+      "text": "Trône 16-Bit de Null"
+    },
+    "regions/realm-16-16-throne-r0/name": {
+      "src": "d110e975abab3514",
+      "text": "Camp : Trône 16-Bit de Null"
+    },
+    "regions/realm-16-16-throne-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-16-throne-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-16-throne-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-16-throne-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-16-throne-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-16-throne-r6/name": {
+      "src": "144462cb68adfa3d",
+      "text": "Coffre Logique de Zenith"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-15-bastion/label": {
+      "src": "c98b64113184ffb5",
+      "text": "Retour au Bastion des Tempêtes"
+    },
+    "entities/trigger-trial-16-16-01/label": {
+      "src": "0340763ab01f4ab6",
+      "text": "Échauffement de la Finale 16-Bit"
+    },
+    "entities/trigger-trial-16-16-02/label": {
+      "src": "fc2e8b44a4305f48",
+      "text": "La Serrure de Zenith Refuse le Mot"
+    },
+    "entities/trigger-trial-16-16-03/label": {
+      "src": "2f9be0f7afa88675",
+      "text": "Rallie les Quatre Actes"
+    },
+    "entities/trigger-trial-16-16-04/label": {
+      "src": "cc40975027e3780a",
+      "text": "Décode la Grille de Null"
+    },
+    "entities/trigger-trial-16-16-05/label": {
+      "src": "b437a06c2ede25f2",
+      "text": "Teste les Sceaux de Zenith avec Deux Aides"
+    },
+    "entities/trigger-trial-16-16-06/label": {
+      "src": "330d26009adbcda0",
+      "text": "Brise le Trône 16-Bit (Boss Ère 2)"
+    },
+    "entities/vault-dragon-zenith/label": {
+      "src": "144462cb68adfa3d",
+      "text": "Coffre Logique de Zenith"
+    },
+    "entities/portal-to-realm-32-01-highlands/label": {
+      "src": "a3f062e60d12a798",
+      "text": "Portail vers les Hautes Terres Blocs"
+    },
+    "entities/chest-realm-16-16-throne-1/label": {
+      "src": "6a2f3d23391e8f46",
+      "text": "Coffre : Trône 16-Bit de Null #1"
+    },
+    "entities/chest-realm-16-16-throne-2/label": {
+      "src": "6a2f3c23391e8d93",
+      "text": "Coffre : Trône 16-Bit de Null #2"
+    },
+    "entities/chest-realm-16-16-throne-3/label": {
+      "src": "6a2f3b23391e8be0",
+      "text": "Coffre : Trône 16-Bit de Null #3"
+    },
+    "entities/chest-realm-16-16-throne-4/label": {
+      "src": "6a2f4223391e97c5",
+      "text": "Coffre : Trône 16-Bit de Null #4"
+    },
+    "entities/chest-realm-16-16-throne-5/label": {
+      "src": "6a2f4123391e9612",
+      "text": "Coffre : Trône 16-Bit de Null #5"
+    },
+    "entities/chest-realm-16-16-throne-6/label": {
+      "src": "6a2f4023391e945f",
+      "text": "Coffre : Trône 16-Bit de Null #6"
+    },
+    "entities/bonus-realm-16-16-throne/label": {
+      "src": "20e1bb0d778127a3",
+      "text": "Rune secrète : L'Énigme Couronne 16-Bit de Zenith"
+    },
+    "entities/egg-realm-16-16-throne-a/label": {
+      "src": "feb97dceaa1ab825",
+      "text": "Post-it Royal Froissé"
+    },
+    "entities/egg-realm-16-16-throne-a/title": {
+      "src": "dd0fa6f58416d971",
+      "text": "Mémo du Trône du Seigneur Null"
+    },
+    "entities/egg-realm-16-16-throne-a/message": {
+      "src": "9819ec4e500c2a86",
+      "text": "Collé sur l'accoudoir du trône : « Si le Dompteur de Code bat mon Trône 16-Bit, prends mes lunettes 3D et file vers le portail 32-Bit ! »"
+    },
+    "entities/egg-realm-16-16-throne-b/label": {
+      "src": "35dbd25ab1f569e2",
+      "text": "Coussin Pixel Mat"
+    },
+    "entities/egg-realm-16-16-throne-b/title": {
+      "src": "c0e1a4f09508fdb4",
+      "text": "Le Rehausseur Royal"
+    },
+    "entities/egg-realm-16-16-throne-b/message": {
+      "src": "15c55a2a0378c648",
+      "text": "Pip jette un œil derrière le trône géant et glousse : « Aha ! Le Seigneur Null monte sur trois dictionnaires empilés pour paraître plus grand ! »"
+    },
+    "entities/rune-16-16-r1/label": {
+      "src": "f2228f418753acdc",
+      "text": "Rune de Talent : Compte les Gardes Endormis"
+    },
+    "entities/rune-16-16-r2/label": {
+      "src": "305f7efda2f3c094",
+      "text": "Rune de Talent : Le Mot Royal Est Refusé"
+    },
+    "entities/rune-16-16-r3/label": {
+      "src": "8892136fbe9b8e09",
+      "text": "Rune de Talent : Compte Chaque Glitch"
+    },
+    "entities/rune-16-16-r4/label": {
+      "src": "0e9b020a95078004",
+      "text": "Rune de Talent : Petits Nombres dans le Code de Null"
+    },
+    "entities/rune-16-16-r5/label": {
+      "src": "3006a024d270a056",
+      "text": "Rune de Talent : Trouve le Plus Lourd Éclat Glitch"
+    },
+    "entities/rune-16-16-r6/label": {
+      "src": "c102d65ea9b51607",
+      "text": "Rune de Talent : Compte les Bannières d'Actes Pleines"
+    }
+  }
+}

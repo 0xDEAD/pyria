@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-03-grotto.json",
+  "entries": {
+    "name": {
+      "src": "07133c1fd19780ae",
+      "text": "Grotte aux Perles"
+    },
+    "regions/realm-16-03-grotto-r0/name": {
+      "src": "cfca9aca449af7bb",
+      "text": "Camp : Grotte aux Perles"
+    },
+    "regions/realm-16-03-grotto-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-03-grotto-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-03-grotto-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-03-grotto-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-03-grotto-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-03-grotto-r6/name": {
+      "src": "a8270f4551cbbba4",
+      "text": "Coffre Logique de Nacre"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-02-market/label": {
+      "src": "aa256e4ba918d8b2",
+      "text": "Retour au Marché du Bois Flotté"
+    },
+    "entities/trigger-trial-16-03-01/label": {
+      "src": "19ead98dff27985b",
+      "text": "Trouve la Plus Grosse Perle !"
+    },
+    "entities/trigger-trial-16-03-02/label": {
+      "src": "41db91b295761ac9",
+      "text": "Répare le Trieur de Perles !"
+    },
+    "entities/trigger-trial-16-03-02b/label": {
+      "src": "4af2c12bedd0b4ae",
+      "text": "Numérote les Étagères (range(start, stop))"
+    },
+    "entities/trigger-trial-16-03-03/label": {
+      "src": "67fefd8e31afb7d4",
+      "text": "Découpe Perles et Codes Coquilles"
+    },
+    "entities/trigger-trial-16-03-03b/label": {
+      "src": "b9ca3cd18c5cafac",
+      "text": "Somme et Plus Petite (sum & min)"
+    },
+    "entities/trigger-trial-16-03-04/label": {
+      "src": "3c893f9475410724",
+      "text": "Pèse avec float(), max() et min()"
+    },
+    "entities/trigger-trial-16-03-04b/label": {
+      "src": "36403214b6bab3d0",
+      "text": "Partage les Perles Également (/)"
+    },
+    "entities/trigger-trial-16-03-05/label": {
+      "src": "97748250caa0ad8d",
+      "text": "Construis une Liste Filtrée"
+    },
+    "entities/trigger-trial-16-03-06/label": {
+      "src": "74d92ae61f665016",
+      "text": "Ouvre le Coffre de Nacre (Boss)"
+    },
+    "entities/vault-dragon-nacre/label": {
+      "src": "a8270f4551cbbba4",
+      "text": "Coffre Logique de Nacre"
+    },
+    "entities/portal-to-realm-16-04-lighthouse/label": {
+      "src": "dfd4d6a6d27e204e",
+      "text": "Portail vers le Phare du Maelström"
+    },
+    "entities/chest-realm-16-03-grotto-1/label": {
+      "src": "a31082b22c947c6d",
+      "text": "Coffre : Grotte aux Perles #1"
+    },
+    "entities/chest-realm-16-03-grotto-2/label": {
+      "src": "a3107fb22c947754",
+      "text": "Coffre : Grotte aux Perles #2"
+    },
+    "entities/chest-realm-16-03-grotto-3/label": {
+      "src": "a31080b22c947907",
+      "text": "Coffre : Grotte aux Perles #3"
+    },
+    "entities/chest-realm-16-03-grotto-4/label": {
+      "src": "a3107db22c9473ee",
+      "text": "Coffre : Grotte aux Perles #4"
+    },
+    "entities/chest-realm-16-03-grotto-5/label": {
+      "src": "a3107eb22c9475a1",
+      "text": "Coffre : Grotte aux Perles #5"
+    },
+    "entities/chest-realm-16-03-grotto-6/label": {
+      "src": "a3107bb22c947088",
+      "text": "Coffre : Grotte aux Perles #6"
+    },
+    "entities/bonus-realm-16-03-grotto/label": {
+      "src": "811ac200a2f0d4cf",
+      "text": "Rune secrète : L'Énigme Min de Nacre !"
+    },
+    "entities/egg-realm-16-03-grotto-a/label": {
+      "src": "054849dba9fa2fd7",
+      "text": "Palourde Jukebox Lumineuse"
+    },
+    "entities/egg-realm-16-03-grotto-a/title": {
+      "src": "946b264c52bde665",
+      "text": "Palourde Chiptune 16-Bit"
+    },
+    "entities/egg-realm-16-03-grotto-a/message": {
+      "src": "a3a6aa30133fb6ef",
+      "text": "Quand tu tapotes la palourde géante, elle joue un super air océan 16-bit ! Pip fait sa danse joyeuse de la queue sur le sable mouillé."
+    },
+    "entities/egg-realm-16-03-grotto-b/label": {
+      "src": "ea44d7bc7c0dcbf7",
+      "text": "Paroi Gravée de la Grotte"
+    },
+    "entities/egg-realm-16-03-grotto-b/title": {
+      "src": "06b51ec05aa6fd90",
+      "text": "Le Gribouillis de la Porte"
+    },
+    "entities/egg-realm-16-03-grotto-b/message": {
+      "src": "b0209aa288bb2a0f",
+      "text": "Un vieil explorateur a gravé un schéma sur la roche : « La découpe [1:4] s'arrête juste devant la porte 4. Ne te cogne pas le nez sur la porte 4 ! »"
+    },
+    "entities/rune-16-03-r1/label": {
+      "src": "054f7e144a3e37ba",
+      "text": "Rune de Talent : La File de Coquilles Plante"
+    },
+    "entities/rune-16-03-r2/label": {
+      "src": "54e5ec8c61945ae6",
+      "text": "Rune de Talent : Compte les Marches de Grotte"
+    },
+    "entities/rune-16-03-r3/label": {
+      "src": "c323b0a8a9b82f36",
+      "text": "Rune de Talent : Découpe la Parade de Poissons"
+    },
+    "entities/rune-16-03-r4/label": {
+      "src": "fcc53bb83330534c",
+      "text": "Rune de Talent : Mesure les Bassins Profonds"
+    },
+    "entities/rune-16-03-r5/label": {
+      "src": "52591373654323b1",
+      "text": "Rune de Talent : Partage les Pierres Brillantes"
+    },
+    "entities/rune-16-03-r6/label": {
+      "src": "19335e2430dde811",
+      "text": "Rune de Talent : Garde les Petits Cailloux"
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "locale": "fr",
+  "source": "content/maps/realm-16-05-courtyard.json",
+  "entries": {
+    "name": {
+      "src": "fdde28d8fa24cedd",
+      "text": "Cour de Laiton"
+    },
+    "regions/realm-16-05-courtyard-r0/name": {
+      "src": "2f52d13d74884a9a",
+      "text": "Camp : Cour de Laiton"
+    },
+    "regions/realm-16-05-courtyard-r1/name": {
+      "src": "5c61c3677a728c3f",
+      "text": "Premier Passage"
+    },
+    "regions/realm-16-05-courtyard-r2/name": {
+      "src": "f35c62a433b9604b",
+      "text": "Sanctuaire Extérieur"
+    },
+    "regions/realm-16-05-courtyard-r3/name": {
+      "src": "108cf4a3205d8164",
+      "text": "Terrasse Centrale"
+    },
+    "regions/realm-16-05-courtyard-r4/name": {
+      "src": "0ecba9ec3cf9a539",
+      "text": "Voie Supérieure"
+    },
+    "regions/realm-16-05-courtyard-r5/name": {
+      "src": "cc20f3d5fb773d8f",
+      "text": "Bastion Intérieur"
+    },
+    "regions/realm-16-05-courtyard-r6/name": {
+      "src": "7d26f7162b063256",
+      "text": "Coffre Logique de Sprocket"
+    },
+    "entities/npc-elder-ada/label": {
+      "src": "d5ef44c29fcfd22b",
+      "text": "Sage Ada"
+    },
+    "entities/npc-bram/label": {
+      "src": "7fa6623a0a33c2ac",
+      "text": "Bram le Bricoleur"
+    },
+    "entities/workshop-bram-anvil/label": {
+      "src": "f244f412ec4a33be",
+      "text": "Atelier de Bram"
+    },
+    "entities/portal-back-realm-16-04-lighthouse/label": {
+      "src": "59370a3181c6c592",
+      "text": "Retour au Phare du Maelström"
+    },
+    "entities/trigger-trial-16-05-01/label": {
+      "src": "a4ee86ef74005d80",
+      "text": "Comment Marche une Boucle while ?"
+    },
+    "entities/trigger-trial-16-05-02/label": {
+      "src": "6532893fdd69c541",
+      "text": "La Boucle Folle des Engrenages"
+    },
+    "entities/trigger-trial-16-05-03/label": {
+      "src": "c315ecb13cdc3212",
+      "text": "Remonte le Ressort de Laiton"
+    },
+    "entities/trigger-trial-16-05-03b/label": {
+      "src": "9b60586897057033",
+      "text": "Compte Quatre Engrenages (while)"
+    },
+    "entities/trigger-trial-16-05-04/label": {
+      "src": "e125fa911abbb151",
+      "text": "Compte à Rebours"
+    },
+    "entities/trigger-trial-16-05-05/label": {
+      "src": "f892c7700af463b1",
+      "text": "Compte les Pas jusqu'à 50"
+    },
+    "entities/trigger-trial-16-05-06/label": {
+      "src": "7ae700fdba4b8d4c",
+      "text": "Remonte le Ressort de Sprocket (Boss)"
+    },
+    "entities/vault-dragon-sprocket/label": {
+      "src": "7d26f7162b063256",
+      "text": "Coffre Logique de Sprocket"
+    },
+    "entities/portal-to-realm-16-06-pendulum/label": {
+      "src": "fbe31835c317e8ae",
+      "text": "Portail vers les Salles du Pendule"
+    },
+    "entities/chest-realm-16-05-courtyard-1/label": {
+      "src": "3e72ab20af4cd894",
+      "text": "Coffre : Cour de Laiton #1"
+    },
+    "entities/chest-realm-16-05-courtyard-2/label": {
+      "src": "3e72ae20af4cddad",
+      "text": "Coffre : Cour de Laiton #2"
+    },
+    "entities/chest-realm-16-05-courtyard-3/label": {
+      "src": "3e72ad20af4cdbfa",
+      "text": "Coffre : Cour de Laiton #3"
+    },
+    "entities/chest-realm-16-05-courtyard-4/label": {
+      "src": "3e72a820af4cd37b",
+      "text": "Coffre : Cour de Laiton #4"
+    },
+    "entities/chest-realm-16-05-courtyard-5/label": {
+      "src": "3e72a720af4cd1c8",
+      "text": "Coffre : Cour de Laiton #5"
+    },
+    "entities/chest-realm-16-05-courtyard-6/label": {
+      "src": "3e72aa20af4cd6e1",
+      "text": "Coffre : Cour de Laiton #6"
+    },
+    "entities/bonus-realm-16-05-courtyard/label": {
+      "src": "1ecdb88af8e31434",
+      "text": "Rune secrète : Le Test d'Arrêt de Sprocket !"
+    },
+    "entities/egg-realm-16-05-courtyard-a/label": {
+      "src": "ea8ea02db4d7d26b",
+      "text": "Toupie de Cuivre Qui Tourne"
+    },
+    "entities/egg-realm-16-05-courtyard-a/title": {
+      "src": "fd5074a3024e9edd",
+      "text": "La Boucle Qui Oubliait de S'Arrêter"
+    },
+    "entities/egg-realm-16-05-courtyard-a/message": {
+      "src": "0b3ad0a37087b54b",
+      "text": "Une petite toupie mécanique repose dans une boîte rembourrée avec un mot : « A tourné trois semaines d'affilée avant que Bram n'ajoute turns += 1. »"
+    },
+    "entities/egg-realm-16-05-courtyard-b/label": {
+      "src": "b15c04c37f28e0ae",
+      "text": "Boîte à Goûter Burette d'Huile"
+    },
+    "entities/egg-realm-16-05-courtyard-b/title": {
+      "src": "070a3f31e015c3c1",
+      "text": "Boîte à Biscuits de Sprocket"
+    },
+    "entities/egg-realm-16-05-courtyard-b/message": {
+      "src": "f43a4ba2452c5120",
+      "text": "Dans la boîte en laiton se cachent des biscuits croquants en forme d'engrenage ! Pip en chipe un et lui met 5 étoiles sur 5."
+    },
+    "entities/rune-16-05-r1/label": {
+      "src": "cf3fba30ca0659cd",
+      "text": "Rune de Talent : Fais Tourner l'Horloge"
+    },
+    "entities/rune-16-05-r2/label": {
+      "src": "5c429f246f49d5ec",
+      "text": "Rune de Talent : La Pompe à Huile Refuse"
+    },
+    "entities/rune-16-05-r3/label": {
+      "src": "2faee8cb1e005226",
+      "text": "Rune de Talent : Fais Monter la Vapeur"
+    },
+    "entities/rune-16-05-r4/label": {
+      "src": "b771931f4bc2ad42",
+      "text": "Rune de Talent : Appelle Chaque Rouage"
+    },
+    "entities/rune-16-05-r5/label": {
+      "src": "b14d6ae36c28af33",
+      "text": "Rune de Talent : Vide la Burette d'Huile"
+    },
+    "entities/rune-16-05-r6/label": {
+      "src": "f7a473b4f4047a3c",
+      "text": "Rune de Talent : Chauffe le Fourneau"
+    }
+  }
+}
