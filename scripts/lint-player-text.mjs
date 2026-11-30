@@ -189,6 +189,18 @@ for (const name of fs.readdirSync(path.join(ROOT, 'web/js')).filter((f) => f.end
   });
 }
 
+// ---- web/i18n/en.json: English player-facing UI strings (English-only) -----
+{
+  const rel = 'web/i18n/en.json';
+  const abs = path.join(ROOT, rel);
+  if (fs.existsSync(abs)) {
+    const data = JSON.parse(fs.readFileSync(abs, 'utf8'));
+    walkJson(data, '', (keyPath, text) => {
+      if (text.length >= 12 && isProse(text)) check(rel, keyPath, text);
+    });
+  }
+}
+
 // ---- report ---------------------------------------------------------------
 const stale = ALLOW.filter((_, i) => !allowUsed.has(i));
 if (findings.length > 0) {
@@ -205,4 +217,4 @@ if (stale.length > 0) {
   for (const a of stale) console.error(`  - ${a.file}: ${JSON.stringify(a.text)} (${a.why})`);
 }
 if (findings.length > 0 || stale.length > 0) process.exit(1);
-console.log(`Player-facing text check passed: ${contentFiles.length} content files + web/js + web/index.html + web/py-sandbox.html clean against rule 0.`);
+console.log(`Player-facing text check passed: ${contentFiles.length} content files + web/js + web/index.html + web/py-sandbox.html + web/i18n/en.json clean against rule 0.`);

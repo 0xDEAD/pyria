@@ -43,6 +43,7 @@ export interface SavePreferences {
   difficulty?: DifficultyMode;
   showRawTracebacks?: boolean;
   maxPipHints?: number;
+  locale?: string;
 }
 
 export type TokenType =

@@ -9,6 +9,8 @@
  * (markers, wayfinder), so the rule lives in one place.
  */
 
+import { t } from './i18n.js?v=20261130a';
+
 export function isSkillRuneTrial(trial) {
   return Boolean(trial && typeof trial.skillRuneFor === 'string' && trial.skillRuneFor);
 }
@@ -57,5 +59,5 @@ export function isSkillRuneUnlocked(entity, solved) {
 /** Plain-English note for the boss gate, e.g. "Solve 2 more Skill Runes to open this gate." */
 export function describeSkillRuneNeed(needed) {
   if (needed <= 0) return '';
-  return `Solve ${needed} more Skill Rune${needed === 1 ? '' : 's'} to open this gate.`;
+  return needed === 1 ? t('skillRunes.needOne') : t('skillRunes.needMany', { needed });
 }

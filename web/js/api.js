@@ -1,5 +1,18 @@
 // REST API, Guest localStorage & content loader for Pyria
 
+import {
+  DEFAULT_LOCALE,
+  getLocale,
+  loadCatalogOverlay,
+  loadEraOverlay,
+  loadGameOverlay,
+  loadMapsOverlay,
+  localizeCatalog,
+  localizeEra,
+  localizeGameConfig,
+  localizeMap,
+} from './i18n.js?v=20261130a';
+
 export const GUEST_SAVES_STORAGE_KEY = 'pyria_guest_saves';
 
 async function requestJson(url, options = {}) {
@@ -322,16 +335,51 @@ export async function fetchMe() {
   }
 }
 
-export async function fetchConfig() {
-  return requestJson('/api/config', { cache: 'no-store' });
+export async function applyConfigOverlay(rawConfig, locale = getLocale()) {
+  if (!rawConfig || typeof rawConfig !== 'object') return rawConfig;
+  if (!locale || locale === DEFAULT_LOCALE) {
+    return {
+      ...rawConfig,
+      game: rawConfig.game ? localizeGameConfig(rawConfig.game, null) : rawConfig.game,
+      catalog: rawConfig.catalog ? localizeCatalog(rawConfig.catalog, null) : rawConfig.catalog,
+    };
+  }
+  const [gameOv, catalogOv] = await Promise.all([
+    rawConfig.game ? loadGameOverlay(locale) : Promise.resolve(null),
+    rawConfig.catalog ? loadCatalogOverlay(locale) : Promise.resolve(null),
+  ]);
+  return {
+    ...rawConfig,
+    game: rawConfig.game ? localizeGameConfig(rawConfig.game, gameOv) : rawConfig.game,
+    catalog: rawConfig.catalog ? localizeCatalog(rawConfig.catalog, catalogOv) : rawConfig.catalog,
+  };
 }
 
-export async function fetchEra(eraId) {
-  return requestJson(`/content/eras/${encodeURIComponent(eraId)}.json`);
+export async function applyEraOverlay(rawEra, eraId = rawEra?.id, locale = getLocale()) {
+  if (!rawEra || typeof rawEra !== 'object') return rawEra;
+  const ov = locale && locale !== DEFAULT_LOCALE ? await loadEraOverlay(eraId, locale) : null;
+  return localizeEra(rawEra, ov);
 }
 
-export async function fetchMap(realmId) {
-  return requestJson(`/content/maps/${encodeURIComponent(realmId)}.json`);
+export async function applyMapOverlay(rawMap, locale = getLocale()) {
+  if (!rawMap || typeof rawMap !== 'object') return rawMap;
+  const ov = locale && locale !== DEFAULT_LOCALE ? await loadMapsOverlay(locale) : null;
+  return localizeMap(rawMap, ov);
+}
+
+export async function fetchConfig({ raw = false } = {}) {
+  const data = await requestJson('/api/config', { cache: 'no-store' });
+  return raw ? data : applyConfigOverlay(data);
+}
+
+export async function fetchEra(eraId, { raw = false } = {}) {
+  const data = await requestJson(`/content/eras/${encodeURIComponent(eraId)}.json`);
+  return raw ? data : applyEraOverlay(data, eraId);
+}
+
+export async function fetchMap(realmId, { raw = false } = {}) {
+  const data = await requestJson(`/content/maps/${encodeURIComponent(realmId)}.json`);
+  return raw ? data : applyMapOverlay(data);
 }
 
 export async function fetchSpriteManifest() {

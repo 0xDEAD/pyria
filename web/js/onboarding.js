@@ -1,15 +1,16 @@
 // Player onboarding Python familiarity presets & lesson calibration
 
+import { t } from './i18n.js?v=20261130a';
+
 export const DEFAULT_FAMILIARITY_ID = 'new';
 
 export const PYTHON_FAMILIARITY_LEVELS = [
   {
     id: 'new',
     badge: '🌱',
-    label: 'Brand new to coding',
-    description: 'Never written code before',
-    calibrationSummary:
-      'Starts in Explorer mode with guided fill-in-the-blank starter spells, friendly Pip clues, and 3 hints.',
+    get label() { return t('onboarding.levels.new.label'); },
+    get description() { return t('onboarding.levels.new.description'); },
+    get calibrationSummary() { return t('onboarding.levels.new.calibrationSummary'); },
     preferences: {
       difficulty: 'explorer',
       maxPipHints: 3,
@@ -18,10 +19,9 @@ export const PYTHON_FAMILIARITY_LEVELS = [
   {
     id: 'some',
     badge: '⚡',
-    label: 'Some coding or a little Python',
-    description: 'Tried Scratch, another language, or a bit of Python',
-    calibrationSummary:
-      'Starts in Standard mode with scaffolded starter code, friendly Pip clues, and 3 hints.',
+    get label() { return t('onboarding.levels.some.label'); },
+    get description() { return t('onboarding.levels.some.description'); },
+    get calibrationSummary() { return t('onboarding.levels.some.calibrationSummary'); },
     preferences: {
       difficulty: 'standard',
       maxPipHints: 3,
@@ -30,10 +30,9 @@ export const PYTHON_FAMILIARITY_LEVELS = [
   {
     id: 'comfortable',
     badge: '🐉',
-    label: 'Comfortable with Python',
-    description: 'Used variables, if/else, or loops in Python',
-    calibrationSummary:
-      'Starts in Challenge mode with real Python tracebacks and 1 Pip hint. Tip: try Advanced Mode above to forge your hero in Python!',
+    get label() { return t('onboarding.levels.comfortable.label'); },
+    get description() { return t('onboarding.levels.comfortable.description'); },
+    get calibrationSummary() { return t('onboarding.levels.comfortable.calibrationSummary'); },
     preferences: {
       difficulty: 'challenge',
       showRawTracebacks: true,
@@ -95,7 +94,7 @@ export function buildChallengeObjectiveHtml(trial) {
   if (sol && sol.length >= 6 && !sol.includes('\n')) {
     const exactSpan = `\`${sol}\``;
     if (raw.includes(exactSpan)) {
-      const redacted = raw.split(exactSpan).join('your Python code');
+      const redacted = raw.split(exactSpan).join(t('onboarding.challengeCodePlaceholder'));
       return renderSafeMarkdown(redacted);
     }
   }

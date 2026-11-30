@@ -1,6 +1,7 @@
 // Animated 8-Bit Boss Arena Renderer, Procedural Boss Sprites & Step-by-Step Action Playback
 
 import { audio } from './audio.js?v=20261127i';
+import { t } from './i18n.js?v=20261130a';
 
 const TILE_PX = 40;
 
@@ -282,7 +283,7 @@ export function drawBossPortrait(canvas, boss, sprites, timeMs = 0, animState = 
   ctx.clearRect(0, 0, w, h);
   ctx.imageSmoothingEnabled = false;
 
-  const elem = ELEMENT_COLORS[boss.element] || ELEMENT_COLORS.Lightning;
+  const elem = ELEMENT_COLORS[boss.elementKey || boss.element] || ELEMENT_COLORS.Lightning;
   ctx.fillStyle = '#0f172a';
   ctx.fillRect(0, 0, w, h);
   // Subtle pixel corner accent
@@ -435,7 +436,7 @@ export class BossArenaRenderer {
     const stepMs = () => (this.speed === 2 ? 110 : 220);
     const bp = this.phase?.arena?.bossPos || { x: this.gridW - 1, y: 1 };
     const dp = this.phase?.arena?.dragonPos || null;
-    const elem = ELEMENT_COLORS[this.boss?.element] || ELEMENT_COLORS.Lightning;
+    const elem = ELEMENT_COLORS[this.boss?.elementKey || this.boss?.element] || ELEMENT_COLORS.Lightning;
 
     let hadSpellAction = false;
 
@@ -473,7 +474,7 @@ export class BossArenaRenderer {
       } else if (act.type === 'bump') {
         this.heroFacing = act.dir || this.heroFacing;
         audio.playBump();
-        this._addPopup('BONK!', this.heroX, this.heroY, '#f87171', 700);
+        this._addPopup(t('canvas.bossPopupBonk'), this.heroX, this.heroY, '#f87171', 700);
         const dx = act.dir === 'right' ? 0.16 : act.dir === 'left' ? -0.16 : 0;
         const dy = act.dir === 'down' ? 0.16 : act.dir === 'up' ? -0.16 : 0;
         this.heroRenderX = this.heroX + dx;
@@ -486,7 +487,7 @@ export class BossArenaRenderer {
       } else if (act.type === 'hazard') {
         this.heroFacing = act.dir || this.heroFacing;
         audio.playError();
-        this._addPopup('OUCH!', this.heroX, this.heroY, '#ef4444', 800);
+        this._addPopup(t('canvas.bossPopupOuch'), this.heroX, this.heroY, '#ef4444', 800);
         const dx = act.dir === 'right' ? 0.35 : act.dir === 'left' ? -0.35 : 0;
         const dy = act.dir === 'down' ? 0.35 : act.dir === 'up' ? -0.35 : 0;
         this.heroRenderX = this.heroX + dx;
@@ -501,11 +502,11 @@ export class BossArenaRenderer {
         if (act.hit) {
           audio.playForge();
           this.activatedSwitches.add(`${act.x},${act.y}`);
-          this._addPopup('SWITCH!', act.x, act.y, '#34d399', 750);
+          this._addPopup(t('canvas.bossPopupSwitch'), act.x, act.y, '#34d399', 750);
           this._spawnBurst((act.x + 0.5) * TILE_PX, (act.y + 0.5) * TILE_PX, '#34d399', 10, 48);
         } else {
           audio.playBump();
-          this._addPopup('EMPTY', act.x, act.y, '#94a3b8', 600);
+          this._addPopup(t('canvas.bossPopupEmpty'), act.x, act.y, '#94a3b8', 600);
         }
         await sleep(stepMs());
       } else if (act.type === 'spell') {
@@ -529,7 +530,7 @@ export class BossArenaRenderer {
           audio.playError();
           this.bossState = 'fizzle';
           this.bossStateAt = performance.now();
-          this._addPopup('BLOCKED!', bp.x, bp.y, '#94a3b8', 850);
+          this._addPopup(t('canvas.bossPopupBlocked'), bp.x, bp.y, '#94a3b8', 850);
           this._spawnBurst((bp.x + 0.5) * TILE_PX, (bp.y + 0.5) * TILE_PX, '#cbd5e1', 8, 40);
           await sleep(240);
         } else {
@@ -546,7 +547,7 @@ export class BossArenaRenderer {
         audio.playVaultShatter();
         this.bossState = 'defeat';
         this.bossStateAt = performance.now();
-        this._addPopup('SHATTERED!', bp.x, bp.y, '#facc15', 1100);
+        this._addPopup(t('canvas.bossPopupShattered'), bp.x, bp.y, '#facc15', 1100);
         // 3 staggered 8-bit pixel explosions (~900ms)
         for (let b = 0; b < 3; b += 1) {
           if (isStale()) return;
@@ -564,14 +565,14 @@ export class BossArenaRenderer {
         this.dragonFreed = true;
         if (dp) {
           this._spawnBurst((dp.x + 0.5) * TILE_PX, (dp.y + 0.5) * TILE_PX, '#fde047', 16, 65);
-          this._addPopup('FREE!', dp.x, dp.y, '#fde047', 1100);
+          this._addPopup(t('canvas.bossPopupFree'), dp.x, dp.y, '#fde047', 1100);
         }
         audio.playDragonRescue();
       } else {
         audio.playVaultShatter();
         this.bossState = 'hit';
         this.bossStateAt = performance.now();
-        this._addPopup(hadSpellAction ? 'HIT!' : 'SHIELD CRACKED!', bp.x, bp.y, '#34d399', 950);
+        this._addPopup(hadSpellAction ? t('canvas.bossPopupHit') : t('canvas.bossPopupShieldCracked'), bp.x, bp.y, '#34d399', 950);
         this._spawnBurst((bp.x + 0.5) * TILE_PX, (bp.y + 0.5) * TILE_PX, elem.main, 14, 70);
         await sleep(520);
         if (isStale()) return;
@@ -581,7 +582,7 @@ export class BossArenaRenderer {
       // Failed without casting a spell -> boss taunts
       this.bossState = 'taunt';
       this.bossStateAt = performance.now();
-      this._addPopup('TRY AGAIN!', bp.x, bp.y, '#f87171', 900);
+      this._addPopup(t('canvas.bossPopupTryAgain'), bp.x, bp.y, '#f87171', 900);
     }
 
     if (onDone && !isStale()) onDone();
@@ -869,10 +870,10 @@ export class BossArenaRenderer {
     // 10. Subtle Corner HUD Pill for live Shield / Rune / Arena Variables
     const hudParts = [];
     if (arena.shield !== undefined && arena.shield !== null) {
-      hudParts.push(`Shield: ${arena.shield}`);
+      hudParts.push(t('canvas.bossShield', { val: arena.shield }));
     }
     if (arena.rune !== undefined && arena.rune !== null) {
-      hudParts.push(`Rune: ${arena.rune}`);
+      hudParts.push(t('canvas.bossRune', { val: arena.rune }));
     }
     if (arena.envVars && typeof arena.envVars === 'object') {
       for (const [k, v] of Object.entries(arena.envVars)) {

@@ -2,21 +2,22 @@
 // (<iframe sandbox="allow-scripts">, NO allow-same-origin) with 3-second hard timeout
 // & Pip's Kid-Friendly Error Translator.
 
+import { getSandboxMessages, t, translateAssertionMessage } from './i18n.js?v=20261130a';
+
 const EXECUTION_TIMEOUT_MS = 3000;
 const BOOT_TIMEOUT_MS = 20000;
-const SANDBOX_IFRAME_URL = '/py-sandbox.html?v=20261130b';
+const SANDBOX_IFRAME_URL = '/py-sandbox.html?v=20261130c';
 const MAX_PARTIAL_STDOUT_BYTES = 16384;
 const MAX_PARTIAL_STDOUT_LINES = 200;
-const STDOUT_TRUNCATED_NOTICE = '\n... (output truncated)';
 
-const TIMEOUT_PIP_MESSAGE =
-  "Whoa! Your spell got stuck in an endless loop (like a 'while' loop that never stops)! " +
-  "I hit the emergency stop after 3 seconds so Pyria didn't freeze. " +
-  "Check that your 'while' loop updates its counter (like count += 1) or reaches a stopping condition, then try again!";
+function getStdoutTruncatedNotice() {
+  return t('pyRunner.stdoutTruncated');
+}
 
 function appendCappedStdout(current, chunk) {
   if (!chunk || typeof chunk !== 'string') return current;
-  if (current.endsWith(STDOUT_TRUNCATED_NOTICE)) return current;
+  const notice = getStdoutTruncatedNotice();
+  if (current.endsWith(notice)) return current;
   let combined = current + chunk;
   const lines = combined.split('\n');
   let truncated = false;
@@ -28,58 +29,59 @@ function appendCappedStdout(current, chunk) {
     combined = combined.slice(0, MAX_PARTIAL_STDOUT_BYTES);
     truncated = true;
   }
-  return truncated ? combined + STDOUT_TRUNCATED_NOTICE : combined;
+  return truncated ? combined + notice : combined;
 }
 
 /**
- * Translates raw Python errors into warm, encouraging, kid-readable Pip messages.
+ * Translates raw Python errors into warm, encouraging, kid-readable Pip messages
+ * using localized catalog templates.
  */
 export function translateErrorForPip(result, showRawTracebacks = false) {
   if (!result || result.passed) {
     return {
-      pipMessage: 'Chirp! Your Python spell worked like a charm!',
+      pipMessage: t('pyRunner.pip.passed'),
       rawTraceback: null,
     };
   }
 
   if (result.timedOut) {
     return {
-      pipMessage: TIMEOUT_PIP_MESSAGE,
+      pipMessage: t('pyRunner.pip.timeout'),
       rawTraceback: null,
     };
   }
 
   const type = result.errorType || 'Error';
   const msg = result.errorMessage || '';
-  const linePart = result.errorLine ? ` on line ${result.errorLine}` : '';
+  const linePart = result.errorLine ? t('pyRunner.linePart', { line: result.errorLine }) : '';
 
   let pipMessage = '';
 
   switch (type) {
     case 'TimeoutError':
-      pipMessage = TIMEOUT_PIP_MESSAGE;
+      pipMessage = t('pyRunner.pip.timeout');
       break;
 
     case 'SyntaxError':
       if (msg.includes('unterminated string') || msg.includes('EOL while scanning')) {
-        pipMessage = `Oops${linePart}! It looks like a quote mark (" or ') was opened but never closed. Wrap your text in matching quotes!`;
+        pipMessage = t('pyRunner.pip.syntaxQuote', { linePart });
       } else if (msg.includes('was never closed') || msg.includes('EOF')) {
-        pipMessage = `Almost there${linePart}! Check if you left an opening parenthesis '(' without its matching ')'!`;
+        pipMessage = t('pyRunner.pip.syntaxParen', { linePart });
       } else if (msg.includes("expected ':'")) {
-        pipMessage = `Chirp${linePart}! Remember that 'if', 'elif', 'else', 'for', 'while', 'def', 'class', 'try', 'except', and 'with' lines need a colon ':' at the very end!`;
+        pipMessage = t('pyRunner.pip.syntaxColon', { linePart });
       } else {
-        pipMessage = `Python got a tiny bit confused by the spelling or punctuation${linePart}. Double-check quotes, parentheses (), and colons ':'! (${msg})`;
+        pipMessage = t('pyRunner.pip.syntaxGeneral', { linePart, msg });
       }
       break;
 
     case 'IndentationError':
     case 'TabError':
       if (msg.includes('expected an indented block')) {
-        pipMessage = `Watch your spacing${linePart}! After a colon ':' (like 'if', 'elif', 'else', 'for', 'while', 'def', 'class', 'try', 'except', or 'with'), the lines inside MUST be pushed over by 4 spaces. Put your cursor at the start of that line and tap '⇥ Indent' (or 4 spaces)!`;
+        pipMessage = t('pyRunner.pip.indentExpected', { linePart });
       } else if (msg.includes('unexpected indent')) {
-        pipMessage = `Extra spaces spotted${linePart}! Normal lines (not inside an 'if', 'for', 'while', 'def', 'class', 'try', or 'with' block) need to start all the way at the left edge with 0 spaces.`;
+        pipMessage = t('pyRunner.pip.indentUnexpected', { linePart });
       } else {
-        pipMessage = `Watch your spacing${linePart}! Code inside an 'if', 'elif', 'else', 'for', 'while', 'def', 'class', 'try', 'except', or 'with' block needs to be indented 4 spaces (tap '⇥ Indent'), and normal lines start at the left edge.`;
+        pipMessage = t('pyRunner.pip.indentGeneral', { linePart });
       }
       break;
 
@@ -87,11 +89,11 @@ export function translateErrorForPip(result, showRawTracebacks = false) {
       const match = msg.match(/name '([^']+)' is not defined/);
       const varName = match ? match[1] : null;
       if (varName === 'self') {
-        pipMessage = `Hmm${linePart}, Python doesn't know 'self' here! Remember: 'self' only works inside an action that belongs to a class, and it has to be the first input inside '()', like 'def roar(self, ...):'.`;
+        pipMessage = t('pyRunner.pip.nameSelf', { linePart });
       } else if (varName) {
-        pipMessage = `Hmm${linePart}, Python doesn't know what '${varName}' is yet! Did you spell it the same way, or forget quotes around text like "${varName}"?`;
+        pipMessage = t('pyRunner.pip.nameVar', { linePart, varName });
       } else {
-        pipMessage = `Python couldn't find one of your variable or function names${linePart}. Check your spelling and capitalization!`;
+        pipMessage = t('pyRunner.pip.nameGeneral', { linePart });
       }
       break;
     }
@@ -101,59 +103,67 @@ export function translateErrorForPip(result, showRawTracebacks = false) {
       if (attrMatch) {
         const [, objType, attrName] = attrMatch;
         if (objType === 'NoneType') {
-          pipMessage = `Oops${linePart}! That value is None (empty), so it doesn't have '.${attrName}'. Make sure your variable or function actually returned a value before calling '.${attrName}'!`;
+          pipMessage = t('pyRunner.pip.attrNone', { linePart, attrName });
         } else {
-          pipMessage = `Pip checked your ${objType}${linePart}, and it doesn't have '.${attrName}'! Check the spelling after the dot. Inside a class, make sure you set 'self.${attrName}' in '__init__', or that you spelled the action's name right!`;
+          pipMessage = t('pyRunner.pip.attrObj', { linePart, objType, attrName });
         }
       } else {
-        pipMessage = `Pip couldn't find that name after the dot${linePart}! Check your spelling after the dot '.' (and inside a class, values you stored need 'self.'). Detail: ${msg}`;
+        pipMessage = t('pyRunner.pip.attrGeneral', { linePart, msg });
       }
       break;
     }
 
     case 'TypeError':
       if (/missing \d+ required positional argument/.test(msg)) {
-        pipMessage = `Almost there${linePart}! You called a function without enough inputs inside '()'. Check how many inputs it expects! (${msg})`;
+        pipMessage = t('pyRunner.pip.typeMissingArg', { linePart, msg });
       } else if (/takes .* positional argument/.test(msg)) {
-        pipMessage = `Whoa${linePart}! You passed a different number of inputs than the function expects inside '()' (if this is an action in a class, remember 'self' counts as the first input!). Detail: ${msg}`;
+        pipMessage = t('pyRunner.pip.typeWrongArgs', { linePart, msg });
       } else {
-        pipMessage = `Mix-and-match alert${linePart}! You tried to combine two different kinds of things (like adding text and a number, or passing in the wrong kind of value). Detail: ${msg}`;
+        pipMessage = t('pyRunner.pip.typeGeneral', { linePart, msg });
       }
       break;
 
     case 'ValueError':
-      pipMessage = `Good spell format${linePart}, but the value didn't quite fit: ${msg}`;
+      pipMessage = t('pyRunner.pip.valueError', { linePart, msg });
       break;
 
     case 'ZeroDivisionError':
-      pipMessage = `Whoa${linePart}! Even dragons can't divide by zero! Check the number after / or // or %.`;
+      pipMessage = t('pyRunner.pip.zeroDiv', { linePart });
       break;
 
     case 'IndexError':
-      pipMessage = `Careful${linePart}! You reached past the end of a list. Remember Python starts counting at 0!`;
+      pipMessage = t('pyRunner.pip.indexError', { linePart });
       break;
 
     case 'KeyError':
-      pipMessage = `Pip peeked inside your dictionary${linePart} and couldn't find the key ${msg}. Check the exact spelling!`;
+      pipMessage = t('pyRunner.pip.keyError', { linePart, msg });
       break;
 
     case 'EOFError':
-      pipMessage = `Whoa${linePart}! ${msg || 'Your spell called input() again after every input line was already read. Check your loop stopping rule!'}`;
+      pipMessage = t('pyRunner.pip.eofError', {
+        linePart,
+        msg: msg || t('pyRunner.pip.eofFallback'),
+      });
       break;
 
-    case 'AssertionError':
-      pipMessage = msg
-        ? `Your code ran without crashing, nice! One tiny tweak needed: ${msg}`
-        : 'Your code ran cleanly, but the output or variable value did not quite match the Trial objective yet. Check the exact spelling, numbers, and capitalization!';
+    case 'AssertionError': {
+      const localizedMsg = msg ? translateAssertionMessage(msg) : '';
+      pipMessage = localizedMsg
+        ? t('pyRunner.pip.assertWithMsg', { msg: localizedMsg })
+        : t('pyRunner.pip.assertGeneric');
       break;
+    }
 
     case 'BootTimeoutError':
-      pipMessage =
-        "Hold tight! Pip is still warming up the Python spellbook. Tap Run again in a few seconds!";
+      pipMessage = t('pyRunner.pip.bootTimeout');
       break;
 
     default:
-      pipMessage = `Pip spotted a ${type}${linePart}: ${msg || 'Something unexpected happened. Try tweaking your spell!'}`;
+      pipMessage = t('pyRunner.pip.fallback', {
+        type,
+        linePart,
+        msg: msg || t('pyRunner.pip.fallbackMsg'),
+      });
       break;
   }
 
@@ -278,7 +288,7 @@ function sanitizeSandboxResult(mode, raw) {
           .slice(0, 12)
           .map((v, idx) => ({
             index: typeof v.index === 'number' ? Math.trunc(v.index) : idx,
-            label: typeof v.label === 'string' ? v.label.slice(0, 32) : `Test ${idx + 1}`,
+            label: typeof v.label === 'string' ? v.label.slice(0, 32) : t('pyRunner.testLabel', { num: idx + 1 }),
             passed: Boolean(v.passed),
           }))
       : [];
@@ -317,9 +327,9 @@ export class PyRunner {
   }
 
   getStatus() {
-    if (this.initError) return { state: 'error', label: 'Python: Offline' };
-    if (this.ready) return { state: 'ready', label: 'Python: Ready' };
-    return { state: 'loading', label: 'Python: Warming up...' };
+    if (this.initError) return { state: 'error', label: t('pyRunner.statusOffline') };
+    if (this.ready) return { state: 'ready', label: t('pyRunner.statusReady') };
+    return { state: 'loading', label: t('pyRunner.statusWarming') };
   }
 
   emitStatus() {
@@ -375,7 +385,7 @@ export class PyRunner {
 
   spawnSandbox() {
     this._teardownSandbox();
-    this._abortPending('SandboxResetError', 'Python sandbox was reset');
+    this._abortPending('SandboxResetError', t('pyRunner.sandboxReset'));
 
     this.ready = false;
     this.initError = null;
@@ -393,7 +403,7 @@ export class PyRunner {
     iframe.setAttribute('sandbox', 'allow-scripts');
     iframe.setAttribute('aria-hidden', 'true');
     iframe.setAttribute('tabindex', '-1');
-    iframe.title = 'Pyria Python Sandbox';
+    iframe.title = t('pyRunner.sandboxTitle');
     iframe.style.display = 'none';
     iframe.style.width = '0';
     iframe.style.height = '0';
@@ -408,7 +418,7 @@ export class PyRunner {
           // dedicated MessagePort so all subsequent messages travel on a private channel.
           iframe.contentWindow.postMessage({ type: 'pyria:init' }, '*', [channel.port2]);
         } catch (err) {
-          this.initError = (err && err.message) || 'Failed to initialize Python sandbox';
+          this.initError = (err && err.message) || t('pyRunner.sandboxInitFailed');
           this.emitStatus();
           this._abortPending('SandboxError', this.initError);
         }
@@ -418,7 +428,7 @@ export class PyRunner {
 
     iframe.addEventListener('error', () => {
       if (gen !== this.generation) return;
-      this.initError = 'Python sandbox failed to load';
+      this.initError = t('pyRunner.sandboxLoadFailed');
       this.emitStatus();
       this._abortPending('SandboxError', this.initError);
     });
@@ -456,7 +466,7 @@ export class PyRunner {
           stdout: req.partialStdout || '',
           stderr: '',
           errorType: 'TimeoutError',
-          errorMessage: 'Execution exceeded 3 seconds',
+          errorMessage: t('pyRunner.sandboxExecTimeout'),
           rawTraceback: null,
         })
       );
@@ -478,7 +488,7 @@ export class PyRunner {
           stdout: '',
           stderr: '',
           errorType: 'BootTimeoutError',
-          errorMessage: 'Python is still warming up. Please try again in a moment!',
+          errorMessage: t('pyRunner.sandboxBootTimeout'),
           rawTraceback: null,
         })
       );
@@ -511,7 +521,7 @@ export class PyRunner {
       return;
     }
     if (msg.type === 'init_error') {
-      this.initError = typeof msg.error === 'string' && msg.error ? msg.error : 'Could not load Pyodide';
+      this.initError = typeof msg.error === 'string' && msg.error ? msg.error : t('pyRunner.sandboxPyodideFailed');
       this.emitStatus();
       this._abortPending('SandboxError', this.initError);
       return;
@@ -535,16 +545,20 @@ export class PyRunner {
     if (!this.iframe || !this.port || this.initError) {
       this.spawnSandbox();
     }
+    const enrichedPayload = {
+      ...(payload && typeof payload === 'object' ? payload : {}),
+      localeMessages: getSandboxMessages(),
+    };
     return new Promise((resolve) => {
       const id = this.nextId++;
       if (this.ready) {
         const timer = this._scheduleExecutionTimeout(id);
         this.pending.set(id, { resolve, timer, mode, sent: true, partialStdout: '' });
-        this.port.postMessage({ type: 'run', id, mode, payload });
+        this.port.postMessage({ type: 'run', id, mode, payload: enrichedPayload });
       } else {
         const timer = this._scheduleBootTimeout(id);
         this.pending.set(id, { resolve, timer, mode, sent: false, partialStdout: '' });
-        this.bootQueue.push({ id, mode, payload });
+        this.bootQueue.push({ id, mode, payload: enrichedPayload });
       }
     });
   }

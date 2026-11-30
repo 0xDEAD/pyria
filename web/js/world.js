@@ -1,14 +1,15 @@
 // Crisp HTML5 Canvas Overworld Engine for Pyria (8-Bit, 16-Bit, 32-Bit Isometric 2.5D, 64-Bit N64 3D)
 
 import { audio } from './audio.js?v=20261127i';
+import { t } from './i18n.js?v=20261130a';
 import { pickN64Entity, renderN64WebGL } from './n64Renderer.js?v=20261127v';
 import {
   getTileElevation,
   renderIsometric32Bit,
   renderN643D,
   pickEntityAtScreenPoint,
-} from './renderer3d.js?v=20261128b';
-import { getSkillRuneStatus, isSkillRuneUnlocked } from './skillRunes.js?v=20261128a';
+} from './renderer3d.js?v=20261130a';
+import { getSkillRuneStatus, isSkillRuneUnlocked } from './skillRunes.js?v=20261130a';
 import {
   MINIMAP_HEADER_H_8BIT,
   draw8BitGroundTile,
@@ -20,7 +21,7 @@ import {
   draw8BitPortalGlow,
   render8BitWayfinder,
   render8BitMinimapFrame,
-} from './render8bit.js?v=20261129b';
+} from './render8bit.js?v=20261130a';
 
 const BASE_TILE_PX = 16;
 const RENDER_SCALE = 3; // 48x48 screen px per 16x16 map tile
@@ -1015,7 +1016,7 @@ export class WorldEngine {
       waypoints,
       index: 0,
       targetEntity,
-      label: targetEntity.label || 'Objective',
+      label: targetEntity.label || t('canvas.objectiveFallback'),
     };
     audio.playClick();
     if (this.callbacks.onAutoPathChange) {
@@ -2927,7 +2928,7 @@ export class WorldEngine {
     ctx.font = 'bold 8.5px monospace';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText('◆ 32-BIT ISO MAP', boxX + 9, boxY + 9);
+    ctx.fillText(t('canvas.map32bitIso'), boxX + 9, boxY + 9);
 
     // Compact Isometric North compass indicator (top-right of header: -Y points up-right)
     const compX = boxX + boxW - 18;
@@ -2941,7 +2942,7 @@ export class WorldEngine {
     ctx.fillStyle = '#38bdf8';
     ctx.font = 'bold 8px monospace';
     ctx.textAlign = 'left';
-    ctx.fillText('N', compX + 4, compY);
+    ctx.fillText(t('canvas.compassNorth'), compX + 4, compY);
 
     // 2. Cached 2x crisp Isometric 2.5D Terraced Terrain Diorama
     const terrain = this.ensureIso32MinimapCache(dynamicOverrides, completed, metrics);
@@ -3449,7 +3450,7 @@ export class WorldEngine {
       ctx.font = 'bold 8px sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText('N', ncx, ncy + 0.5);
+      ctx.fillText(t('canvas.compassNorth'), ncx, ncy + 0.5);
     } else if (isRich) {
       // Ornate 16-Bit SNES beveled gold-trimmed RPG map frame
       ctx.fillStyle = 'rgba(6, 10, 20, 0.48)';

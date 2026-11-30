@@ -3,12 +3,14 @@
 // for the Switch-era opening vista, then collapses the 3rd dimension and kicks Pyria
 // backward through every console era down to flat blocky 8-bit NES!
 
+import { t } from './i18n.js?v=20261130a';
+
 const ERA_SEQUENCE = [
   {
     key: 'switch3d',
     src: '/assets/cutscenes/eras/era-06-hd-era.jpg',
-    label: '⚠ GLITCH STORM!  SWITCH-ERA HD 3D',
-    shortLabel: 'SWITCH HD 3D',
+    get label() { return t('canvas.cutscene3d.switchHd'); },
+    get shortLabel() { return t('canvas.cutscene3d.switchHdShort'); },
     bits: 1.0,
     color: '#38bdf8',
     pixelated: false,
@@ -17,8 +19,8 @@ const ERA_SEQUENCE = [
   {
     key: '128bit',
     src: '/assets/cutscenes/eras/era-05-128bit-gamecube-ps2.jpg',
-    label: '▼ BIT-DRAIN!  KICKED BACK TO 128-BIT',
-    shortLabel: '128-BIT 3D',
+    get label() { return t('canvas.cutscene3d.drain128'); },
+    get shortLabel() { return t('canvas.cutscene3d.drain128Short'); },
     bits: 0.80,
     color: '#facc15',
     pixelated: false,
@@ -27,8 +29,8 @@ const ERA_SEQUENCE = [
   {
     key: '64bit',
     src: '/assets/cutscenes/eras/era-04-64bit-n64.jpg',
-    label: '▼ BIT-DRAIN!  KICKED BACK TO 64-BIT N64',
-    shortLabel: '64-BIT N64',
+    get label() { return t('canvas.cutscene3d.drain64'); },
+    get shortLabel() { return t('canvas.cutscene3d.drain64Short'); },
     bits: 0.60,
     color: '#fb923c',
     pixelated: false,
@@ -37,8 +39,8 @@ const ERA_SEQUENCE = [
   {
     key: '32bit',
     src: '/assets/cutscenes/eras/era-03-32bit-ps1-isometric.jpg',
-    label: '▼ BIT-DRAIN!  KICKED BACK TO 32-BIT ISO',
-    shortLabel: '32-BIT ISO',
+    get label() { return t('canvas.cutscene3d.drain32'); },
+    get shortLabel() { return t('canvas.cutscene3d.drain32Short'); },
     bits: 0.42,
     color: '#e879f9',
     pixelated: false,
@@ -47,8 +49,8 @@ const ERA_SEQUENCE = [
   {
     key: '16bit',
     src: '/assets/cutscenes/eras/era-02-16bit-snes.jpg',
-    label: '▼ CRITICAL!  FLATTENED TO 16-BIT SNES',
-    shortLabel: '16-BIT SNES',
+    get label() { return t('canvas.cutscene3d.drain16'); },
+    get shortLabel() { return t('canvas.cutscene3d.drain16Short'); },
     bits: 0.24,
     color: '#f472b6',
     pixelated: true,
@@ -57,8 +59,8 @@ const ERA_SEQUENCE = [
   {
     key: '8bit',
     src: '/assets/cutscenes/eras/era-01-8bit-nes.jpg',
-    label: '✖ TIME-KICKED TO 8-BIT NES  •  0/8 BITS',
-    shortLabel: '8-BIT NES',
+    get label() { return t('canvas.cutscene3d.kicked8'); },
+    get shortLabel() { return t('canvas.cutscene3d.kicked8Short'); },
     bits: 0.08,
     color: '#f43f5e',
     pixelated: true,
@@ -809,7 +811,7 @@ export class OpeningCutsceneRenderer {
       this.draw8BitSparkles(ctx, width, height, elapsedSec);
     }
 
-    this.draw8BitEraBadge(ctx, '8-BIT NES  •  0/8 BITS RESTORED', '#38bdf8');
+    this.draw8BitEraBadge(ctx, width, t('canvas.cutscene3d.badge8Restored'), '#38bdf8');
   }
 
   drawGlitchLightning(ctx, width, height, nowSec, stageIdx) {
@@ -870,12 +872,15 @@ export class OpeningCutsceneRenderer {
     ctx.restore();
   }
 
-  drawSwitchEraBadge(ctx, width, t) {
+  drawSwitchEraBadge(ctx, width, timeSec) {
     ctx.save();
     const padX = 24;
     const padY = 20;
-    const bw = 344;
     const bh = 42;
+    const badgeText = t('canvas.cutscene3d.badgeSwitchHd');
+    ctx.font = '800 16px system-ui, -apple-system, sans-serif';
+    const bw = Math.min(Math.round(width * 0.56), Math.max(300, Math.ceil(ctx.measureText(badgeText).width) + 58));
+
     ctx.fillStyle = 'rgba(10, 16, 34, 0.72)';
     ctx.beginPath();
     ctx.roundRect(padX, padY, bw, bh, 21);
@@ -884,21 +889,24 @@ export class OpeningCutsceneRenderer {
     ctx.lineWidth = 2;
     ctx.stroke();
 
-    const pulse = 0.65 + 0.35 * Math.sin(t * 4);
+    const pulse = 0.65 + 0.35 * Math.sin(timeSec * 4);
     ctx.fillStyle = `rgba(74, 222, 128, ${pulse.toFixed(2)})`;
     ctx.beginPath();
     ctx.arc(padX + 22, padY + bh / 2, 6, 0, Math.PI * 2);
     ctx.fill();
 
     ctx.fillStyle = '#fef9c3';
-    ctx.font = '800 16px system-ui, -apple-system, sans-serif';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText('PYRIA  •  SWITCH-ERA HD 3D', padX + 38, padY + bh / 2 + 1);
+    ctx.fillText(badgeText, padX + 38, padY + bh / 2 + 1);
 
     // Subtle top-right live 3D camera pill
     if (this.webgl3d.ready) {
-      const rw = 228;
+      const liveText = this.isCoarsePointer
+        ? t('canvas.cutscene3d.liveTouch')
+        : t('canvas.cutscene3d.liveMouse');
+      ctx.font = '700 13px system-ui, -apple-system, sans-serif';
+      const rw = Math.min(Math.round(width * 0.38), Math.max(210, Math.ceil(ctx.measureText(liveText).width) + 34));
       const rx = width - rw - 24;
       ctx.fillStyle = 'rgba(10, 16, 34, 0.62)';
       ctx.beginPath();
@@ -908,25 +916,21 @@ export class OpeningCutsceneRenderer {
       ctx.lineWidth = 1.5;
       ctx.stroke();
       ctx.fillStyle = '#bae6fd';
-      ctx.font = '700 13px system-ui, -apple-system, sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText(
-        this.isCoarsePointer ? 'LIVE 3D  •  TOUCH & DRAG' : 'LIVE 3D  •  MOVE MOUSE TO TILT',
-        rx + rw / 2,
-        padY + 19
-      );
+      ctx.fillText(liveText, rx + rw / 2, padY + 19);
     }
 
     ctx.restore();
   }
 
-  draw8BitEraBadge(ctx, text, accentColor = '#38bdf8') {
+  draw8BitEraBadge(ctx, width, text, accentColor = '#38bdf8') {
     ctx.save();
     ctx.imageSmoothingEnabled = false;
     const padX = 24;
     const padY = 20;
-    const bw = 356;
     const bh = 38;
+    ctx.font = 'bold 16px monospace';
+    const bw = Math.min(width - padX * 2, Math.max(320, Math.ceil(ctx.measureText(text).width) + 32));
     ctx.fillStyle = 'rgba(8, 12, 24, 0.9)';
     ctx.fillRect(padX, padY, bw, bh);
     ctx.strokeStyle = accentColor;
@@ -934,7 +938,6 @@ export class OpeningCutsceneRenderer {
     ctx.strokeRect(padX, padY, bw, bh);
 
     ctx.fillStyle = '#fef08a';
-    ctx.font = 'bold 16px monospace';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
     ctx.fillText(text, padX + 16, padY + bh / 2 + 1);
@@ -943,7 +946,9 @@ export class OpeningCutsceneRenderer {
 
   drawBitDrainBanner(ctx, width, height, stage, stageIdx, settledBottom, nowSec) {
     ctx.save();
-    const bw = 560;
+    const labelText = stage.label;
+    ctx.font = 'bold 17px monospace';
+    const bw = Math.min(width - 32, Math.max(560, Math.ceil(ctx.measureText(labelText).width) + 48));
     const bh = 56;
     const bx = Math.round((width - bw) / 2);
     const by = settledBottom ? height - bh - 16 : 18;
@@ -956,10 +961,9 @@ export class OpeningCutsceneRenderer {
 
     const blink = !settledBottom && Math.floor(nowSec * 14) % 2 === 0;
     ctx.fillStyle = blink ? '#ffffff' : stage.color;
-    ctx.font = 'bold 17px monospace';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    ctx.fillText(stage.label, width / 2, by + 22);
+    ctx.fillText(labelText, width / 2, by + 22);
 
     const barX = bx + 22;
     const barY = by + 38;

@@ -678,6 +678,16 @@ def validate_save_payload(
                             "maxPipHints must be an integer between 0 and 10"
                         )
                     cleaned_prefs["maxPipHints"] = max_hints
+                if "locale" in val and val["locale"] is not None:
+                    loc = val["locale"]
+                    if (
+                        not isinstance(loc, str)
+                        or not re.match(r"^[a-z]{2}(?:-[a-z0-9]{2,8})?$", loc.strip(), re.IGNORECASE)
+                    ):
+                        raise SaveValidationError(
+                            "locale must be a valid language tag (e.g. en, de, fr)"
+                        )
+                    cleaned_prefs["locale"] = loc.strip().lower()
                 sanitized[key] = cleaned_prefs
             else:
                 sanitized[key] = None

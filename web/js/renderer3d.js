@@ -1,5 +1,7 @@
 // Zero-dependency 32-Bit (PS1/GBA Isometric 2.5D) & 64-Bit (Nintendo 64 Canvas 2D Fallback) Renderers
 
+import { t } from './i18n.js?v=20261130a';
+
 const ISO_HW = 30;
 const ISO_HH = 15;
 const ISO_ELEV_PX = 16;
@@ -4126,12 +4128,15 @@ export function renderN643D(engine, ctx, dynamicOverrides, completed, openedChes
 
   // 64-Bit N64 Era HUD stamp
   ctx.save();
-  ctx.fillStyle = 'rgba(15, 23, 42, 0.74)';
-  ctx.fillRect(12, H - 34, 198, 22);
-  ctx.fillStyle = '#facc15';
+  const n64BadgeText = t('canvas.n64Badge');
   ctx.font = 'bold 11px monospace';
+  const measuredW = typeof ctx.measureText === 'function' ? ctx.measureText(n64BadgeText).width : n64BadgeText.length * 7;
+  const n64BadgeW = Math.max(150, Math.ceil(measuredW) + 16);
+  ctx.fillStyle = 'rgba(15, 23, 42, 0.74)';
+  ctx.fillRect(12, H - 34, n64BadgeW, 22);
+  ctx.fillStyle = '#facc15';
   ctx.textAlign = 'left';
-  ctx.fillText('64-BIT N64 GOURAUD 3D', 20, H - 19);
+  ctx.fillText(n64BadgeText, 20, H - 19);
   ctx.restore();
 }
 

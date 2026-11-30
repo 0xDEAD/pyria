@@ -18,7 +18,7 @@ import { promisify } from 'node:util';
 
 const execFileAsync = promisify(execFile);
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DIRS = ['web/js', 'scripts'];
+const DIRS = ['web/js', 'web/builder', 'site', 'scripts'];
 
 const files = [];
 for (const dir of DIRS) {

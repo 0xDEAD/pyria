@@ -1,57 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-i18n-doc-title="docTitle.builder">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pyria Parent &amp; Builder Console</title>
-  <link rel="stylesheet" href="/builder/builder.css?v=20261127n" />
+  <link rel="stylesheet" href="/builder/builder.css?v=20261130a" />
 </head>
 <body>
   <div id="builder-app">
     <!-- ==================== TOP HEADER ==================== -->
     <header class="topbar">
       <div class="topbar-left">
-        <span class="brand-badge">PYRIA</span>
+        <span class="brand-badge" data-i18n="topbar.brandBadge">PYRIA</span>
         <div>
-          <h1 id="topbar-title" class="topbar-title">Parent &amp; Builder Console</h1>
-          <div id="topbar-sub" class="topbar-sub">Real-time play monitor, difficulty tuning &amp; story editor</div>
+          <h1 id="topbar-title" class="topbar-title" data-i18n="topbar.titleBuilder">Parent &amp; Builder Console</h1>
+          <div id="topbar-sub" class="topbar-sub" data-i18n="topbar.subBuilder">Real-time play monitor, difficulty tuning &amp; story editor</div>
         </div>
       </div>
 
       <nav id="builder-tab-nav" class="tab-nav" role="tablist">
-        <button class="tab-btn active" data-tab="live" role="tab" aria-selected="true">📡 Live Progress</button>
-        <button id="tab-btn-calibration" class="tab-btn" data-tab="calibration" role="tab" aria-selected="false">📊 Trial Calibration</button>
-        <button class="tab-btn" data-tab="story" role="tab" aria-selected="false">📖 Story &amp; Trials</button>
-        <button class="tab-btn" data-tab="health" role="tab" aria-selected="false">🛡️ Concept Health</button>
-        <button class="tab-btn" data-tab="assets" role="tab" aria-selected="false">🎨 Sprites &amp; World</button>
+        <button class="tab-btn active" data-tab="live" role="tab" aria-selected="true" data-i18n="topbar.tabs.live">📡 Live Progress</button>
+        <button id="tab-btn-calibration" class="tab-btn" data-tab="calibration" role="tab" aria-selected="false" data-i18n="topbar.tabs.calibration">📊 Trial Calibration</button>
+        <button class="tab-btn" data-tab="story" role="tab" aria-selected="false" data-i18n="topbar.tabs.story">📖 Story &amp; Trials</button>
+        <button class="tab-btn" data-tab="health" role="tab" aria-selected="false" data-i18n="topbar.tabs.health">🛡️ Concept Health</button>
+        <button class="tab-btn" data-tab="assets" role="tab" aria-selected="false" data-i18n="topbar.tabs.assets">🎨 Sprites &amp; World</button>
       </nav>
 
       <div class="topbar-right">
-        <span id="builder-admin-pill" class="pill pill-gold hidden">🛡️ Admin</span>
-        <div id="live-indicator" class="live-pill active" title="Auto-polling every 2.5 seconds">
+        <span id="builder-admin-pill" class="pill pill-gold hidden" data-i18n="topbar.adminBadge">🛡️ Admin</span>
+        <div id="live-indicator" class="live-pill active" title="Auto-polling every 2.5 seconds" data-i18n-title="topbar.liveTooltip">
           <span class="live-dot"></span>
-          <span id="live-indicator-text">LIVE</span>
+          <span id="live-indicator-text" data-i18n="topbar.live">LIVE</span>
         </div>
-        <button id="btn-toggle-live" class="btn btn-sm btn-ghost">⏸ Pause</button>
-        <button id="btn-refresh-now" class="btn btn-sm btn-ghost" title="Refresh now">↻</button>
-        <button id="btn-console-signout" class="btn btn-sm btn-ghost hidden">Sign Out</button>
-        <a href="/" class="btn btn-sm btn-primary">🎮 Play Game</a>
+        <button id="btn-toggle-live" class="btn btn-sm btn-ghost" data-i18n="topbar.pause">⏸ Pause</button>
+        <button id="btn-refresh-now" class="btn btn-sm btn-ghost" title="Refresh now" data-i18n-title="topbar.refreshTitle">↻</button>
+        <select id="builder-lang-select" class="input input-sm builder-lang-select" aria-label="Language" data-i18n-aria-label="topbar.languageAria"></select>
+        <button id="btn-console-signout" class="btn btn-sm btn-ghost hidden" data-i18n="topbar.signOut">Sign Out</button>
+        <a href="/" class="btn btn-sm btn-primary" data-i18n="topbar.playGame">🎮 Play Game</a>
       </div>
     </header>
 
     <!-- Optional Passcode Bar (local mode only, shown if server returns 401/403) -->
     <div id="passcode-bar" class="passcode-bar hidden">
-      <span>🔒 Builder passcode required:</span>
-      <input id="passcode-input" type="password" class="input input-sm" placeholder="Enter passcode..." />
-      <button id="btn-passcode-submit" class="btn btn-sm btn-gold">Unlock</button>
+      <span data-i18n="passcode.prompt">🔒 Builder passcode required:</span>
+      <input id="passcode-input" type="password" class="input input-sm" placeholder="Enter passcode..." data-i18n-placeholder="passcode.placeholder" />
+      <button id="btn-passcode-submit" class="btn btn-sm btn-gold" data-i18n="passcode.unlock">Unlock</button>
     </div>
 
     <!-- Cloudflare Mode Parent Sign-In Screen (shown when unauthenticated in production) -->
     <main id="console-signin-panel" class="console-signin-panel hidden">
       <section class="card console-signin-card">
-        <span class="pill pill-gold">PYRIA CONSOLE</span>
-        <h2>Sign In to Pyria</h2>
-        <p class="muted-text">
+        <span class="pill pill-gold" data-i18n="signin.badge">PYRIA CONSOLE</span>
+        <h2 data-i18n="signin.heading">Sign In to Pyria</h2>
+        <p class="muted-text" data-i18n-html="signin.description">
           Sign in to sync heroes across devices, track live Python progress,
           manage <strong>Hero Codes</strong>, and tune difficulty &amp; Pip hints — for yourself or your family.
         </p>
@@ -59,11 +60,11 @@
         <p id="console-auth-error-msg" class="console-auth-status console-auth-error hidden" role="alert"></p>
         <p id="console-auth-success-msg" class="console-auth-status console-auth-success hidden" role="status"></p>
         <div id="console-signin-actions" class="console-signin-actions">
-          <a id="btn-google-signin" href="/api/auth/google/start?next=/console" class="btn btn-primary btn-lg">
+          <a id="btn-google-signin" href="/api/auth/google/start?next=/console" class="btn btn-primary btn-lg" data-i18n="signin.googleBtn">
             Sign in with Google
           </a>
           <div id="console-signin-divider" class="console-signin-divider hidden">
-            <span>or sign in with email</span>
+            <span data-i18n="signin.orEmail">or sign in with email</span>
           </div>
           <form id="magic-link-form" class="magic-link-form hidden" novalidate>
             <input
@@ -71,19 +72,20 @@
               type="email"
               class="input magic-link-input"
               placeholder="parent@example.com"
+              data-i18n-placeholder="signin.emailPlaceholder"
               autocomplete="email"
               required
             />
-            <button id="btn-magic-link-submit" type="submit" class="btn btn-gold btn-lg">
+            <button id="btn-magic-link-submit" type="submit" class="btn btn-gold btn-lg" data-i18n="signin.magicLinkBtn">
               ✉️ Email Me a Sign-In Link
             </button>
           </form>
-          <a href="/" class="btn btn-ghost">← Back to Game</a>
+          <a href="/" class="btn btn-ghost" data-i18n="signin.backToGame">← Back to Game</a>
         </div>
-        <p id="console-oauth-disabled-msg" class="muted-text hidden" style="color:var(--accent-rose);">
+        <p id="console-oauth-disabled-msg" class="muted-text hidden" style="color:var(--accent-rose);" data-i18n-html="signin.oauthDisabled">
           Parent Sign-In is not configured on this deployment yet. Configure Google OAuth or <code>RESEND_API_KEY</code> in Cloudflare Workers secrets.
         </p>
-        <p class="hint-sub" style="margin-top:6px;">
+        <p class="hint-sub" style="margin-top:6px;" data-i18n="signin.kidsNote">
           Kids never need an account — they play right away as guests or with a memorable Hero Code!
         </p>
       </section>
@@ -94,23 +96,23 @@
       <!-- KPI Summary Strip -->
       <section class="kpi-strip">
         <div class="kpi-card">
-          <span class="kpi-label">Saved Heroes</span>
+          <span class="kpi-label" data-i18n="kpi.savedHeroes">Saved Heroes</span>
           <strong id="kpi-saves" class="kpi-value">0</strong>
         </div>
         <div class="kpi-card">
-          <span class="kpi-label">Trial Attempts</span>
+          <span class="kpi-label" data-i18n="kpi.trialAttempts">Trial Attempts</span>
           <strong id="kpi-attempts" class="kpi-value">0</strong>
         </div>
         <div class="kpi-card">
-          <span class="kpi-label">Pass Rate</span>
+          <span class="kpi-label" data-i18n="kpi.passRate">Pass Rate</span>
           <strong id="kpi-passrate" class="kpi-value">—</strong>
         </div>
         <div class="kpi-card">
-          <span class="kpi-label">Pip Hints Used</span>
+          <span class="kpi-label" data-i18n="kpi.pipHintsUsed">Pip Hints Used</span>
           <strong id="kpi-hints" class="kpi-value">0</strong>
         </div>
         <div class="kpi-card">
-          <span class="kpi-label">Dragons Rescued</span>
+          <span class="kpi-label" data-i18n="kpi.dragonsRescued">Dragons Rescued</span>
           <strong id="kpi-dragons" class="kpi-value">0</strong>
         </div>
       </section>
@@ -118,44 +120,44 @@
       <!-- Quick Parent Controls -->
       <section class="card parent-controls-bar">
         <div id="account-filter-group" class="control-group">
-          <label for="account-filter-select" class="control-label">Account</label>
+          <label for="account-filter-select" class="control-label" data-i18n="controls.account">Account</label>
           <select id="account-filter-select" class="input input-sm">
-            <option value="all">All Accounts</option>
+            <option value="all" data-i18n="controls.allAccounts">All Accounts</option>
           </select>
         </div>
 
         <div id="console-hero-actions" class="control-group hidden">
-          <button id="btn-console-add-hero" type="button" class="btn btn-sm btn-primary">+ Add Hero</button>
-          <button id="btn-console-claim-hero" type="button" class="btn btn-sm btn-sky">🔗 Link Hero Code</button>
+          <button id="btn-console-add-hero" type="button" class="btn btn-sm btn-primary" data-i18n="controls.addHero">+ Add Hero</button>
+          <button id="btn-console-claim-hero" type="button" class="btn btn-sm btn-sky" data-i18n="controls.linkHeroCode">🔗 Link Hero Code</button>
         </div>
 
         <div id="local-global-diff-controls" class="local-global-diff-controls">
           <div class="control-group">
-            <span class="control-label">Global Difficulty</span>
+            <span class="control-label" data-i18n="controls.globalDifficulty">Global Difficulty</span>
             <div id="global-diff-segmented" class="segmented">
-              <button type="button" class="seg-btn" data-mode="explorer">Explorer</button>
-              <button type="button" class="seg-btn active" data-mode="standard">Standard</button>
-              <button type="button" class="seg-btn" data-mode="challenge">Challenge</button>
+              <button type="button" class="seg-btn" data-mode="explorer" data-i18n="common.difficulty.explorer">Explorer</button>
+              <button type="button" class="seg-btn active" data-mode="standard" data-i18n="common.difficulty.standard">Standard</button>
+              <button type="button" class="seg-btn" data-mode="challenge" data-i18n="common.difficulty.challenge">Challenge</button>
             </div>
           </div>
 
           <label class="control-group checkbox-control">
             <input id="global-raw-tracebacks" type="checkbox" />
-            <span>Show Raw Python Tracebacks</span>
+            <span data-i18n="controls.showRawTracebacks">Show Raw Python Tracebacks</span>
           </label>
 
           <div class="control-group">
-            <label for="global-max-hints" class="control-label">Max Pip Hints</label>
+            <label for="global-max-hints" class="control-label" data-i18n="controls.maxPipHints">Max Pip Hints</label>
             <select id="global-max-hints" class="input input-sm">
-              <option value="0">0 (No hints)</option>
-              <option value="1">1 (Nudge only)</option>
-              <option value="2">2 (Nudge + Pattern)</option>
-              <option value="3" selected>3 (Full 3-Tier)</option>
+              <option value="0" data-i18n="common.hints.none">0 (No hints)</option>
+              <option value="1" data-i18n="common.hints.nudgeOnly">1 (Nudge only)</option>
+              <option value="2" data-i18n="common.hints.nudgePattern">2 (Nudge + Pattern)</option>
+              <option value="3" selected data-i18n="common.hints.full3Tier">3 (Full 3-Tier)</option>
             </select>
           </div>
         </div>
 
-        <div id="parent-controls-status" class="muted-text" style="margin-left:auto; font-size:12.5px;">
+        <div id="parent-controls-status" class="muted-text" style="margin-left:auto; font-size:12.5px;" data-i18n="controls.applyLiveHint">
           Changes apply live on next Trial!
         </div>
       </section>
@@ -164,26 +166,26 @@
       <div class="live-grid">
         <section class="card panel-col">
           <div class="panel-header">
-            <h2>🧙 Hero Progress</h2>
-            <span class="hint-sub">Click a hero to filter feed</span>
+            <h2 data-i18n="live.heroProgressHeading">🧙 Hero Progress</h2>
+            <span class="hint-sub" data-i18n="live.clickHeroHint">Click a hero to filter feed</span>
           </div>
           <div id="hero-cards-list" class="hero-cards-list">
-            <div class="empty-state">Loading saved heroes...</div>
+            <div class="empty-state" data-i18n="live.loadingHeroes">Loading saved heroes...</div>
           </div>
         </section>
 
         <section class="card panel-col">
           <div class="panel-header">
             <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-              <h2>📡 Live Activity Stream</h2>
+              <h2 data-i18n="live.activityHeading">📡 Live Activity Stream</h2>
               <span id="filter-chip" class="pill pill-gold hidden" style="cursor:pointer;">
-                Filtering: <strong id="filter-chip-name"></strong> ✕
+                <span data-i18n="live.filteringPrefix">Filtering:</span> <strong id="filter-chip-name"></strong> ✕
               </span>
             </div>
-            <span id="event-count-pill" class="pill pill-muted">0 events</span>
+            <span id="event-count-pill" class="pill pill-muted" data-i18n="live.eventsZero">0 events</span>
           </div>
           <div id="activity-stream" class="activity-stream">
-            <div class="empty-state">Waiting for gameplay events... Play Pyria in another tab to watch live!</div>
+            <div class="empty-state" data-i18n="live.waitingEvents">Waiting for gameplay events... Play Pyria in another tab to watch live!</div>
           </div>
         </section>
       </div>
@@ -192,49 +194,49 @@
       <section class="card tracker-section">
         <div class="tracker-header">
           <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-            <h2 style="margin:0; font-size:17px;">🗺️ Realm Progress &amp; Live Map Tracker</h2>
-            <span id="tracker-hero-pill" class="pill pill-blue">Hero: —</span>
+            <h2 style="margin:0; font-size:17px;" data-i18n="tracker.heading">🗺️ Realm Progress &amp; Live Map Tracker</h2>
+            <span id="tracker-hero-pill" class="pill pill-blue" data-i18n="tracker.heroPlaceholder">Hero: —</span>
           </div>
           <div class="tracker-controls">
-            <select id="tracker-realm-select" class="input input-sm" aria-label="Select Realm">
+            <select id="tracker-realm-select" class="input input-sm" aria-label="Select Realm" data-i18n-aria-label="tracker.selectRealmAria">
               <option value="realm-01-meadow">1. Whispering Meadow</option>
               <option value="realm-02-ruins">2. Mossy Ruins</option>
             </select>
             <div id="tracker-filter-segmented" class="segmented">
-              <button type="button" class="seg-btn active" data-tracker-filter="remaining">Remaining Only</button>
-              <button type="button" class="seg-btn" data-tracker-filter="all">All Items</button>
+              <button type="button" class="seg-btn active" data-tracker-filter="remaining" data-i18n="tracker.filterRemaining">Remaining Only</button>
+              <button type="button" class="seg-btn" data-tracker-filter="all" data-i18n="tracker.filterAll">All Items</button>
             </div>
           </div>
         </div>
 
         <div id="tracker-summary-pills" class="tracker-summary-pills">
-          <span class="pill pill-muted">Loading Realm progress...</span>
+          <span class="pill pill-muted" data-i18n="tracker.loadingProgress">Loading Realm progress...</span>
         </div>
 
         <div class="tracker-grid">
           <!-- Left: What's Left Checklist -->
           <div id="tracker-checklist" class="tracker-checklist">
-            <div class="empty-state">Select a Hero to inspect remaining Trials, Chests, and Dragon Vault.</div>
+            <div class="empty-state" data-i18n="tracker.selectHeroPrompt">Select a Hero to inspect remaining Trials, Chests, and Dragon Vault.</div>
           </div>
 
           <!-- Right: Live 64x48 Interactive Realm Map -->
           <div class="tracker-map-col">
             <div class="tracker-map-wrap">
               <canvas id="tracker-map-canvas" width="512" height="384" class="tracker-map-canvas"></canvas>
-              <div id="tracker-map-empty" class="empty-state hidden" style="position:absolute; inset:16px; display:flex; align-items:center; justify-content:center;">
+              <div id="tracker-map-empty" class="empty-state hidden" style="position:absolute; inset:16px; display:flex; align-items:center; justify-content:center;" data-i18n="tracker.noMapFile">
                 No interactive map file available for this Realm yet.
               </div>
             </div>
-            <div id="tracker-callout" class="tracker-callout">
+            <div id="tracker-callout" class="tracker-callout" data-i18n="tracker.calloutDefault">
               Hover or click any checklist item or map pin to locate it!
             </div>
             <div class="tracker-legend">
-              <span><i class="leg-dot leg-hero"></i> Hero</span>
-              <span><i class="leg-dot leg-trial-open"></i> Unsolved Trial (!)</span>
-              <span><i class="leg-dot leg-trial-done"></i> Solved Trial (✓)</span>
-              <span><i class="leg-dot leg-chest"></i> Chest</span>
-              <span><i class="leg-dot leg-vault"></i> Dragon Vault</span>
-              <span><i class="leg-dot leg-npc"></i> NPC / Portal</span>
+              <span><i class="leg-dot leg-hero"></i> <span data-i18n="tracker.legend.hero">Hero</span></span>
+              <span><i class="leg-dot leg-trial-open"></i> <span data-i18n="tracker.legend.trialOpen">Unsolved Trial (!)</span></span>
+              <span><i class="leg-dot leg-trial-done"></i> <span data-i18n="tracker.legend.trialDone">Solved Trial (✓)</span></span>
+              <span><i class="leg-dot leg-chest"></i> <span data-i18n="tracker.legend.chest">Chest</span></span>
+              <span><i class="leg-dot leg-vault"></i> <span data-i18n="tracker.legend.vault">Dragon Vault</span></span>
+              <span><i class="leg-dot leg-npc"></i> <span data-i18n="tracker.legend.npc">NPC / Portal</span></span>
             </div>
           </div>
         </div>
@@ -246,27 +248,27 @@
       <!-- Calibration KPI Strip -->
       <section class="kpi-strip cal-kpi-strip">
         <div class="kpi-card">
-          <span class="kpi-label">Trials with Data</span>
+          <span class="kpi-label" data-i18n="calibration.kpi.trialsWithData">Trials with Data</span>
           <strong id="cal-kpi-with-data" class="kpi-value">0 / 0</strong>
         </div>
         <div class="kpi-card cal-kpi-hard">
-          <span class="kpi-label">🔴 Flagged Too Hard</span>
+          <span class="kpi-label" data-i18n="calibration.kpi.tooHard">🔴 Flagged Too Hard</span>
           <strong id="cal-kpi-too-hard" class="kpi-value">0</strong>
         </div>
         <div class="kpi-card cal-kpi-easy">
-          <span class="kpi-label">🟡 Flagged Too Easy</span>
+          <span class="kpi-label" data-i18n="calibration.kpi.tooEasy">🟡 Flagged Too Easy</span>
           <strong id="cal-kpi-too-easy" class="kpi-value">0</strong>
         </div>
         <div class="kpi-card cal-kpi-bug">
-          <span class="kpi-label">🟣 Possible Bug</span>
+          <span class="kpi-label" data-i18n="calibration.kpi.possibleBug">🟣 Possible Bug</span>
           <strong id="cal-kpi-possible-bug" class="kpi-value">0</strong>
         </div>
         <div class="kpi-card">
-          <span class="kpi-label">Overall Median Attempts</span>
+          <span class="kpi-label" data-i18n="calibration.kpi.medianAttempts">Overall Median Attempts</span>
           <strong id="cal-kpi-median" class="kpi-value">—</strong>
         </div>
         <div class="kpi-card">
-          <span class="kpi-label">Total Overrides</span>
+          <span class="kpi-label" data-i18n="calibration.kpi.totalOverrides">Total Overrides</span>
           <strong id="cal-kpi-overrides" class="kpi-value">0</strong>
         </div>
       </section>
@@ -275,58 +277,58 @@
       <section class="card cal-filters-bar">
         <div class="cal-filters-grid">
           <div class="cal-filter-field">
-            <label for="cal-filter-era" class="control-label">Era</label>
+            <label for="cal-filter-era" class="control-label" data-i18n="calibration.filters.era">Era</label>
             <select id="cal-filter-era" class="input input-sm">
-              <option value="">All Eras</option>
+              <option value="" data-i18n="calibration.filters.allEras">All Eras</option>
             </select>
           </div>
           <div class="cal-filter-field">
-            <label for="cal-filter-realm" class="control-label">Realm</label>
+            <label for="cal-filter-realm" class="control-label" data-i18n="calibration.filters.realm">Realm</label>
             <select id="cal-filter-realm" class="input input-sm">
-              <option value="">All Realms</option>
+              <option value="" data-i18n="calibration.filters.allRealms">All Realms</option>
             </select>
           </div>
           <div class="cal-filter-field">
-            <label for="cal-filter-type" class="control-label">Trial Type</label>
+            <label for="cal-filter-type" class="control-label" data-i18n="calibration.filters.trialType">Trial Type</label>
             <select id="cal-filter-type" class="input input-sm">
-              <option value="">All Types</option>
-              <option value="code">Coding</option>
-              <option value="fix_bug">Fix the Bug</option>
-              <option value="multiple_choice">Multiple Choice</option>
+              <option value="" data-i18n="calibration.filters.allTypes">All Types</option>
+              <option value="code" data-i18n="calibration.trialType.code">Coding</option>
+              <option value="fix_bug" data-i18n="calibration.trialType.fixBug">Fix the Bug</option>
+              <option value="multiple_choice" data-i18n="calibration.trialType.multipleChoice">Multiple Choice</option>
             </select>
           </div>
           <div class="cal-filter-field">
-            <label for="cal-filter-difficulty" class="control-label">Difficulty</label>
+            <label for="cal-filter-difficulty" class="control-label" data-i18n="calibration.filters.difficulty">Difficulty</label>
             <select id="cal-filter-difficulty" class="input input-sm">
-              <option value="all" selected>All Difficulties</option>
-              <option value="explorer">Explorer</option>
-              <option value="standard">Standard</option>
-              <option value="challenge">Challenge</option>
+              <option value="all" selected data-i18n="calibration.filters.allDifficulties">All Difficulties</option>
+              <option value="explorer" data-i18n="common.difficulty.explorer">Explorer</option>
+              <option value="standard" data-i18n="common.difficulty.standard">Standard</option>
+              <option value="challenge" data-i18n="common.difficulty.challenge">Challenge</option>
             </select>
           </div>
           <div class="cal-filter-field">
-            <label for="cal-filter-days" class="control-label">Time Window</label>
+            <label for="cal-filter-days" class="control-label" data-i18n="calibration.filters.timeWindow">Time Window</label>
             <select id="cal-filter-days" class="input input-sm">
-              <option value="7">Last 7 days</option>
-              <option value="30" selected>Last 30 days</option>
-              <option value="90">Last 90 days</option>
-              <option value="all">All time</option>
+              <option value="7" data-i18n="calibration.filters.last7Days">Last 7 days</option>
+              <option value="30" selected data-i18n="calibration.filters.last30Days">Last 30 days</option>
+              <option value="90" data-i18n="calibration.filters.last90Days">Last 90 days</option>
+              <option value="all" data-i18n="calibration.filters.allTime">All time</option>
             </select>
           </div>
           <div class="cal-filter-field">
-            <label for="cal-filter-since" class="control-label">Since (Optional)</label>
-            <input id="cal-filter-since" type="date" class="input input-sm" title="Filter attempts on or after YYYY-MM-DD" />
+            <label for="cal-filter-since" class="control-label" data-i18n="calibration.filters.since">Since (Optional)</label>
+            <input id="cal-filter-since" type="date" class="input input-sm" title="Filter attempts on or after YYYY-MM-DD" data-i18n-title="calibration.filters.sinceTitle" />
           </div>
           <div class="cal-filter-field">
-            <label for="cal-filter-flag" class="control-label">Flag Status</label>
+            <label for="cal-filter-flag" class="control-label" data-i18n="calibration.filters.flagStatus">Flag Status</label>
             <select id="cal-filter-flag" class="input input-sm">
-              <option value="all" selected>All Flags</option>
-              <option value="flagged">Any Flagged (🔴🟡🟣)</option>
-              <option value="too_hard">🔴 Too Hard</option>
-              <option value="too_easy">🟡 Too Easy</option>
-              <option value="possible_bug">🟣 Possible Bug</option>
-              <option value="low_data">⚪ Low Data</option>
-              <option value="ok">🟢 OK</option>
+              <option value="all" selected data-i18n="calibration.filters.allFlags">All Flags</option>
+              <option value="flagged" data-i18n="calibration.filters.anyFlagged">Any Flagged (🔴🟡🟣)</option>
+              <option value="too_hard" data-i18n="calibration.flag.tooHard">🔴 Too Hard</option>
+              <option value="too_easy" data-i18n="calibration.flag.tooEasy">🟡 Too Easy</option>
+              <option value="possible_bug" data-i18n="calibration.flag.possibleBug">🟣 Possible Bug</option>
+              <option value="low_data" data-i18n="calibration.flag.lowData">⚪ Low Data</option>
+              <option value="ok" data-i18n="calibration.flag.ok">🟢 OK</option>
             </select>
           </div>
         </div>
@@ -334,11 +336,11 @@
         <div class="cal-filters-actions">
           <label class="control-group checkbox-control">
             <input id="cal-filter-practice" type="checkbox" />
-            <span>Include Practice Replays</span>
+            <span data-i18n="calibration.filters.includePractice">Include Practice Replays</span>
           </label>
           <div style="display:flex; align-items:center; gap:8px; margin-left:auto; flex-wrap:wrap;">
-            <button id="btn-cal-refresh" type="button" class="btn btn-sm btn-ghost">↻ Refresh</button>
-            <button id="btn-cal-export-csv" type="button" class="btn btn-sm btn-gold" title="Exports all flag statuses matching the current Era, Realm, Type, Difficulty, and Time Window filters">⬇ Export CSV</button>
+            <button id="btn-cal-refresh" type="button" class="btn btn-sm btn-ghost" data-i18n="calibration.filters.refresh">↻ Refresh</button>
+            <button id="btn-cal-export-csv" type="button" class="btn btn-sm btn-gold" title="Exports all flag statuses matching the current Era, Realm, Type, Difficulty, and Time Window filters" data-i18n="calibration.filters.exportCsv" data-i18n-title="calibration.filters.exportCsvTitle">⬇ Export CSV</button>
           </div>
         </div>
       </section>
@@ -347,27 +349,27 @@
       <section class="card editor-section">
         <div class="panel-header">
           <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-            <h2>📊 Trial Calibration Overview</h2>
-            <span id="cal-table-count-pill" class="pill pill-muted">0 trials</span>
+            <h2 data-i18n="calibration.overviewHeading">📊 Trial Calibration Overview</h2>
+            <span id="cal-table-count-pill" class="pill pill-muted" data-i18n="calibration.trialsZero">0 trials</span>
           </div>
-          <span class="hint-sub">Click any row to inspect hint tiers, top errors, daily trend &amp; calibration tools</span>
+          <span class="hint-sub" data-i18n="calibration.rowHint">Click any row to inspect hint tiers, top errors, daily trend &amp; calibration tools</span>
         </div>
         <div class="table-wrap">
           <table id="cal-metrics-table" class="data-table cal-table">
             <thead>
               <tr>
-                <th><button type="button" class="cal-sort-btn" data-cal-sort="title">Trial <span class="cal-sort-arrow"></span></button></th>
-                <th><button type="button" class="cal-sort-btn" data-cal-sort="uniqueHeroes">Heroes <span class="cal-sort-arrow"></span></button></th>
-                <th><button type="button" class="cal-sort-btn" data-cal-sort="completionRate">Completion % <span class="cal-sort-arrow"></span></button></th>
-                <th><button type="button" class="cal-sort-btn" data-cal-sort="firstTryPassRate">First-Try % <span class="cal-sort-arrow"></span></button></th>
-                <th><button type="button" class="cal-sort-btn" data-cal-sort="medianAttemptsToSolve">Median Attempts <span class="cal-sort-arrow"></span></button></th>
-                <th><button type="button" class="cal-sort-btn" data-cal-sort="hintUsageRate">Hint % <span class="cal-sort-arrow"></span></button></th>
-                <th><button type="button" class="cal-sort-btn" data-cal-sort="parentOverrides">Overrides <span class="cal-sort-arrow"></span></button></th>
-                <th><button type="button" class="cal-sort-btn" data-cal-sort="flag">Flag <span class="cal-sort-arrow"></span></button></th>
+                <th><button type="button" class="cal-sort-btn" data-cal-sort="title"><span data-i18n="calibration.col.trial">Trial</span> <span class="cal-sort-arrow"></span></button></th>
+                <th><button type="button" class="cal-sort-btn" data-cal-sort="uniqueHeroes"><span data-i18n="calibration.col.heroes">Heroes</span> <span class="cal-sort-arrow"></span></button></th>
+                <th><button type="button" class="cal-sort-btn" data-cal-sort="completionRate"><span data-i18n="calibration.col.completion">Completion %</span> <span class="cal-sort-arrow"></span></button></th>
+                <th><button type="button" class="cal-sort-btn" data-cal-sort="firstTryPassRate"><span data-i18n="calibration.col.firstTry">First-Try %</span> <span class="cal-sort-arrow"></span></button></th>
+                <th><button type="button" class="cal-sort-btn" data-cal-sort="medianAttemptsToSolve"><span data-i18n="calibration.col.medianAttempts">Median Attempts</span> <span class="cal-sort-arrow"></span></button></th>
+                <th><button type="button" class="cal-sort-btn" data-cal-sort="hintUsageRate"><span data-i18n="calibration.col.hintPct">Hint %</span> <span class="cal-sort-arrow"></span></button></th>
+                <th><button type="button" class="cal-sort-btn" data-cal-sort="parentOverrides"><span data-i18n="calibration.col.overrides">Overrides</span> <span class="cal-sort-arrow"></span></button></th>
+                <th><button type="button" class="cal-sort-btn" data-cal-sort="flag"><span data-i18n="calibration.col.flag">Flag</span> <span class="cal-sort-arrow"></span></button></th>
               </tr>
             </thead>
             <tbody id="cal-metrics-tbody">
-              <tr><td colspan="8"><div class="empty-state">Open this tab to load Trial Calibration metrics...</div></td></tr>
+              <tr><td colspan="8"><div class="empty-state" data-i18n="calibration.openTabPrompt">Open this tab to load Trial Calibration metrics...</div></td></tr>
             </tbody>
           </table>
         </div>
@@ -380,10 +382,10 @@
         <!-- Left Sidebar: Era & Realm Picker -->
         <aside class="card story-sidebar">
           <div class="panel-header">
-            <h2>Eras &amp; Realms</h2>
+            <h2 data-i18n="story.erasRealmsHeading">Eras &amp; Realms</h2>
           </div>
           <div id="era-realm-tree" class="era-realm-tree">
-            <div class="empty-state">Loading content...</div>
+            <div class="empty-state" data-i18n="story.loadingContent">Loading content...</div>
           </div>
         </aside>
 
@@ -392,57 +394,57 @@
           <!-- Realm Editor -->
           <section class="card editor-section">
             <div class="panel-header">
-              <h2 id="realm-editor-heading">Select a Realm</h2>
-              <button id="btn-save-realm" class="btn btn-sm btn-primary">💾 Save Realm</button>
+              <h2 id="realm-editor-heading" data-i18n="story.selectRealm">Select a Realm</h2>
+              <button id="btn-save-realm" class="btn btn-sm btn-primary" data-i18n="story.saveRealmBtn">💾 Save Realm</button>
             </div>
             <div id="realm-editor-form" class="form-grid">
               <div class="field">
-                <label>Realm Name</label>
+                <label data-i18n="story.realm.name">Realm Name</label>
                 <input id="re-name" type="text" class="input" />
               </div>
               <div class="field">
-                <label>Primary Concepts (comma-separated)</label>
+                <label data-i18n="story.realm.primaryConcepts">Primary Concepts (comma-separated)</label>
                 <input id="re-concepts" type="text" class="input" />
               </div>
               <div class="field field-full">
-                <label>Story Intro</label>
+                <label data-i18n="story.realm.storyIntro">Story Intro</label>
                 <textarea id="re-story-intro" class="input textarea-sm"></textarea>
               </div>
               <div class="field field-full">
-                <label>Story Outro</label>
+                <label data-i18n="story.realm.storyOutro">Story Outro</label>
                 <textarea id="re-story-outro" class="input textarea-sm"></textarea>
               </div>
               <div class="field field-full">
-                <label>Mini Visual Upgrade</label>
+                <label data-i18n="story.realm.visualUpgrade">Mini Visual Upgrade</label>
                 <input id="re-visual-upgrade" type="text" class="input" />
               </div>
               <div class="field">
-                <label>Dragon Name</label>
+                <label data-i18n="story.realm.dragonName">Dragon Name</label>
                 <input id="re-dragon-name" type="text" class="input" />
               </div>
               <div class="field">
-                <label>Dragon Element</label>
+                <label data-i18n="story.realm.dragonElement">Dragon Element</label>
                 <input id="re-dragon-element" type="text" class="input" />
               </div>
               <div class="field field-full">
-                <label>Dragon Rescue Dialogue</label>
+                <label data-i18n="story.realm.dragonDialogue">Dragon Rescue Dialogue</label>
                 <textarea id="re-dragon-dialogue" class="input textarea-sm"></textarea>
               </div>
               <div class="field">
-                <label>Realm Difficulty Override</label>
+                <label data-i18n="story.realm.difficultyOverride">Realm Difficulty Override</label>
                 <select id="re-diff-mode" class="input">
-                  <option value="">Inherit Global</option>
-                  <option value="explorer">Explorer</option>
-                  <option value="standard">Standard</option>
-                  <option value="challenge">Challenge</option>
+                  <option value="" data-i18n="common.tracebacks.inheritGlobal">Inherit Global</option>
+                  <option value="explorer" data-i18n="common.difficulty.explorer">Explorer</option>
+                  <option value="standard" data-i18n="common.difficulty.standard">Standard</option>
+                  <option value="challenge" data-i18n="common.difficulty.challenge">Challenge</option>
                 </select>
               </div>
               <div class="field">
-                <label>Realm Raw Tracebacks</label>
+                <label data-i18n="story.realm.rawTracebacks">Realm Raw Tracebacks</label>
                 <select id="re-diff-tracebacks" class="input">
-                  <option value="">Inherit Global</option>
-                  <option value="true">Show Raw Tracebacks</option>
-                  <option value="false">Hide Raw Tracebacks</option>
+                  <option value="" data-i18n="common.tracebacks.inheritGlobal">Inherit Global</option>
+                  <option value="true" data-i18n="common.tracebacks.showRaw">Show Raw Tracebacks</option>
+                  <option value="false" data-i18n="common.tracebacks.hideRaw">Hide Raw Tracebacks</option>
                 </select>
               </div>
             </div>
@@ -451,75 +453,75 @@
           <!-- Trials List + Editor -->
           <section class="card editor-section">
             <div class="panel-header">
-              <h2>Python Trials</h2>
-              <button id="btn-add-trial" class="btn btn-sm btn-gold">+ Add New Trial</button>
+              <h2 data-i18n="story.trialsHeading">Python Trials</h2>
+              <button id="btn-add-trial" class="btn btn-sm btn-gold" data-i18n="story.addTrialBtn">+ Add New Trial</button>
             </div>
             <div id="trial-tabs" class="trial-tabs"></div>
 
             <div id="trial-editor-wrap" class="trial-editor-wrap">
               <div class="form-grid">
                 <div class="field">
-                  <label>Trial ID</label>
+                  <label data-i18n="story.trial.id">Trial ID</label>
                   <input id="te-id" type="text" class="input input-mono" />
                 </div>
                 <div class="field">
-                  <label>Title</label>
+                  <label data-i18n="story.trial.title">Title</label>
                   <input id="te-title" type="text" class="input" />
                 </div>
                 <div class="field">
-                  <label>Byte Shard Reward</label>
+                  <label data-i18n="story.trial.shardReward">Byte Shard Reward</label>
                   <input id="te-shards" type="number" min="0" class="input" />
                 </div>
                 <div class="field">
-                  <label>Concepts (comma-separated)</label>
+                  <label data-i18n="story.trial.concepts">Concepts (comma-separated)</label>
                   <input id="te-concepts" type="text" class="input" />
                 </div>
                 <div class="field field-full">
-                  <label>Story Prompt</label>
+                  <label data-i18n="story.trial.storyPrompt">Story Prompt</label>
                   <textarea id="te-story" class="input textarea-sm"></textarea>
                 </div>
                 <div class="field field-full">
-                  <label>Objective</label>
+                  <label data-i18n="story.trial.objective">Objective</label>
                   <textarea id="te-objective" class="input textarea-sm"></textarea>
                 </div>
                 <div class="field">
-                  <label>Starter Code (Explorer)</label>
+                  <label data-i18n="story.trial.starterExplorer">Starter Code (Explorer)</label>
                   <textarea id="te-starter-explorer" class="input code-area" spellcheck="false"></textarea>
                 </div>
                 <div class="field">
-                  <label>Starter Code (Standard)</label>
+                  <label data-i18n="story.trial.starterStandard">Starter Code (Standard)</label>
                   <textarea id="te-starter-standard" class="input code-area" spellcheck="false"></textarea>
                 </div>
                 <div class="field">
-                  <label>Starter Code (Challenge)</label>
+                  <label data-i18n="story.trial.starterChallenge">Starter Code (Challenge)</label>
                   <textarea id="te-starter-challenge" class="input code-area" spellcheck="false"></textarea>
                 </div>
                 <div class="field">
-                  <label>Reference Solution (Python)</label>
+                  <label data-i18n="story.trial.referenceSolution">Reference Solution (Python)</label>
                   <textarea id="te-reference" class="input code-area" spellcheck="false"></textarea>
                 </div>
                 <div class="field field-full">
-                  <label>Test Code (uses <code>OUTPUT</code> variable)</label>
+                  <label data-i18n-html="story.trial.testCode">Test Code (uses <code>OUTPUT</code> variable)</label>
                   <textarea id="te-test" class="input code-area" spellcheck="false"></textarea>
                 </div>
                 <div class="field">
-                  <label>Pip Hint — Tier 1 (Nudge)</label>
+                  <label data-i18n="story.trial.hint1">Pip Hint — Tier 1 (Nudge)</label>
                   <textarea id="te-hint-1" class="input textarea-sm"></textarea>
                 </div>
                 <div class="field">
-                  <label>Pip Hint — Tier 2 (Pattern)</label>
+                  <label data-i18n="story.trial.hint2">Pip Hint — Tier 2 (Pattern)</label>
                   <textarea id="te-hint-2" class="input textarea-sm"></textarea>
                 </div>
                 <div class="field field-full">
-                  <label>Pip Hint — Tier 3 (Walkthrough)</label>
+                  <label data-i18n="story.trial.hint3">Pip Hint — Tier 3 (Walkthrough)</label>
                   <textarea id="te-hint-3" class="input textarea-sm"></textarea>
                 </div>
               </div>
 
               <div class="trial-actions">
-                <button id="btn-test-solution" class="btn btn-sky">▶ Test Solution</button>
-                <button id="btn-save-trial" class="btn btn-primary">💾 Save Trial</button>
-                <button id="btn-delete-trial" class="btn btn-danger" style="margin-left:auto;">🗑️ Delete Trial</button>
+                <button id="btn-test-solution" class="btn btn-sky" data-i18n="story.testSolutionBtn">▶ Test Solution</button>
+                <button id="btn-save-trial" class="btn btn-primary" data-i18n="story.saveTrialBtn">💾 Save Trial</button>
+                <button id="btn-delete-trial" class="btn btn-danger" style="margin-left:auto;" data-i18n="story.deleteTrialBtn">🗑️ Delete Trial</button>
               </div>
 
               <div id="test-result-box" class="test-result-box hidden"></div>
@@ -534,26 +536,26 @@
       <div class="health-grid">
         <section class="card editor-section">
           <div class="panel-header">
-            <h2>🛡️ Concept Anti-Repetition Warnings</h2>
-            <span id="warnings-count-pill" class="pill pill-green">Checking...</span>
+            <h2 data-i18n="health.warningsHeading">🛡️ Concept Anti-Repetition Warnings</h2>
+            <span id="warnings-count-pill" class="pill pill-green" data-i18n="health.checking">Checking...</span>
           </div>
           <div id="concept-warnings-list" class="warnings-list"></div>
         </section>
 
         <section class="card editor-section">
           <div class="panel-header">
-            <h2>🎚️ Per-Realm Difficulty Overrides</h2>
-            <span class="hint-sub">Updates apply immediately via <code>PUT /api/builder/difficulty</code></span>
+            <h2 data-i18n="health.overridesHeading">🎚️ Per-Realm Difficulty Overrides</h2>
+            <span class="hint-sub" data-i18n-html="health.overridesHint">Updates apply immediately via <code>PUT /api/builder/difficulty</code></span>
           </div>
           <div class="table-wrap">
             <table class="data-table">
               <thead>
                 <tr>
-                  <th>Era</th>
-                  <th>Realm</th>
-                  <th>Trials</th>
-                  <th>Difficulty Mode</th>
-                  <th>Raw Tracebacks</th>
+                  <th data-i18n="health.col.era">Era</th>
+                  <th data-i18n="health.col.realm">Realm</th>
+                  <th data-i18n="health.col.trials">Trials</th>
+                  <th data-i18n="health.col.difficultyMode">Difficulty Mode</th>
+                  <th data-i18n="health.col.rawTracebacks">Raw Tracebacks</th>
                 </tr>
               </thead>
               <tbody id="realm-diff-tbody"></tbody>
@@ -568,14 +570,14 @@
       <section class="card assets-shell">
         <div class="assets-toolbar">
           <div class="segmented">
-            <button type="button" class="seg-btn active" data-preview="world">🗺️ World Map Preview</button>
-            <button type="button" class="seg-btn" data-preview="sprites">🧙 Hero &amp; Pip Sprites</button>
+            <button type="button" class="seg-btn active" data-preview="world" data-i18n="assets.worldMapPreview">🗺️ World Map Preview</button>
+            <button type="button" class="seg-btn" data-preview="sprites" data-i18n="assets.heroPipSprites">🧙 Hero &amp; Pip Sprites</button>
           </div>
-          <a id="btn-open-preview-tab" href="/assets/world/preview.html" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">
+          <a id="btn-open-preview-tab" href="/assets/world/preview.html" target="_blank" rel="noopener" class="btn btn-sm btn-ghost" data-i18n="assets.openNewTab">
             ↗ Open in New Tab
           </a>
         </div>
-        <iframe id="assets-iframe" class="assets-iframe" title="Pyria Asset Preview"></iframe>
+        <iframe id="assets-iframe" class="assets-iframe" title="Pyria Asset Preview" data-i18n-title="assets.iframeTitle"></iframe>
       </section>
     </main>
 
@@ -588,6 +590,6 @@
     <div id="toast-container" class="toast-container"></div>
   </div>
 
-  <script type="module" src="/builder/builder.js?v=20261127p"></script>
+  <script type="module" src="/builder/builder.js?v=20261130a"></script>
 </body>
 </html>

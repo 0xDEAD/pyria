@@ -596,6 +596,16 @@ export function validatePreferences(body: Record<string, unknown>): SavePreferen
     prefs.maxPipHints = body.maxPipHints;
   }
 
+  if ('locale' in body && body.locale !== null && body.locale !== undefined) {
+    if (
+      typeof body.locale !== 'string' ||
+      !/^[a-z]{2}(?:-[a-z0-9]{2,8})?$/i.test(body.locale.trim())
+    ) {
+      throw new ValidationError('locale must be a valid language tag (e.g. en, de, fr)');
+    }
+    prefs.locale = body.locale.trim().toLowerCase();
+  }
+
   return prefs;
 }
 

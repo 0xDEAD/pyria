@@ -2,6 +2,8 @@
 // Supports identifiers, dot-methods, string-argument completions, $0 caret placement,
 // desktop keyboard navigation, and iPadOS Safari touch selection without keyboard blur.
 
+import { t } from './i18n.js?v=20261130a';
+
 const MAX_ITEMS = 8;
 
 function escapeHtml(str) {
@@ -315,22 +317,22 @@ export function attachAutocomplete(textarea, getSuggestions) {
 export function buildCharCreateSuggestions(catalog) {
   const cc = catalog?.characterCreation;
   const list = [
-    { label: 'set_name("Rowan")', matchText: 'set_name', snippet: 'set_name("$0")', category: 'fn', description: "Set your hero's display name (2–16 chars)" },
-    { label: 'preview_skin("warm_tan")', matchText: 'preview_skin', snippet: 'preview_skin("$0")', category: 'fn', description: 'Change hero skin tone' },
-    { label: 'preview_hair("spiky")', matchText: 'preview_hair', snippet: 'preview_hair("$0")', category: 'fn', description: 'Change hero hairstyle' },
-    { label: 'preview_tunic("emerald")', matchText: 'preview_tunic', snippet: 'preview_tunic("$0")', category: 'fn', description: 'Change starter tunic color' },
-    { label: 'confirm_hero()', matchText: 'confirm_hero', snippet: 'confirm_hero()', category: 'fn', description: 'Lock in your hero & start the adventure!' },
+    { label: 'set_name("Rowan")', matchText: 'set_name', snippet: 'set_name("$0")', category: 'fn', description: t('autocomplete.ccSetName') },
+    { label: 'preview_skin("warm_tan")', matchText: 'preview_skin', snippet: 'preview_skin("$0")', category: 'fn', description: t('autocomplete.ccPreviewSkin') },
+    { label: 'preview_hair("spiky")', matchText: 'preview_hair', snippet: 'preview_hair("$0")', category: 'fn', description: t('autocomplete.ccPreviewHair') },
+    { label: 'preview_tunic("emerald")', matchText: 'preview_tunic', snippet: 'preview_tunic("$0")', category: 'fn', description: t('autocomplete.ccPreviewTunic') },
+    { label: 'confirm_hero()', matchText: 'confirm_hero', snippet: 'confirm_hero()', category: 'fn', description: t('autocomplete.ccConfirmHero') },
   ];
 
   const allowed = cc?.allowedValues || {};
   for (const tone of allowed.skin || []) {
-    list.push({ label: `"${tone}"`, matchText: tone, snippet: tone, category: 'arg', fnName: 'preview_skin', description: 'Skin tone option' });
+    list.push({ label: `"${tone}"`, matchText: tone, snippet: tone, category: 'arg', fnName: 'preview_skin', description: t('autocomplete.ccSkinOpt') });
   }
   for (const style of allowed.hair || []) {
-    list.push({ label: `"${style}"`, matchText: style, snippet: style, category: 'arg', fnName: 'preview_hair', description: 'Hairstyle option' });
+    list.push({ label: `"${style}"`, matchText: style, snippet: style, category: 'arg', fnName: 'preview_hair', description: t('autocomplete.ccHairOpt') });
   }
   for (const color of allowed.tunic || []) {
-    list.push({ label: `"${color}"`, matchText: color, snippet: color, category: 'arg', fnName: 'preview_tunic', description: 'Tunic color option' });
+    list.push({ label: `"${color}"`, matchText: color, snippet: color, category: 'arg', fnName: 'preview_tunic', description: t('autocomplete.ccTunicOpt') });
   }
   return list;
 }
@@ -346,63 +348,63 @@ export function buildTrialSuggestions({ realm, era, trial }) {
   const list = usesTrainingSpells
     ? [
         // 8-bit era: Pyria training spells only
-        { label: 'say("...")', matchText: 'say', snippet: 'say("$0")', category: 'fn', description: 'Speak a message or value (Pyria training spell for print)' },
-        { label: 'shout("...")', matchText: 'shout', snippet: 'shout("$0")', category: 'fn', description: 'Shout a password or command (Pyria training spell for print)' },
+        { label: 'say("...")', matchText: 'say', snippet: 'say("$0")', category: 'fn', description: t('autocomplete.say') },
+        { label: 'shout("...")', matchText: 'shout', snippet: 'shout("$0")', category: 'fn', description: t('autocomplete.shout') },
       ]
     : [
         // 16-bit era and later: real print() right at the top!
-        { label: 'print("...")', matchText: 'print', snippet: 'print("$0")', category: 'fn', description: 'Display text or numbers in the output' },
+        { label: 'print("...")', matchText: 'print', snippet: 'print("$0")', category: 'fn', description: t('autocomplete.print') },
       ];
 
   if (effectiveRealm >= 2) {
     list.push(
-      { label: 'abs(num)', matchText: 'abs', snippet: 'abs($0)', category: 'fn', description: 'Make a negative number positive' },
-      { label: 'min(a, b)', matchText: 'min', snippet: 'min($0)', category: 'fn', description: 'Find the smallest number' },
-      { label: 'max(a, b)', matchText: 'max', snippet: 'max($0)', category: 'fn', description: 'Find the biggest number' },
-      { label: 'round(num)', matchText: 'round', snippet: 'round($0)', category: 'fn', description: 'Round a decimal to the nearest whole number' }
+      { label: 'abs(num)', matchText: 'abs', snippet: 'abs($0)', category: 'fn', description: t('autocomplete.abs') },
+      { label: 'min(a, b)', matchText: 'min', snippet: 'min($0)', category: 'fn', description: t('autocomplete.min') },
+      { label: 'max(a, b)', matchText: 'max', snippet: 'max($0)', category: 'fn', description: t('autocomplete.max') },
+      { label: 'round(num)', matchText: 'round', snippet: 'round($0)', category: 'fn', description: t('autocomplete.round') }
     );
   }
 
   if (effectiveRealm >= 3) {
     list.push(
-      { label: 'if condition:', matchText: 'if', snippet: 'if $0:', category: 'keyword', description: 'Run indented code when a check is True' },
-      { label: 'elif condition:', matchText: 'elif', snippet: 'elif $0:', category: 'keyword', description: 'Otherwise check another condition' },
-      { label: 'else:', matchText: 'else', snippet: 'else:\n    $0', category: 'keyword', description: 'Run if earlier checks were False' },
-      { label: 'True', matchText: 'True', snippet: 'True', category: 'keyword', description: 'Boolean yes / on value' },
-      { label: 'False', matchText: 'False', snippet: 'False', category: 'keyword', description: 'Boolean no / off value' }
+      { label: 'if condition:', matchText: 'if', snippet: 'if $0:', category: 'keyword', description: t('autocomplete.if') },
+      { label: 'elif condition:', matchText: 'elif', snippet: 'elif $0:', category: 'keyword', description: t('autocomplete.elif') },
+      { label: 'else:', matchText: 'else', snippet: 'else:\n    $0', category: 'keyword', description: t('autocomplete.else') },
+      { label: 'True', matchText: 'True', snippet: 'True', category: 'keyword', description: t('autocomplete.trueVal') },
+      { label: 'False', matchText: 'False', snippet: 'False', category: 'keyword', description: t('autocomplete.falseVal') }
     );
   }
 
   if (effectiveRealm >= 5) {
     list.push(
-      { label: 'and', matchText: 'and', snippet: 'and ', category: 'keyword', description: 'True only if BOTH sides are True' },
-      { label: 'or', matchText: 'or', snippet: 'or ', category: 'keyword', description: 'True if EITHER side is True' },
-      { label: 'not', matchText: 'not', snippet: 'not ', category: 'keyword', description: 'Flips True to False and False to True' }
+      { label: 'and', matchText: 'and', snippet: 'and ', category: 'keyword', description: t('autocomplete.and') },
+      { label: 'or', matchText: 'or', snippet: 'or ', category: 'keyword', description: t('autocomplete.or') },
+      { label: 'not', matchText: 'not', snippet: 'not ', category: 'keyword', description: t('autocomplete.not') }
     );
   }
 
   if (effectiveRealm >= 7 && !isLaterEra) {
     // 8-bit loops walk through the letters of a word; range() arrives in the 16-bit era.
     list.push(
-      { label: 'for letter in word:', matchText: 'for', snippet: 'for letter in $0:\n    ', category: 'keyword', description: 'Repeat indented code once for every letter' }
+      { label: 'for letter in word:', matchText: 'for', snippet: 'for letter in $0:\n    ', category: 'keyword', description: t('autocomplete.forLetter') }
     );
   }
 
   if (isLaterEra) {
     list.push(
-      { label: 'len(items)', matchText: 'len', snippet: 'len($0)', category: 'fn', description: 'Count how many letters or items are inside' },
-      { label: 'str(value)', matchText: 'str', snippet: 'str($0)', category: 'fn', description: 'Turn a number into text' },
-      { label: 'int(value)', matchText: 'int', snippet: 'int($0)', category: 'fn', description: 'Turn text into a whole number' },
-      { label: 'for i in range(n):', matchText: 'for', snippet: 'for i in range($0):\n    ', category: 'keyword', description: 'Repeat indented code a set number of times' },
-      { label: 'range(stop)', matchText: 'range', snippet: 'range($0)', category: 'fn', description: 'Count from 0 up to just before stop' },
-      { label: '.upper()', matchText: '.upper', snippet: '.upper()', category: 'method', description: 'Turn text into ALL CAPS' },
-      { label: '.lower()', matchText: '.lower', snippet: '.lower()', category: 'method', description: 'Turn text into lowercase letters' },
-      { label: '.strip()', matchText: '.strip', snippet: '.strip()', category: 'method', description: 'Trim extra spaces from both ends' },
-      { label: '.replace(old, new)', matchText: '.replace', snippet: '.replace("$0", "")', category: 'method', description: 'Swap part of a string for new text' },
-      { label: 'def name():', matchText: 'def', snippet: 'def $0():\n    ', category: 'keyword', description: 'Define a reusable Python function' },
-      { label: 'return value', matchText: 'return', snippet: 'return $0', category: 'keyword', description: 'Send a result back from a function' },
-      { label: 'while condition:', matchText: 'while', snippet: 'while $0:\n    ', category: 'keyword', description: 'Repeat while a condition stays True' },
-      { label: '.append(item)', matchText: '.append', snippet: '.append($0)', category: 'method', description: 'Add an item to the end of a list' }
+      { label: 'len(items)', matchText: 'len', snippet: 'len($0)', category: 'fn', description: t('autocomplete.len') },
+      { label: 'str(value)', matchText: 'str', snippet: 'str($0)', category: 'fn', description: t('autocomplete.str') },
+      { label: 'int(value)', matchText: 'int', snippet: 'int($0)', category: 'fn', description: t('autocomplete.int') },
+      { label: 'for i in range(n):', matchText: 'for', snippet: 'for i in range($0):\n    ', category: 'keyword', description: t('autocomplete.forRange') },
+      { label: 'range(stop)', matchText: 'range', snippet: 'range($0)', category: 'fn', description: t('autocomplete.range') },
+      { label: '.upper()', matchText: '.upper', snippet: '.upper()', category: 'method', description: t('autocomplete.upper') },
+      { label: '.lower()', matchText: '.lower', snippet: '.lower()', category: 'method', description: t('autocomplete.lower') },
+      { label: '.strip()', matchText: '.strip', snippet: '.strip()', category: 'method', description: t('autocomplete.strip') },
+      { label: '.replace(old, new)', matchText: '.replace', snippet: '.replace("$0", "")', category: 'method', description: t('autocomplete.replace') },
+      { label: 'def name():', matchText: 'def', snippet: 'def $0():\n    ', category: 'keyword', description: t('autocomplete.def') },
+      { label: 'return value', matchText: 'return', snippet: 'return $0', category: 'keyword', description: t('autocomplete.return') },
+      { label: 'while condition:', matchText: 'while', snippet: 'while $0:\n    ', category: 'keyword', description: t('autocomplete.while') },
+      { label: '.append(item)', matchText: '.append', snippet: '.append($0)', category: 'method', description: t('autocomplete.append') }
     );
   }
 
@@ -426,7 +428,7 @@ export function buildTrialSuggestions({ realm, era, trial }) {
       matchText: name,
       snippet: name,
       category: 'keyword',
-      description: 'Variable in this Trial',
+      description: t('autocomplete.trialVar'),
     });
   }
 
@@ -447,7 +449,7 @@ export function buildTrialSuggestions({ realm, era, trial }) {
       matchText: name,
       snippet: `${name}($0)`,
       category: 'fn',
-      description: 'Function mentioned in this Trial',
+      description: t('autocomplete.trialFn'),
     });
   }
 
@@ -460,7 +462,7 @@ export function buildWorkshopSuggestions(catalog, save) {
 
   for (const item of catalog?.unlockables || []) {
     const isOwned = owned.has(item.id);
-    const costLabel = isOwned ? '✓ Owned (free to equip)' : `✦ ${item.shardCost} Shards`;
+    const costLabel = isOwned ? t('autocomplete.wsOwned') : t('autocomplete.wsCost', { cost: item.shardCost });
     const call = item.functionCall || '';
     const fnMatch = call.match(/^([a-zA-Z_]\w*)\((.*)\)$/);
     const fnName = fnMatch ? fnMatch[1] : call;
@@ -498,7 +500,7 @@ export function buildWorkshopSuggestions(catalog, save) {
       snippet: c,
       category: 'arg',
       fnName: 'set_tunic_color',
-      description: 'Starter tunic color (free)',
+      description: t('autocomplete.wsStarterTunic'),
     });
   }
 
@@ -512,7 +514,7 @@ export function buildWorkshopSuggestions(catalog, save) {
       matchText: baseName,
       snippet: callText,
       category: 'workshop',
-      description: 'Secret Dragon Spell (free)',
+      description: t('autocomplete.wsSecretSpell'),
     });
   }
 

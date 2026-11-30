@@ -3,7 +3,7 @@
 // and 64-Bit Nintendo 64 Textured 3D) with real-time era-evolution laser wipes.
 
 import { audio } from './audio.js?v=20261127zb';
-import { OpeningCutsceneRenderer } from './cutscene3d.js?v=20261127zb';
+import { OpeningCutsceneRenderer } from './cutscene3d.js?v=20261130a';
 import {
   ATLAS_GRID,
   CELL_CORE,
@@ -13,7 +13,8 @@ import {
   getN64TextureAtlas,
 } from './n64Textures.js?v=20261127u';
 import { resolveTiledBiome, resolveN64Biome } from './cutsceneBiomes.js?v=20261130a';
-import { drawCutscene3DStage } from './renderer3d.js?v=20261128b';
+import { drawCutscene3DStage } from './renderer3d.js?v=20261130a';
+import { t, tObj } from './i18n.js?v=20261130a';
 
 function escapeHtml(str) {
   return String(str ?? '')
@@ -356,275 +357,99 @@ function drawEraStage(ctx, targetEra, realmId, sprites, now) {
   }
 }
 
+function makeLocalizedStoryCutscene({ id, eraKey, realmId, beatMeta }) {
+  return {
+    id,
+    eraKey,
+    realmId,
+    get label() { return t(`cutscenes.${id}.label`); },
+    get title() { return t(`cutscenes.${id}.title`); },
+    get subtitle() { return t(`cutscenes.${id}.subtitle`); },
+    get finalButtonLabel() { return t(`cutscenes.${id}.finalButtonLabel`); },
+    get beats() {
+      const localizedBeats = tObj(`cutscenes.${id}.beats`);
+      return beatMeta.map((meta, idx) => {
+        const loc = Array.isArray(localizedBeats) ? localizedBeats[idx] : null;
+        const beat = {
+          ...meta,
+          speaker: loc?.speaker || meta.speaker || 'Pip',
+          text: loc?.text || '',
+        };
+        if (meta.eraTransition) {
+          beat.eraTransition = {
+            ...meta.eraTransition,
+            fromLabel: t(`cutscenes.${id}.fromLabel`),
+            toLabel: t(`cutscenes.${id}.toLabel`),
+          };
+        }
+        return beat;
+      });
+    },
+  };
+}
+
 export const STORY_CUTSCENES = {
-  opening: {
+  opening: makeLocalizedStoryCutscene({
     id: 'opening',
-    label: '📖 Opening Story: The Shattering of Pyria',
-    title: '✨ PROLOGUE: THE SHATTERING OF PYRIA',
-    subtitle: 'How Pyria Was Kicked Back in Time, and How Python Brings the Bits Back',
     eraKey: '8bit',
     realmId: 'realm-01-meadow',
-    finalButtonLabel: 'Begin Adventure! ▸',
-    beats: [
-      {
-        speaker: 'Elder Ada',
-        spriteKey: 'elder_ada',
-        side: 'right',
-        vfx: 'none',
-        sceneMode: 'switch3d',
-        sfx: 'switch_chime',
-        text: 'Long ago, the kingdom of Pyria shone in breathtaking modern 3D! Great Dragons soared above sunlit sky-islands and crystal waterfalls, powered by ancient Python spells.',
-      },
-      {
-        speaker: 'Lord Null',
-        spriteKey: 'lord_null',
-        side: 'right',
-        vfx: 'glitch',
-        sceneMode: 'downgrade',
-        sfx: 'glitch_downgrade',
-        text: 'Mwahahaha! Far too many polygons! With my Glitch Storm, I am kicking Pyria all the way back in time to flat, blocky 8-bit pixels, and locking every Dragon in a Logic Vault! Soon all of Pyria will return None!',
-      },
-      {
-        speaker: 'Elder Ada',
-        spriteKey: 'elder_ada',
-        side: 'right',
-        vfx: 'none',
-        sceneMode: 'meadow8bit',
-        text: 'Our only hope is a brave young Code-Tamer with a Python Spellbook: you, {heroName}! Every Dragon you rescue restores more Bits of reality and levels up our world, era by era!',
-      },
-      {
-        speaker: 'Bram the Tinkerer',
-        spriteKey: 'bram',
-        side: 'right',
-        vfx: 'none',
-        sceneMode: 'meadow8bit',
-        text: "Earn Byte Shards from Trials and hidden chests, kid! Bring 'em to my Workshop and write real Python calls to forge hats, armor, boots, and power-ups!",
-      },
-      {
-        speaker: 'Pip',
-        spriteKey: 'pip',
-        side: 'left',
-        vfx: 'celebrate',
-        sceneMode: 'meadow8bit',
-        text: "Chirp! I'm Pip, your dragon sidekick! We got knocked all the way back to 8-bit, {heroName}, so let's rescue Spark in Whispering Meadow and start the Return of the Bits!",
-      },
+    beatMeta: [
+      { spriteKey: 'elder_ada', side: 'right', vfx: 'none', sceneMode: 'switch3d', sfx: 'switch_chime' },
+      { spriteKey: 'lord_null', side: 'right', vfx: 'glitch', sceneMode: 'downgrade', sfx: 'glitch_downgrade' },
+      { spriteKey: 'elder_ada', side: 'right', vfx: 'none', sceneMode: 'meadow8bit' },
+      { spriteKey: 'bram', side: 'right', vfx: 'none', sceneMode: 'meadow8bit' },
+      { spriteKey: 'pip', side: 'left', vfx: 'celebrate', sceneMode: 'meadow8bit' },
     ],
-  },
+  }),
 
-  'era-transition-16bit': {
+  'era-transition-16bit': makeLocalizedStoryCutscene({
     id: 'era-transition-16bit',
-    label: '🌅 Era Upgrade: 8-Bit NES → 16-Bit SNES',
-    title: '✨ ERA EVOLUTION: 8-BIT ➔ 16-BIT SNES!',
-    subtitle: 'All 8 Bits Restored: The Sunken Isles Awaken!',
     eraKey: '16bit',
     realmId: 'realm-16-01-shallows',
-    finalButtonLabel: 'Sail into 16-Bit! ▸',
-    beats: [
-      {
-        speaker: 'Nova',
-        spriteKey: 'emberwing',
-        side: 'right',
-        vfx: 'bit_restore',
-        stageEra: '8bit',
-        stageRealm: 'realm-01-meadow',
-        text: 'ALL EIGHT BITS ARE WHOLE, {heroName}! Feel the starlight surge across the flatlands as our 8 dragons unite their power!',
-      },
-      {
-        speaker: 'Pyria World Engine',
-        spriteKey: 'elder_ada',
-        side: 'right',
-        vfx: 'bit_restore',
-        eraTransition: {
-          fromEra: '8bit',
-          toEra: '16bit',
-          fromLabel: '8-BIT NES',
-          toLabel: '16-BIT SNES',
-        },
-        text: 'The flat 8-bit pixels burst into bright 16-Bit SNES color, layered sprites, and big synth music!',
-      },
-      {
-        speaker: 'Lord Null',
-        spriteKey: 'lord_null',
-        side: 'right',
-        vfx: 'glitch',
-        stageEra: '16bit',
-        stageRealm: 'realm-16-01-shallows',
-        text: "Too many colors! My eyes! Run to the Sunken Isles. Let's see you get through 16 Realms of Lists, Functions, and Dictionaries, {heroName}!",
-      },
-      {
-        speaker: 'Pip',
-        spriteKey: 'pip',
-        side: 'left',
-        vfx: 'celebrate',
-        stageEra: '16bit',
-        stageRealm: 'realm-16-01-shallows',
-        text: 'Look at those glowing 16-bit waves, {heroName}! Next stop: Coral Shallows in the Tideglass Archipelago!',
-      },
+    beatMeta: [
+      { spriteKey: 'emberwing', side: 'right', vfx: 'bit_restore', stageEra: '8bit', stageRealm: 'realm-01-meadow' },
+      { spriteKey: 'elder_ada', side: 'right', vfx: 'bit_restore', eraTransition: { fromEra: '8bit', toEra: '16bit' } },
+      { spriteKey: 'lord_null', side: 'right', vfx: 'glitch', stageEra: '16bit', stageRealm: 'realm-16-01-shallows' },
+      { spriteKey: 'pip', side: 'left', vfx: 'celebrate', stageEra: '16bit', stageRealm: 'realm-16-01-shallows' },
     ],
-  },
+  }),
 
-  'era-transition-32bit': {
+  'era-transition-32bit': makeLocalizedStoryCutscene({
     id: 'era-transition-32bit',
-    label: '🧊 Era Upgrade: 16-Bit SNES → 32-Bit Isometric 2.5D',
-    title: '✨ ERA EVOLUTION: 16-BIT ➔ 32-BIT ISOMETRIC!',
-    subtitle: 'All 16 Bits Restored: The World Rises into 2.5D!',
     eraKey: '32bit',
     realmId: 'realm-32-01-highlands',
-    finalButtonLabel: 'Climb into 32-Bit! ▸',
-    beats: [
-      {
-        speaker: 'Zenith',
-        spriteKey: 'emberwing',
-        side: 'right',
-        vfx: 'bit_restore',
-        stageEra: '16bit',
-        stageRealm: 'realm-16-16-throne',
-        text: 'Incredible, {heroName}! You conquered all four Acts of the 16-Bit Era and shattered Lord Null’s Throne! Watch the horizon tilt upward!',
-      },
-      {
-        speaker: 'Pyria World Engine',
-        spriteKey: 'elder_ada',
-        side: 'right',
-        vfx: 'bit_restore',
-        eraTransition: {
-          fromEra: '16bit',
-          toEra: '32bit',
-          fromLabel: '16-BIT SNES',
-          toLabel: '32-BIT ISOMETRIC 2.5D',
-        },
-        text: 'Flat 2D tiles push upward into tall 32-Bit cliffs, waterfalls, and high (x, y, z) highlands!',
-      },
-      {
-        speaker: 'Lord Null',
-        spriteKey: 'lord_null',
-        side: 'right',
-        vfx: 'glitch',
-        stageEra: '32bit',
-        stageRealm: 'realm-32-04-citadel',
-        text: 'A third dimension? No way! Wait until you try finding your way through 3D Tuples, Sets, and Error Traps inside my Polygon Citadel!',
-      },
-      {
-        speaker: 'Pip',
-        spriteKey: 'pip',
-        side: 'left',
-        vfx: 'celebrate',
-        stageEra: '32bit',
-        stageRealm: 'realm-32-01-highlands',
-        text: 'Chirp! We have height now, {heroName}! Welcome to Blockstone Highlands in 32-Bit 2.5D!',
-      },
+    beatMeta: [
+      { spriteKey: 'emberwing', side: 'right', vfx: 'bit_restore', stageEra: '16bit', stageRealm: 'realm-16-16-throne' },
+      { spriteKey: 'elder_ada', side: 'right', vfx: 'bit_restore', eraTransition: { fromEra: '16bit', toEra: '32bit' } },
+      { spriteKey: 'lord_null', side: 'right', vfx: 'glitch', stageEra: '32bit', stageRealm: 'realm-32-04-citadel' },
+      { spriteKey: 'pip', side: 'left', vfx: 'celebrate', stageEra: '32bit', stageRealm: 'realm-32-01-highlands' },
     ],
-  },
+  }),
 
-  'era-transition-64bit': {
+  'era-transition-64bit': makeLocalizedStoryCutscene({
     id: 'era-transition-64bit',
-    label: '🏔️ Era Upgrade: 32-Bit Isometric → 64-Bit Nintendo 64 3D',
-    title: '✨ ERA EVOLUTION: 32-BIT ➔ 64-BIT NINTENDO 64!',
-    subtitle: 'All 32 Bits Restored: Welcome to Free-Roam 3D!',
     eraKey: '64bit',
     realmId: 'realm-64-01-valley',
-    finalButtonLabel: 'Enter 64-Bit 3D! ▸',
-    beats: [
-      {
-        speaker: 'Vortex',
-        spriteKey: 'spark',
-        side: 'right',
-        vfx: 'bit_restore',
-        stageEra: '32bit',
-        stageRealm: 'realm-32-04-citadel',
-        text: 'All 32 Bits are restored! Hold onto your spellbook, {heroName}. The world is breaking wide open into full 3D space!',
-      },
-      {
-        speaker: 'Pyria World Engine',
-        spriteKey: 'elder_ada',
-        side: 'right',
-        vfx: 'bit_restore',
-        eraTransition: {
-          fromEra: '32bit',
-          toEra: '64bit',
-          fromLabel: '32-BIT ISOMETRIC',
-          toLabel: '64-BIT NINTENDO 64 3D',
-        },
-        text: 'Textured 3D hills, deep blue skies, far-off mountains, and big N64 horns fill the view!',
-      },
-      {
-        speaker: 'Lord Null',
-        spriteKey: 'lord_null',
-        side: 'right',
-        vfx: 'glitch',
-        stageEra: '64bit',
-        stageRealm: 'realm-64-04-sanctum',
-        text: 'No! Full 64-bit 3D? Fine. Face my 64-Bit Sanctum! Only a true master of Python Classes, Inheritance, and 3D Scripting can claim the 64-Bit Crown!',
-      },
-      {
-        speaker: 'Pip',
-        spriteKey: 'pip',
-        side: 'left',
-        vfx: 'celebrate',
-        stageEra: '64bit',
-        stageRealm: 'realm-64-01-valley',
-        text: 'Look at those 3D mountains, {heroName}! Let’s fly into Polygon Valley and win the 64-Bit Crown!',
-      },
+    beatMeta: [
+      { spriteKey: 'spark', side: 'right', vfx: 'bit_restore', stageEra: '32bit', stageRealm: 'realm-32-04-citadel' },
+      { spriteKey: 'elder_ada', side: 'right', vfx: 'bit_restore', eraTransition: { fromEra: '32bit', toEra: '64bit' } },
+      { spriteKey: 'lord_null', side: 'right', vfx: 'glitch', stageEra: '64bit', stageRealm: 'realm-64-04-sanctum' },
+      { spriteKey: 'pip', side: 'left', vfx: 'celebrate', stageEra: '64bit', stageRealm: 'realm-64-01-valley' },
     ],
-  },
+  }),
 
-  'victory-64bit': {
+  'victory-64bit': makeLocalizedStoryCutscene({
     id: 'victory-64bit',
-    label: '🏆 Grand Finale: 64-Bit Victory & Hall of Fame',
-    title: '🏆 GRAND FINALE: ALL 64 BITS RESTORED!',
-    subtitle: 'All 44 Dragon Guardians Are Free Across Pyria!',
     eraKey: '64bit',
     realmId: 'realm-64-04-sanctum',
-    finalButtonLabel: '🏆 Enter the Hall of Fame! ▸',
-    beats: [
-      {
-        speaker: 'Aurelion',
-        spriteKey: 'emberwing',
-        side: 'right',
-        vfx: 'bit_restore',
-        stageEra: '64bit',
-        stageRealm: 'realm-64-04-sanctum',
-        sfx: 'switch_chime',
-        text: 'All 64 Bits shine across the sky, {heroName}! All 44 Dragon Guardians are free, from flat 8-bit meadows all the way to our high 3D mountain peaks!',
-      },
-      {
-        speaker: 'Lord Null',
-        spriteKey: 'lord_null',
-        side: 'right',
-        vfx: 'shatter',
-        stageEra: '64bit',
-        stageRealm: 'realm-64-04-sanctum',
-        text: 'Curses and curly braces! My Glitch Storm is completely gone! Enjoy your 64-Bit Crown for now, {heroName}. Just wait until I cook up a 128-Bit HD mega-plan!',
-      },
-      {
-        speaker: 'Elder Ada',
-        spriteKey: 'elder_ada',
-        side: 'right',
-        vfx: 'celebrate',
-        stageEra: '64bit',
-        stageRealm: 'realm-64-01-valley',
-        text: 'Look how bright Pyria is again, {heroName}! Line by line, your Python code brought back color, music, height, and living 3D worlds.',
-      },
-      {
-        speaker: 'Bram the Tinkerer',
-        spriteKey: 'bram',
-        side: 'right',
-        vfx: 'celebrate',
-        stageEra: '64bit',
-        stageRealm: 'realm-64-01-valley',
-        text: 'Ha! Lord Null tripped over his own broken code and zoomed away! My Workshop anvil is always warm whenever you want to craft legendary gear, Grand Code-Tamer!',
-      },
-      {
-        speaker: 'Pip',
-        spriteKey: 'pip',
-        side: 'left',
-        vfx: 'celebrate',
-        stageEra: '64bit',
-        stageRealm: 'realm-64-01-valley',
-        sfx: 'switch_chime',
-        text: 'Chirp! From our very first say() spell in Whispering Meadow to full 64-Bit Python classes, we did it together, {heroName}! Welcome to the Grand Code-Tamer Hall of Fame!',
-      },
+    beatMeta: [
+      { spriteKey: 'emberwing', side: 'right', vfx: 'bit_restore', stageEra: '64bit', stageRealm: 'realm-64-04-sanctum', sfx: 'switch_chime' },
+      { spriteKey: 'lord_null', side: 'right', vfx: 'shatter', stageEra: '64bit', stageRealm: 'realm-64-04-sanctum' },
+      { spriteKey: 'elder_ada', side: 'right', vfx: 'celebrate', stageEra: '64bit', stageRealm: 'realm-64-01-valley' },
+      { spriteKey: 'bram', side: 'right', vfx: 'celebrate', stageEra: '64bit', stageRealm: 'realm-64-01-valley' },
+      { spriteKey: 'pip', side: 'left', vfx: 'celebrate', stageEra: '64bit', stageRealm: 'realm-64-01-valley', sfx: 'switch_chime' },
     ],
-  },
+  }),
 };
 
 let activeCutscene = null;
@@ -642,14 +467,14 @@ export function isCutsceneActive() {
  */
 export function playCutscene({
   id = null,
-  title = '⚔️ BOSS ENCOUNTER',
+  title = t('cutscenes.ui.defaultTitle'),
   subtitle = '',
   beats = [],
   save = null,
   sprites = null,
   eraKey = '8bit',
   realmId = 'realm-01-meadow',
-  finalButtonLabel = 'Continue ▸',
+  finalButtonLabel = t('cutscenes.ui.continue'),
 }) {
   if (!Array.isArray(beats) || beats.length === 0) {
     return Promise.resolve(false);
@@ -667,7 +492,7 @@ export function playCutscene({
   });
   activeCutscene = { id: cutsceneKey, promise };
 
-  const heroName = save?.heroName || 'Code-Tamer';
+  const heroName = save?.heroName || t('common.codeTamerFallback');
   const appearance = save?.appearance || {
     skin: 'warm_tan',
     hair: 'spiky',
@@ -689,7 +514,7 @@ export function playCutscene({
           <div class="cutscene-title">${escapeHtml(title)}</div>
           ${subtitle ? `<div class="cutscene-subtitle">${escapeHtml(subtitle)}</div>` : ''}
         </div>
-        <button id="cutscene-skip-btn" type="button" class="btn btn-sm btn-ghost">Skip ▸▸</button>
+        <button id="cutscene-skip-btn" type="button" class="btn btn-sm btn-ghost">${escapeHtml(t('cutscenes.ui.skip'))}</button>
       </div>
 
       <div class="cutscene-stage-wrap">
@@ -704,8 +529,8 @@ export function playCutscene({
           </div>
           <p id="cutscene-text" class="cutscene-text"></p>
           <div class="cutscene-actions">
-            <span class="cutscene-hint">Tap anywhere or press Space / Enter</span>
-            <button id="cutscene-next-btn" type="button" class="btn btn-primary btn-sm">Next ▸</button>
+            <span class="cutscene-hint">${escapeHtml(t('cutscenes.ui.hint'))}</span>
+            <button id="cutscene-next-btn" type="button" class="btn btn-primary btn-sm">${escapeHtml(t('cutscenes.ui.next'))}</button>
           </div>
         </div>
       </div>
@@ -803,7 +628,7 @@ export function playCutscene({
     textEl.textContent = '';
 
     const isLast = beatIndex === beats.length - 1;
-    nextBtn.textContent = isLast ? finalButtonLabel : 'Next ▸';
+    nextBtn.textContent = isLast ? finalButtonLabel : t('cutscenes.ui.next');
 
     if (beat.sfx === 'switch_chime') {
       audio.playSwitchChime();
@@ -983,16 +808,19 @@ export function playCutscene({
         ctx.fillRect(splitX - 10, 0, 20, 148);
       }
 
-      // Era badge pill at top center
+      // Era badge pill at top center (auto-sized to fit localized text)
+      const pillText = `${tr.fromLabel}  ➔  ${tr.toLabel}`;
+      ctx.font = 'bold 8px monospace';
+      const pillW = Math.min(308, Math.max(180, Math.ceil(ctx.measureText(pillText).width) + 20));
+      const pillX = Math.round((320 - pillW) / 2);
       ctx.fillStyle = 'rgba(11, 16, 32, 0.82)';
-      ctx.fillRect(46, 6, 228, 18);
+      ctx.fillRect(pillX, 6, pillW, 18);
       ctx.strokeStyle = '#facc15';
       ctx.lineWidth = 1;
-      ctx.strokeRect(46, 6, 228, 18);
+      ctx.strokeRect(pillX, 6, pillW, 18);
       ctx.fillStyle = '#fef08a';
-      ctx.font = 'bold 8px monospace';
       ctx.textAlign = 'center';
-      ctx.fillText(`${tr.fromLabel}  ➔  ${tr.toLabel}`, 160, 18);
+      ctx.fillText(pillText, 160, 18);
     } else {
       drawEraStage(ctx, activeStageEra, activeStageRealm, sprites, now);
     }
