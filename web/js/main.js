@@ -28,7 +28,7 @@ import {
 } from './api.js?v=20261128a';
 import { audio } from './audio.js?v=20261127zb';
 import { music, resolveRegionTheme } from './music.js?v=20261127j';
-import { pyRunner } from './pyRunner.js?v=20261130a';
+import { pyRunner } from './pyRunner.js?v=20261130b';
 import { attachAutocomplete, buildCharCreateSuggestions } from './autocomplete.js?v=20261130a';
 import { SpriteManager } from './sprites.js?v=20261130a';
 import { WorldEngine } from './world.js?v=20261130b';
