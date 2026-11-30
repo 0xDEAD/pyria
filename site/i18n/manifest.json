@@ -1,6 +1,17 @@
 {
   "defaultLocale": "en",
   "locales": [
-    { "code": "en", "name": "English", "nativeName": "English", "shortLabel": "EN" }
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "shortLabel": "EN"
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "shortLabel": "DE"
+    }
   ]
 }

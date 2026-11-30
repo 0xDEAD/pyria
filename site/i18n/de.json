@@ -1,0 +1,330 @@
+{
+  "meta": {
+    "title": "Pyria: Rückkehr der Bits – Lern Python im Retro-bis-3D-RPG",
+    "description": "Pyria ist ein kostenloses, kindersicheres Browser-RPG, in dem Abenteurer ab 10 Jahren echtes Python 3 schreiben, 44 Drachenwächter retten und die Welt von 8-Bit NES bis 64-Bit 3D upgraden."
+  },
+  "brand": {
+    "name": "PYRIA",
+    "subtitle": "Rückkehr der Bits"
+  },
+  "nav": {
+    "skipToContent": "Zum Inhalt springen",
+    "brandAria": "Pyria Startseite",
+    "primaryAria": "Hauptnavigation",
+    "screenshots": "Screenshots",
+    "challenges": "Prüfungen",
+    "eras": "4 Ären",
+    "mobileEras": "4 spielbare Ären",
+    "safety": "Sicherheit",
+    "faq": "FAQ",
+    "github": "GitHub",
+    "reportIssue": "Fehler melden",
+    "playNow": "Loslegen",
+    "mobilePlayCta": "▶ Loslegen auf play.pyria.dev",
+    "toggleMenuAria": "Navigationsmenü umschalten",
+    "languageAria": "Sprache"
+  },
+  "hero": {
+    "eyebrow": "KOSTENLOSES PYTHON-RPG IM BROWSER · AB 10 JAHREN",
+    "title": "PYRIA",
+    "subtitle": "Rückkehr der Bits",
+    "lead": "Lord Null hat die magische Welt von Pyria auf platte 8-Bit-Pixel heruntergefahren und ihre Drachenwächter in <strong>Logik-Tresore</strong> gesperrt! Tu dich mit deinem kleinen Glitch-Drachen-Kumpel <strong>Pip</strong> zusammen, schreib echtes <strong>Python 3</strong> direkt im Browser und erleb live mit, wie sich das ganze Spiel durch die Videospiel-Geschichte powert – von <strong>8-Bit NES</strong> bis <strong>64-Bit 3D</strong>!",
+    "ctaPrimary": "Jetzt loszocken!",
+    "ctaSecondary": "Gameplay & Ären",
+    "domainNote": "Startet direkt auf <a href=\"https://play.pyria.dev\">play.pyria.dev</a> – kein Download, keine Installation, keine Kreditkarte.",
+    "trustAria": "Wichtige Sicherheits- und Zugangs-Highlights",
+    "trust1": "Kein Konto & keine E-Mail nötig",
+    "trust2": "Echtes Python 3 sicher in der Browser-Sandbox",
+    "trust3": "Null Werbung, null Chat, null Tracking",
+    "trust4": "Bereit für PC, Mac & iPad-Touch"
+  },
+  "stage": {
+    "tablistAria": "Vorschau auf Pyrias 4 Grafik-Ären",
+    "tabs": {
+      "8bit": "8-Bit NES",
+      "16bit": "16-Bit SNES",
+      "32bit": "32-Bit 2.5D",
+      "64bit": "64-Bit N64 3D"
+    },
+    "playablePill": "Jetzt spielbar",
+    "zoomAria": "Screenshot in voller Größe öffnen",
+    "zoomHint": "Zum Zoomen klicken",
+    "playCta": "Welt spielen →",
+    "eras": {
+      "8bit": {
+        "alt": "Pyria 8-Bit NES Gameplay in der Flüsterwiese mit Held, Drachen-Kumpel Pip, Minimap und virtuellem Thumbstick",
+        "title": "Ära 1: 8-Bit NES – Flüsterwiese",
+        "desc": "Starte mit knackigen 8-Bit-Pixeln, Chiptune-Sound und lockeren Python-Zaubern wie say(), Variablen und Schleifen.",
+        "caption": "Ära 1 (8-Bit NES): Flüsterwiese – knackige 8-Bit-Pixel, Chiptune-Mucke und deine ersten Python-Zauber."
+      },
+      "16bit": {
+        "alt": "Pyria 16-Bit SNES Gameplay in der Korallenbucht mit aufpolierten 32x32-Pixel-Art-Sprites",
+        "title": "Ära 2: 16-Bit SNES – Korallenbucht",
+        "desc": "Hol dir alle 8 Bits zurück und schalte satte 32×32-SNES-Sprites, 4 Themen-Akte, Listen, Funktionen und Dictionaries frei!",
+        "caption": "Ära 2 (16-Bit SNES): Korallenbucht – fette 32x32-SNES-Pixel-Art und mehrstimmiger Synth-Soundtrack."
+      },
+      "32bit": {
+        "alt": "Pyria 32-Bit Isometrie-2.5D-Gameplay im Blockstein-Hochland mit modellierten 3D-Figuren und isometrischer Minimap",
+        "title": "Ära 3: 32-Bit Isometrie 2.5D – Blockstein-Hochland",
+        "desc": "Die Welt kippt in eine isometrische PS1/GBA-Optik mit echten 3D-Avataren, Steinterrassen, Tupeln, Comprehensions und Sets.",
+        "caption": "Ära 3 (32-Bit Isometrie 2.5D): Blockstein-Hochland – modellierte 3D-Avatare, erhöhte Steinterrassen und isometrische 32-Bit-Minimap."
+      },
+      "64bit": {
+        "alt": "Pyria 64-Bit Nintendo-64-3D-Gameplay mit Texturen im Polygontal, modellierten 3D-Figuren und N64-Radar-Minimap",
+        "title": "Ära 4: 64-Bit N64 3D – Polygontal",
+        "desc": "Ab in texturiertes WebGL-N64-3D! Dich erwarten 12 Reiche voller objektorientiertem Python – vom ersten Klassen-Bauplan über Vererbung bis zum 64-Bit-Finale!",
+        "caption": "Ära 4 (64-Bit N64 3D): Polygontal – texturiertes WebGL-3D mit modellierten 3D-Figuren, Verfolgerkamera und N64-3D-Radar-Minimap."
+      }
+    }
+  },
+  "stats": {
+    "eras": "Spielbare Ären (+ mehr in Arbeit)",
+    "realms": "Reiche & Drachenwächter",
+    "trials": "Gestufte Python-Prüfungen",
+    "safe": "Im Browser & kindersicher"
+  },
+  "gallery": {
+    "pill": "ECHTE GAMEPLAY-SCREENSHOTS",
+    "heading": "Schau zu, wie die Welt mit deinen Python-Skills auflevelt",
+    "intro": "Jeder Drachenwächter, den du befreist, bringt Pyria verlorene Bits zurück. Knackst du eine Ära, bekommt das komplette Spiel vor deinen Augen ein fettes Upgrade – Sprites, Tiles, Kameraperspektive und prozeduraler Synth-Soundtrack inklusive!",
+    "shots": {
+      "era1": {
+        "caption": "Ära 1 (8-Bit NES): Flüsterwiese – knackige 8-Bit-Pixel, Chiptune-Mucke und deine ersten Python-Zauber.",
+        "alt": "8-Bit NES Gameplay in der Flüsterwiese",
+        "pill": "Ära 1 · 8-Bit NES",
+        "realm": "Flüsterwiese",
+        "desc": "Klassische 2D-Draufsicht und NES-Chiptunes, während du Strings, Variablen, Verzweigungen und <code>for</code>-Schleifen meisterst."
+      },
+      "era2": {
+        "caption": "Ära 2 (16-Bit SNES): Korallenbucht – fette 32x32-SNES-Pixel-Art und mehrstimmiger Synth-Soundtrack.",
+        "alt": "16-Bit SNES Gameplay in der Korallenbucht",
+        "pill": "Ära 2 · 16-Bit SNES",
+        "realm": "Korallenbucht",
+        "desc": "Satte 32×32-SNES-Sprites, 4 Themen-Akte und starker Synth-Sound rund um Listen, Funktionen, Dictionaries und Text-Checks."
+      },
+      "era3": {
+        "caption": "Ära 3 (32-Bit Isometrie 2.5D): Blockstein-Hochland – modellierte 3D-Avatare, erhöhte Steinterrassen und isometrische 32-Bit-Minimap.",
+        "alt": "32-Bit Isometrie-2.5D-Gameplay im Blockstein-Hochland mit modellierten 3D-Figuren und isometrischer Minimap",
+        "pill": "Ära 3 · 32-Bit 2.5D",
+        "realm": "Blockstein-Hochland",
+        "desc": "Pyria kippt in eine isometrische PS1/GBA-Welt mit 3D-Avataren und Höhengelände, während du Tupel, Comprehensions, Sets und <code>try/except</code> lernst."
+      },
+      "era4": {
+        "caption": "Ära 4 (64-Bit N64 3D): Polygontal – texturiertes WebGL-3D mit modellierten 3D-Figuren, Verfolgerkamera und N64-3D-Radar-Minimap.",
+        "alt": "64-Bit Nintendo-64-3D-Gameplay mit Texturen im Polygontal, modellierten 3D-Figuren und N64-Radar-Minimap",
+        "pill": "Ära 4 · 64-Bit N64 3D",
+        "realm": "Polygontal",
+        "desc": "Texturiertes WebGL-N64-3D mit modellierten 3D-Figuren, kobaltblauem Himmel und Orchester-Synth, während du 3D-Klassen, Vererbung und Selbsttests baust."
+      }
+    }
+  },
+  "workshop": {
+    "pill": "HELDEN-SCHMIEDE & WERKSTATT",
+    "heading": "Bastel dir deinen Code-Bändiger – per Klick oder mit Python",
+    "body": "Wähl Namen, Hautton, Frisur und Tunika ganz easy per Button – oder schalte den <strong>Python-Profi-Modus</strong> an und schmiede deine Figur direkt mit echten Befehlen! Wähl beim Start deine <strong>Python-Erfahrung</strong>, damit sich der Schwierigkeitsgrad automatisch anpasst, und benenn deinen Helden jederzeit um. Für gelöste Prüfungen und gefundene Schatztruhen regnet es <strong>Byte-Splitter</strong>, die du in <strong>Brams Tüftler-Werkstatt</strong> gegen Python-Zauber, Konzept-Rezepte und Auffrischungs-Prüfungen eintauschst:",
+    "note": "Schalte schrittweise Outfits aus Ära 1–4, 64-Bit-Drachenkronen &amp; Ägis-Schilde, Flinkschritt-Stiefel, stapelbare Runenpfeile &amp; Sternenlicht-Tränke, geheime Drachenzauber und eigene <code>class</code>-Relikte frei – während dein Helden-Sprite von 16×16 8-Bit über 32×32 16-Bit-SNES-Art bis zu modelliertem 3D aufpowert!",
+    "caption": "Modulare Code-Bändiger-Sprites und Kumpel Pip im Upgrade von 8-Bit (16x16) auf 16-Bit (32x32).",
+    "alt": "Modulare Helden-Sprites aus Pyria im Vergleich zwischen 8-Bit- und 16-Bit-Stil zusammen mit Pip"
+  },
+  "challenges": {
+    "pill": "SANFTE LERNKURVE OHNE FRUST",
+    "heading": "Echtes Python 3 – ganz ohne steile Klippe",
+    "intro": "Jedes der 44 Reiche in Pyria steigert das Tempo behutsam und gibt dir Schritt für Schritt mehr Sicherheit, damit Spieler jeden Alters echten Code lesen, reparieren und schreiben können, ohne festzustecken.",
+    "steps": {
+      "step1": {
+        "title": "Raten & Wählen",
+        "body": "Jedes neue Konzept startet mit einem zweistufigen Multiple-Choice-Warm-up. Du liest echte Python-Codezeilen, sagst die Ausgabe voraus oder erkennst gültigen Code – noch bevor du eine einzige Zeile selbst eintippst."
+      },
+      "step2": {
+        "title": "Reparier den Bug",
+        "body": "Lord Null hat einen funktionierenden Zauber total verbuggt! Spür den einen klaren Fehler auf und flick ihn wieder – etwa ein fehlendes Anführungszeichen, einen Doppelpunkt <code>:</code>, 4 Leerzeichen Einrückung oder <code>=</code> statt <code>==</code> – mit roten Zeilen-Markierungen direkt im Code."
+      },
+      "step3": {
+        "title": "Geführte Code-Prüfungen",
+        "body": "Schritt-für-Schritt-Rätsel passen sich an den Entdecker-, Standard- oder Profi-Modus an und bauen die Starthilfen ab, je besser du wirst. Praktische Symbol-Tasten (<code>⇥ Indent</code>, <code>( )</code>, <code>\" \"</code>, <code>:</code>, <code>==</code>) und schlaue Autovervollständigung machen das Tippen auf Laptop und iPad super geschmeidig."
+      },
+      "step4": {
+        "title": "Skill-Runen, Bosskämpfe & Geheimnisse",
+        "body": "In jedem Reich warten 6 Skill-Runen: extra Trainings-Prüfungen, die frühere Lektionen in neuen Situationen wiederholen. Knack mindestens 2 davon, um den Reichs-Bosskampf freizuschalten (in Ära 1 sogar mit animierten 8-Bit-Labyrinth- und Zauber-Arenen!), und kombiniere dann dein ganzes Wissen, um den Drachenwächter samt Story-Zwischensequenz zu befreien. Wer abseits der Wege stöbert, entdeckt geheime Bonus-Prüfungen, gratis Ausrüstung und Easter Eggs!"
+      }
+    },
+    "pip": {
+      "title": "Kein Plan beim Rätsel? Pip hält dir den Rücken frei!",
+      "body": "Jede Prüfung bietet <strong>Pips 3-Stufen-Tippsystem</strong>, ein <strong>Musterbeispiel</strong>, falls alle Tipps aufgebraucht sind, damit niemand in einer Sackgasse landet, plus einen geheimen <strong>Stufe-4-Lösungsguide</strong>, den du über Bonus-Geheimnisse freischaltest – zusammen mit freundlichen, leicht verständlichen Übersetzungen für Python-Fehlermeldungen (inklusive Syntax-, Laufzeit- und Timeout-Fehlern), damit jeder Fehler ein hilfreicher Hinweis wird."
+    }
+  },
+  "eras": {
+    "pill": "LEHRPLAN-ABENTEUERKARTE",
+    "heading": "44 Reiche in 4 spielbaren Ären",
+    "intro": "Von deinem allerersten <code>say(\"Hello, Pyria!\")</code>-Zauber bis hin zu einer ganzen Ära voller 3D-Objekte – mit eigenen Bauplänen, Daten, Aktionen und Vererbung.",
+    "cards": {
+      "era1": {
+        "pill": "Ära 1 · 8-Bit NES",
+        "count": "8 Reiche",
+        "title": "Das Flachland der Pixel",
+        "summary": "Startet entspannt mit den Übungszaubern <code>say()</code> und <code>shout()</code>. Echtes <code>print()</code> kommt pünktlich zum Start der 16-Bit-Ära.",
+        "topics": {
+          "t1": "Strings, ganze Zahlen &amp; <code>True</code> / <code>False</code> sowie Text-Verknüpfung (<code>+</code>)",
+          "t2": "Variablen, Mathe (<code>+</code>, <code>-</code>, <code>*</code>) &amp; Vergleichsoperatoren",
+          "t3": "Doppelpunkte <code>:</code>, 4-Leerzeichen-Einrückung &amp; <code>if</code> / <code>elif</code> / <code>else</code>",
+          "t4": "Logische Operatoren (<code>and</code> / <code>or</code> / <code>not</code>)",
+          "t5": "<code>for</code>-Schleifen über die Buchstaben eines Wortes"
+        },
+        "reward": "<strong>Belohnung:</strong> Rette 8 Drachen → Upgrade auf 16-Bit SNES!"
+      },
+      "era2": {
+        "pill": "Ära 2 · 16-Bit SNES",
+        "count": "16 Reiche",
+        "title": "Die Versunkenen Inseln & darüber hinaus",
+        "summary": "Vier Themen-Akte – Gezeitenglas-Archipel, Uhrwerksturm, Alchemisten-Kaldera und Zersplitterter Himmelsweg.",
+        "topics": {
+          "t1": "Echtes <code>print()</code>, Listen, Indizes, Slicing, <code>.append()</code>, <code>range()</code>, <code>/</code>-Division &amp; Filtern",
+          "t2": "<code>while</code>-Schleifen, <code>break</code>, <code>continue</code> &amp; interaktives <code>input()</code>",
+          "t3": "Funktionen bauen (<code>def</code>), Parameter &amp; <code>return</code>",
+          "t4": "Dictionaries (<code>{...}</code>), <code>.get()</code>, <code>.values()</code> &amp; f-Strings",
+          "t5": "Verschachtelte Schleifen & 2D-Gitter, Texte säubern und prüfen, Programme aus Helfer-Funktionen bauen"
+        },
+        "reward": "<strong>Belohnung:</strong> Rette 16 Drachen → Upgrade auf 32-Bit 2.5D!"
+      },
+      "era3": {
+        "pill": "Ära 3 · 32-Bit PS1 / GBA",
+        "count": "8 Reiche",
+        "title": "Das 3D-Block-Grenzland",
+        "summary": "Erklimme erhöhte 3D-Steinterrassen durch das Blockstein-Hochland, den Stufengrat, die Himmels-Schmiede, die Prismahöhlen, die Kristallarchive, das Tiefenarchiv, die Schildwall-Bastion und Nulls Polygon-Zitadelle.",
+        "topics": {
+          "t1": "Tupel <code>(x, y, z)</code>, Entpacken &amp; 3D-Höhenmathe",
+          "t2": "<code>enumerate()</code>: jedes Element samt Positionsnummer",
+          "t3": "List Comprehensions, Generator-Ausdrücke & Koordinatengitter",
+          "t4": "Sets (<code>&amp;</code> Schnittmenge, <code>|</code> Vereinigung, <code>-</code> Differenz)",
+          "t5": "Verschachtelte Raumkarten: Lesen, Aktualisieren &amp; <code>.items()</code>-Schleifen",
+          "t6": "Fehler abfangen mit <code>try</code> / <code>except</code> &amp; sichere Parser"
+        },
+        "reward": "<strong>Belohnung:</strong> Rette 8 Drachen → Upgrade auf 64-Bit N64 3D!"
+      },
+      "era4": {
+        "pill": "Ära 4 · 64-Bit N64 3D",
+        "count": "12 Reiche",
+        "title": "Das Reich der Polygone",
+        "summary": "Stürz dich in texturierte WebGL-N64-3D-Landschaften über 12 OOP-Reiche – vom Polygontal über die Netz-Werkstatt und die Signalterrasse bis zu Nulls 64-Bit-Sanktum und dem großen Sieges-Finale!",
+        "topics": {
+          "t1": "Objektorientierte Baupläne: <code>class</code>, <code>__init__</code> &amp; <code>self</code>",
+          "t2": "Objekt-Methoden, Zustands-Wächter & Listen von Objekten",
+          "t3": "Objekt-Komposition: ein Objekt hält ein anderes oder eine ganze Sammlung",
+          "t4": "Zwei Objekte vergleichen sowie geteilte Klassendaten vs. Objektdaten",
+          "t5": "Gemeinsame <code>.tick()</code>- / <code>.draw()</code>-Aktionen, <code>Scene</code>-Objekte &amp; <code>__str__</code>",
+          "t6": "Klassen-Vererbung (<code>class Sub(Parent):</code>) &amp; <code>super().__init__()</code>",
+          "t7": "64-Bit-Boss-Spießrutenlauf, Sieges-Zwischensequenz & Ruhmeshalle der Groß-Code-Bändiger"
+        },
+        "reward": "<strong>Belohnung:</strong> Hol alle 64 Bits zurück &amp; zieh in die 64-Bit-Ruhmeshalle ein!"
+      }
+    },
+    "future": {
+      "pill": "AM HORIZONT",
+      "heading": "Neue Ären & Prüfungen in kommenden Updates",
+      "body": "Die 64-Bit-N64-Ära ist erst der Anfang! Pyrias langfristige Roadmap führt noch weiter durch die Videospiel-Geschichte – mit neuen Reichen, tieferen Python-Prüfungen und noch fetteren Grafik-Ären für künftige Releases:",
+      "pillsAria": "Geplante zukünftige Ären",
+      "chip5": "<strong>Ära 5</strong> · 128-Bit (GameCube / PS2)",
+      "chip6": "<strong>Ära 6</strong> · HD-Ära",
+      "chip7": "<strong>Ära 7</strong> · Moderne 4K-Sandbox"
+    }
+  },
+  "safety": {
+    "pill": "KINDERSICHER & SORGENFREI",
+    "heading": "Datenschutz zuerst & von Grund auf kindersicher",
+    "intro": "Pyria ist gemacht für alle ab 10 Jahren – von absoluten Programmier-Neulingen bis zu Erwachsenen, die Python lernen wollen. Sicherheit ist hier kein Häkchen in den Einstellungen, sondern fest in der Architektur des Spiels verankert.",
+    "cards": {
+      "accounts": {
+        "title": "Kein Kinder-Konto nötig",
+        "body": "Kids starten sofort im Gast-Modus – ganz ohne Registrierung, ohne E-Mail-Abfrage und ohne Passwort. Über optionale anonyme <strong>Helden-Codes</strong> und <strong>QR-Code-Verknüpfung</strong> lassen sich Spielstände geräteübergreifend synchronisieren, ohne persönliche Daten anzugeben."
+      },
+      "sandbox": {
+        "title": "Python sicher in der Browser-Sandbox",
+        "body": "Der Spielercode läuft zu 100 % lokal im eigenen Browser über <strong>Pyodide WebAssembly</strong> in einem isolierten Opaque-Origin-Sandbox-Iframe mit strengen CSP-Regeln – niemals auf unseren Servern und niemals mit Zugriff auf lokale Dateien."
+      },
+      "noAds": {
+        "title": "Keine Werbung, kein Chat, kein Tracking",
+        "body": "Pyria ist ein ruhiges Einzelspieler-RPG. Es gibt keine Werbung, kein Verhaltens-Tracking, keine In-App-Käufe, keine öffentlichen Bestenlisten und keinen Chat oder Nachrichtenkontakt mit Fremden."
+      }
+    },
+    "parentConsole": {
+      "pill": "OPTIONALE ELTERN-KONSOLE",
+      "heading": "Fortschritt im Blick – ohne über die Schulter zu schauen",
+      "body": "Eltern können sich mit <strong>Google</strong> oder einem passwortlosen <strong>E-Mail-Magic-Link</strong> anmelden, um die Geräte ihrer Kinder per <strong>Helden-Codes</strong> oder <strong>Scan-to-Play-QR-Codes</strong> zu verknüpfen, gerettete Drachen und Python-Prüfungsversuche live auf einer Reichskarte zu verfolgen, Schwierigkeit und Tipps pro Held anzupassen, <strong>wöchentliche Fortschritts-Zusammenfassungen per E-Mail</strong> zu aktivieren oder gespeicherte Heldendaten jederzeit zu löschen.",
+      "caption": "Pyrias optionale Eltern- & Builder-Konsole zum Verfolgen von Reichsfortschritt und Prüfungsversuchen.",
+      "alt": "Pyria Eltern- und Builder-Konsole mit Reichsfortschritt und Übersicht der Prüfungsversuche"
+    }
+  },
+  "faq": {
+    "pill": "FAQ ZU KINDERSCHUTZ & DATENSCHUTZ",
+    "heading": "Fragen von Eltern & Lehrkräften",
+    "intro": "Klare Antworten zu Datenschutz, COPPA-Ausrichtung, Sandbox-Sicherheit sowie zum Einsatz zu Hause oder im Unterricht.",
+    "items": {
+      "q1": {
+        "question": "Braucht mein Kind ein Konto oder eine E-Mail-Adresse, um Pyria zu spielen?",
+        "answer": "<strong>Nein.</strong> Kinder können auf <a href=\"https://play.pyria.dev\">play.pyria.dev</a> sofort im Gast-Modus loslegen – ganz ohne Konto, ohne E-Mail-Adresse und ohne ihren echten Namen einzugeben. Der Fortschritt wird automatisch im Browser gespeichert. Wer auf mehreren Geräten spielen möchte (z. B. Laptop und iPad), nutzt einfach einen anonymen, zufällig erzeugten <strong>Helden-Code</strong> oder <strong>QR-Code</strong> – weiterhin ohne jegliche persönlichen Daten des Kindes."
+      },
+      "q2": {
+        "question": "Wie hält es Pyria mit COPPA und dem Datenschutz für Kinder?",
+        "intro": "Pyria folgt strengen Grundsätzen der <strong>Datensparsamkeit</strong>, ausgerichtet an COPPA (dem US-amerikanischen Children's Online Privacy Protection Act) und Best Practices der DSGVO für Kinder (GDPR-K):",
+        "bullet1": "Wir erheben wissentlich keine personenbezogenen Daten (echte Namen, E-Mail-Adressen, Geburtsdaten, Fotos oder genaue Standorte) von Kindern unter 13 Jahren.",
+        "bullet2": "Heldennamen sind frei erfundene Spielcharakter-Namen und werden niemals öffentlich für andere Spieler angezeigt.",
+        "bullet3": "Wir setzen keine Werbenetzwerke von Drittanbietern, keine seitenübergreifenden Tracking-Pixel und keine Skripte zur Verhaltensprofilierung ein.",
+        "bullet4": "Die optionale Anmeldung in der Eltern-Konsole (per Google oder passwortlosem E-Mail-Magic-Link), die einmalige Willkommens-E-Mail für Eltern sowie optionale wöchentliche Fortschritts-E-Mails richten sich ausschließlich an Eltern oder erwachsene Lehrkräfte, niemals an Kinder."
+      },
+      "q3": {
+        "question": "Ist es sicher, wenn mein Kind echten Python-Code im Browser ausführt?",
+        "answer": "<strong>Ja.</strong> Pyria führt Python 3 vollständig im eigenen Browser über <strong>Pyodide (WebAssembly)</strong> aus – nichts, was dein Kind eintippt, läuft jemals auf einem fremden Server. Mehr noch: Die Python-Laufzeitumgebung ist in einem eigenen <strong>Opaque-Origin-Sandbox-Iframe</strong> mit strengen Content-Security-Policy-Headern (CSP) abgeschottet. Spielercode kann weder Dateien auf dem Computer lesen noch Browser-Cookies auslesen oder unbefugte Netzwerk-Anfragen senden."
+      },
+      "q4": {
+        "question": "Gibt es im Spiel Werbung, In-App-Käufe, Lootboxen oder externe Links?",
+        "answer": "<strong>Niemals.</strong> In Pyria gibt es null Werbung, null gesponserte Inhalte, null Mikrotransaktionen und null Pay-to-Win-Mechaniken. Jeder Hut, jede Tunika-Farbe, jedes Stiefel-Upgrade, jedes stapelbare Item und jedes eigene Relikt in Brams Tüftler-Werkstatt wird rein durch gelöste Python-Prüfungen, Auffrischungs-Rätsel und das Erkunden der Reiche erspielt."
+      },
+      "q5": {
+        "question": "Kann mein Kind mit Fremden chatten oder Inhalte anderer Nutzer sehen?",
+        "answer": "<strong>Nein.</strong> Pyria ist ein reines Einzelspieler-Abenteuer-RPG. Es gibt keinen Text-Chat, keinen Sprach-Chat, keine Freundeslisten, keine öffentlichen Profile und keine nutzergenerierten Inhalte zwischen Spielern. Alle Dialoge und Story-Zwischensequenzen sind handgemacht und familienfreundlich."
+      },
+      "q6": {
+        "question": "Welche Daten werden gespeichert und wie können Eltern sie einsehen oder löschen?",
+        "answer": "Gespeichert wird ausschließlich der Spielstand – etwa das gewählte Pixel-Aussehen des Helden, das aktuelle Reich, Byte-Splitter, freigeschaltete Ausrüstung und Python-Prüfungsversuche, damit kein Fortschritt verloren geht. Eltern können den Fortschritt jederzeit einsehen oder jeden gespeicherten Helden samt zugehörigem Versuchsverlauf direkt auf dem Bildschirm für gespeicherte Helden oder in der Eltern-Konsole löschen."
+      },
+      "q7": {
+        "question": "Für welches Alter und welches Vorwissen ist Pyria gedacht?",
+        "answer": "Pyria richtet sich an alle ab <strong>10 Jahren</strong> – ideal für Kinder, Jugendliche und Erwachsene – und setzt keinerlei Programmierkenntnisse voraus. In der Helden-Schmiede lässt sich die eigene Python-Erfahrung wählen (komplett neu, erste Erfahrungen oder schon sicher in Python), wodurch Schwierigkeit und Tipps automatisch kalibriert werden. Die ersten Reiche beginnen mit zweistufigem Multiple-Choice-Code-Lesen, sanfter Fehlersuche und einsteigerfreundlichen <code>say()</code>- / <code>shout()</code>-Zaubern, bevor es flüssig weitergeht zu echten Python-3-Funktionen, Dictionaries und 3D-Klassen."
+      },
+      "q8": {
+        "question": "Auf welchen Geräten läuft Pyria? Funktioniert es auf iPads oder Chromebooks?",
+        "answer": "Pyria läuft direkt in modernen Webbrowsern (Chrome, Safari, Firefox und Edge) auf Mac, Windows, Linux, Chromebooks sowie <strong>iPads / Tablets</strong>. Auf Touch-Geräten bringt Pyria einen 360°-Analog-Thumbstick auf dem Bildschirm, Tippen-zum-Laufen mit automatischer Wegfindung, Schnellreise auf der Oberwelt, touch-freundliche Aktions-Buttons und Schnell-Einfüge-Tasten für Python-Symbole mit – und lässt sich auf dem iPad sogar wie eine App zum Home-Bildschirm hinzufügen."
+      }
+    }
+  },
+  "openSource": {
+    "pill": "OPEN SOURCE AUF GITHUB",
+    "heading": "Schau in den Code oder meld einen Fehler",
+    "body": "Pyria ist Open Source unter der Apache-2.0-Lizenz. Eltern, Lehrkräfte und Entwickler können sich den Quellcode auf <a href=\"https://github.com/dknowles2/pyria\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a> ansehen, nachvollziehen wie Browser-Sandbox und Lehrplan funktionieren oder ein Issue anlegen, wenn dir ein Bug auffällt oder du eine Idee hast.",
+    "viewGithub": "Auf GitHub ansehen",
+    "fileIssue": "Fehler melden"
+  },
+  "cta": {
+    "pill": "BEREIT FÜRS ABENTEUER?",
+    "heading": "Hilf Pip, die Bits zurückzuholen!",
+    "body": "Spring direkt in die Flüsterwiese, wirke deinen ersten Python-Zauber in unter einer Minute und rette Pyrias 44 Drachenwächter – nix wie los!",
+    "button": "Pyria gratis spielen auf play.pyria.dev"
+  },
+  "footer": {
+    "brand": "<strong>PYRIA</strong> · Rückkehr der Bits",
+    "links": {
+      "play": "Spiel starten",
+      "screenshots": "Screenshots",
+      "challenges": "Prüfungen",
+      "faq": "Kinderschutz-FAQ",
+      "github": "GitHub",
+      "fileIssue": "Fehler melden"
+    },
+    "note": "pyria.dev · Spiel gehostet auf <a href=\"https://play.pyria.dev\">play.pyria.dev</a> · Open Source auf <a href=\"https://github.com/dknowles2/pyria\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>"
+  },
+  "lightbox": {
+    "dialogAria": "Screenshot-Vorschau in voller Größe",
+    "closeAria": "Vorschau schließen",
+    "fallbackAlt": "Pyria-Screenshot"
+  }
+}
